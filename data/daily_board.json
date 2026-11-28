@@ -1,6 +1,6 @@
 {
   "date_eastern": "2026-11-28",
-  "generated_at_utc": "2026-11-28T14:41:18.188854+00:00",
+  "generated_at_utc": "2026-11-28T15:37:15.706520+00:00",
   "schedule_status": "OK_ESPN_CANONICAL",
   "kenpom_source": {
     "source": "supabase_snapshot",
@@ -41154,8 +41154,8 @@
     {
       "game_id": "espn_event_401920536",
       "tipoff_utc": "2026-11-29T03:30:00+00:00",
-      "home_team": "Louisville Cardinals",
-      "away_team": "Creighton Bluejays",
+      "home_team": "Creighton Bluejays",
+      "away_team": "Louisville Cardinals",
       "provider_game_id": null,
       "schedule_source": "espn_public_scoreboard",
       "teams": [
