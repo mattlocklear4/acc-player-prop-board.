@@ -1,0 +1,521 @@
+{
+  "date_eastern": "2026-11-28",
+  "observations": [
+    {
+      "event_id": "6b7546051f151f75d04c67037d323b96",
+      "schedule_game_id": "espn_event_401920310",
+      "home_team": "Georgia Tech Yellow Jackets",
+      "away_team": "Alcorn St Braves",
+      "tipoff_utc": "2026-11-28T18:00:00+00:00",
+      "schedule_home_team": "Georgia Tech Yellow Jackets",
+      "schedule_away_team": "Alcorn State Braves",
+      "identity_verified": true,
+      "phase": "opening",
+      "generated_at_utc": "2026-11-28T17:09:57.515417+00:00",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "props": [],
+      "quota": {
+        "charged": 0,
+        "remaining_before": 270,
+        "remaining_after": 270
+      },
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      }
+    },
+    {
+      "event_id": "ec961e773c72348f784ad65dd8fd83a3",
+      "schedule_game_id": "espn_event_401919851",
+      "home_team": "Notre Dame Fighting Irish",
+      "away_team": "Stonehill Skyhawks",
+      "tipoff_utc": "2026-11-29T01:00:00+00:00",
+      "schedule_home_team": "Notre Dame Fighting Irish",
+      "schedule_away_team": "Stonehill Skyhawks",
+      "identity_verified": true,
+      "phase": "opening",
+      "generated_at_utc": "2026-11-28T17:10:00.758063+00:00",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "props": [],
+      "quota": {
+        "charged": 0,
+        "remaining_before": 270,
+        "remaining_after": 270
+      },
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      }
+    },
+    {
+      "event_id": "c12532f69cb63c9a2e000c7d4d4575b6",
+      "schedule_game_id": "espn_event_401920536",
+      "home_team": "Louisville Cardinals",
+      "away_team": "Creighton Bluejays",
+      "tipoff_utc": "2026-11-29T03:30:00+00:00",
+      "schedule_home_team": "Creighton Bluejays",
+      "schedule_away_team": "Louisville Cardinals",
+      "identity_verified": true,
+      "phase": "opening",
+      "generated_at_utc": "2026-11-28T17:10:03.888082+00:00",
+      "status": "ODDS_RETRIEVED",
+      "props": [
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Karter Knox",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -125,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Karter Knox",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -105,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Jackson Shelstad",
+          "side": "Over",
+          "line": 12.5,
+          "odds": -120,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Jackson Shelstad",
+          "side": "Under",
+          "line": 12.5,
+          "odds": -110,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Adrian Wooley",
+          "side": "Over",
+          "line": 12.5,
+          "odds": -110,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Adrian Wooley",
+          "side": "Under",
+          "line": 12.5,
+          "odds": -120,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Flory Bidunga",
+          "side": "Over",
+          "line": 12.5,
+          "odds": -105,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Flory Bidunga",
+          "side": "Under",
+          "line": 12.5,
+          "odds": -125,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Seth Trimble",
+          "side": "Over",
+          "line": 16.5,
+          "odds": -125,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Seth Trimble",
+          "side": "Under",
+          "line": 16.5,
+          "odds": -105,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Wes Enis",
+          "side": "Over",
+          "line": 19.5,
+          "odds": -105,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Wes Enis",
+          "side": "Under",
+          "line": 19.5,
+          "odds": -125,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "BJ Davis",
+          "side": "Over",
+          "line": 16.5,
+          "odds": -125,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "BJ Davis",
+          "side": "Under",
+          "line": 16.5,
+          "odds": -105,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Flory Bidunga",
+          "side": "Over",
+          "line": 8.5,
+          "odds": -116,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Flory Bidunga",
+          "side": "Under",
+          "line": 8.5,
+          "odds": -122,
+          "last_update": "2026-11-28T17:09:20Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Adrian Wooley",
+          "side": "Over",
+          "line": 12.5,
+          "odds": -116,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Adrian Wooley",
+          "side": "Under",
+          "line": 12.5,
+          "odds": -111,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Jackson Shelstad",
+          "side": "Over",
+          "line": 12.5,
+          "odds": -120,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Jackson Shelstad",
+          "side": "Under",
+          "line": 12.5,
+          "odds": -108,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "BJ Davis",
+          "side": "Over",
+          "line": 16.5,
+          "odds": -116,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "BJ Davis",
+          "side": "Under",
+          "line": 16.5,
+          "odds": -111,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Wes Enis",
+          "side": "Over",
+          "line": 19.5,
+          "odds": -110,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Wes Enis",
+          "side": "Under",
+          "line": 19.5,
+          "odds": -118,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Flory Bidunga",
+          "side": "Over",
+          "line": 12.5,
+          "odds": -108,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Flory Bidunga",
+          "side": "Under",
+          "line": 12.5,
+          "odds": -120,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Karter Knox",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -120,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Karter Knox",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -108,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Seth Trimble",
+          "side": "Over",
+          "line": 16.5,
+          "odds": -118,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Seth Trimble",
+          "side": "Under",
+          "line": 16.5,
+          "odds": -110,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Flory Bidunga",
+          "side": "Over",
+          "line": 8.5,
+          "odds": -111,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Flory Bidunga",
+          "side": "Under",
+          "line": 8.5,
+          "odds": -116,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Wes Enis",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -135,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Wes Enis",
+          "side": "Under",
+          "line": 2.5,
+          "odds": 104,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Jackson Shelstad",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -123,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Jackson Shelstad",
+          "side": "Under",
+          "line": 2.5,
+          "odds": -104,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Karter Knox",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 149,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Karter Knox",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -196,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Adrian Wooley",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -139,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Adrian Wooley",
+          "side": "Under",
+          "line": 1.5,
+          "odds": 107,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "BJ Davis",
+          "side": "Over",
+          "line": 2.5,
+          "odds": 146,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "BJ Davis",
+          "side": "Under",
+          "line": 2.5,
+          "odds": -192,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Seth Trimble",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 146,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Seth Trimble",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -192,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Wes Enis",
+          "side": "Over",
+          "line": 3.5,
+          "odds": 106,
+          "last_update": "2026-11-28T17:09:42Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Wes Enis",
+          "side": "Under",
+          "line": 3.5,
+          "odds": -137,
+          "last_update": "2026-11-28T17:09:42Z"
+        }
+      ],
+      "quota": {
+        "charged": 3,
+        "remaining_before": 270,
+        "remaining_after": 267
+      },
+      "coverage": {
+        "quotes": 46,
+        "unique_players": 7,
+        "quotes_by_bookmaker": {
+          "betonlineag": 30,
+          "fanduel": 16
+        },
+        "quotes_by_market": {
+          "player_points": 28,
+          "player_rebounds": 6,
+          "player_threes": 12
+        },
+        "requested_books_with_no_returned_quotes": [
+          "draftkings",
+          "fanatics",
+          "williamhill_us"
+        ]
+      }
+    }
+  ]
+}
