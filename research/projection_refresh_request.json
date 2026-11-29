@@ -1,6 +1,5 @@
 {
   "date_eastern": "2026-11-28",
-  "request_id": "2026-11-28-kenpom-refresh",
-  "request": "User confirms updated KenPom ratings this morning; refresh all current-slate models",
-  "previous_snapshot_id": "fc0e0220-ac77-4802-b12d-1817d35ba16a"
+  "request_id": "2026-11-28-eastern-game-date-reconciliation",
+  "request": "Rebuild upcoming projections with event-identity-aware Eastern game dates; verify latest Louisville Tennessee final appears and preserve all pre-tip archives"
 }
