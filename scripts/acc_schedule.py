@@ -2,6 +2,7 @@
 """Read-only CBBD ACC schedule discovery. No Supabase writes or pregame locks."""
 import argparse
 import datetime as dt
+from zoneinfo import ZoneInfo
 import json
 import os
 from pathlib import Path
@@ -52,10 +53,13 @@ def espn_public_schedule(now, horizon_hours):
     """
     import re
     end=now+dt.timedelta(hours=horizon_hours)
-    days=(end.date()-now.date()).days+1
+    eastern=ZoneInfo('America/New_York')
+    first=now.astimezone(eastern).date()
+    last=end.astimezone(eastern).date()
+    days=(last-first).days+1
     games={}
     for offset in range(days):
-        day=(now.date()+dt.timedelta(days=offset)).strftime('%Y%m%d')
+        day=(first+dt.timedelta(days=offset)).strftime('%Y%m%d')
         params={'dates':day,'limit':'500','groups':'50'}
         url='https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?'+urllib.parse.urlencode(params)
         req=urllib.request.Request(url,headers={'User-Agent':'ACC-research-schedule/1.0','Accept':'application/json'})
