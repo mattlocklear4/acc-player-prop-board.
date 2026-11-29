@@ -3,6 +3,7 @@
 import argparse
 import csv
 import datetime as dt
+from zoneinfo import ZoneInfo
 import json
 import os
 from pathlib import Path
@@ -14,7 +15,7 @@ import urllib.request
 
 TEAMS = ["Boston College", "California", "Clemson", "Duke", "Florida State", "Georgia Tech", "Louisville", "Miami", "NC State", "North Carolina", "Notre Dame", "Pittsburgh", "SMU", "Stanford", "Syracuse", "Virginia", "Virginia Tech", "Wake Forest"]
 BASE = 'https://api.collegebasketballdata.com'
-FIELDS = ['season','game_id','game_date','team','team_id','conference','opponent','opponent_id','home','conference_game','game_minutes','game_pace','athlete_id','athlete_source_id','player','position','starter','minutes','points','fgm','fga','two_pm','two_pa','three_pm','three_pa','ftm','fta','oreb','dreb','reb','assists','steals','blocks','turnovers','fouls','usage_pct','offensive_rating','defensive_rating','net_rating','effective_fg_pct','true_shooting_pct','offensive_rebound_pct','game_score']
+FIELDS = ['season','game_id','game_date','game_start_utc','team','team_id','conference','opponent','opponent_id','home','conference_game','game_minutes','game_pace','athlete_id','athlete_source_id','player','position','starter','minutes','points','fgm','fga','two_pm','two_pa','three_pm','three_pa','ftm','fta','oreb','dreb','reb','assists','steals','blocks','turnovers','fouls','usage_pct','offensive_rating','defensive_rating','net_rating','effective_fg_pct','true_shooting_pct','offensive_rebound_pct','game_score']
 
 def nested(o,k,sub):
     return (o.get(k) or {}).get(sub)
@@ -39,8 +40,16 @@ def fetch(team, season, key):
             if attempt<2:time.sleep(3*(attempt+1));continue
             raise RuntimeError(f'{team}: network error {e}') from e
 
+def eastern_game_date(value):
+    if not value:return ''
+    try:
+        stamp=dt.datetime.fromisoformat(str(value).replace('Z','+00:00'))
+        if stamp.tzinfo:return stamp.astimezone(ZoneInfo('America/New_York')).date().isoformat()
+    except ValueError:pass
+    return str(value)[:10]
+
 def flatten(game,player):
-    return dict(season=game.get('season'),game_id=game.get('gameId'),game_date=(game.get('startDate') or '')[:10],team=game.get('team'),team_id=game.get('teamId'),conference=game.get('conference'),opponent=game.get('opponent'),opponent_id=game.get('opponentId'),home=game.get('isHome'),conference_game=game.get('conferenceGame'),game_minutes=game.get('gameMinutes'),game_pace=game.get('gamePace'),athlete_id=player.get('athleteId'),athlete_source_id=player.get('athleteSourceId'),player=player.get('name'),position=player.get('position'),starter=player.get('starter'),minutes=player.get('minutes'),points=player.get('points'),fgm=nested(player,'fieldGoals','made'),fga=nested(player,'fieldGoals','attempted'),two_pm=nested(player,'twoPointFieldGoals','made'),two_pa=nested(player,'twoPointFieldGoals','attempted'),three_pm=nested(player,'threePointFieldGoals','made'),three_pa=nested(player,'threePointFieldGoals','attempted'),ftm=nested(player,'freeThrows','made'),fta=nested(player,'freeThrows','attempted'),oreb=nested(player,'rebounds','offensive'),dreb=nested(player,'rebounds','defensive'),reb=nested(player,'rebounds','total'),assists=player.get('assists'),steals=player.get('steals'),blocks=player.get('blocks'),turnovers=player.get('turnovers'),fouls=player.get('fouls'),usage_pct=player.get('usage'),offensive_rating=player.get('offensiveRating'),defensive_rating=player.get('defensiveRating'),net_rating=player.get('netRating'),effective_fg_pct=player.get('effectiveFieldGoalPct'),true_shooting_pct=player.get('trueShootingPct'),offensive_rebound_pct=player.get('offensiveReboundPct'),game_score=player.get('gameScore'))
+    return dict(season=game.get('season'),game_id=game.get('gameId'),game_date=eastern_game_date(game.get('startDate')),game_start_utc=game.get('startDate'),team=game.get('team'),team_id=game.get('teamId'),conference=game.get('conference'),opponent=game.get('opponent'),opponent_id=game.get('opponentId'),home=game.get('isHome'),conference_game=game.get('conferenceGame'),game_minutes=game.get('gameMinutes'),game_pace=game.get('gamePace'),athlete_id=player.get('athleteId'),athlete_source_id=player.get('athleteSourceId'),player=player.get('name'),position=player.get('position'),starter=player.get('starter'),minutes=player.get('minutes'),points=player.get('points'),fgm=nested(player,'fieldGoals','made'),fga=nested(player,'fieldGoals','attempted'),two_pm=nested(player,'twoPointFieldGoals','made'),two_pa=nested(player,'twoPointFieldGoals','attempted'),three_pm=nested(player,'threePointFieldGoals','made'),three_pa=nested(player,'threePointFieldGoals','attempted'),ftm=nested(player,'freeThrows','made'),fta=nested(player,'freeThrows','attempted'),oreb=nested(player,'rebounds','offensive'),dreb=nested(player,'rebounds','defensive'),reb=nested(player,'rebounds','total'),assists=player.get('assists'),steals=player.get('steals'),blocks=player.get('blocks'),turnovers=player.get('turnovers'),fouls=player.get('fouls'),usage_pct=player.get('usage'),offensive_rating=player.get('offensiveRating'),defensive_rating=player.get('defensiveRating'),net_rating=player.get('netRating'),effective_fg_pct=player.get('effectiveFieldGoalPct'),true_shooting_pct=player.get('trueShootingPct'),offensive_rebound_pct=player.get('offensiveReboundPct'),game_score=player.get('gameScore'))
 
 def main():
     parser=argparse.ArgumentParser()
