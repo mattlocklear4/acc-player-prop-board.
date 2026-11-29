@@ -1,154 +1,52 @@
 {
-  "collected_at": "2026-11-28T15:50:15.821664+00:00",
+  "collected_at": "2026-11-29T02:59:14.048818+00:00",
   "source": "The Odds API",
   "sport": "basketball_ncaab",
   "games": [
     {
-      "id": "116e2b16a8e37b44d9c399492ba4ec7c",
-      "commence_time": "2026-11-28T17:00:00Z",
-      "home_team": "NC State Wolfpack",
-      "away_team": "Elon Phoenix",
-      "acc_team": "NC State",
+      "id": "ec961e773c72348f784ad65dd8fd83a3",
+      "commence_time": "2026-11-29T01:01:16Z",
+      "home_team": "Notre Dame Fighting Irish",
+      "away_team": "Stonehill Skyhawks",
+      "acc_team": "Notre Dame",
       "bookmakers": [
-        {
-          "key": "betonlineag",
-          "title": "BetOnline.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:50:08Z",
-              "outcomes": [
-                {
-                  "name": "Elon Phoenix",
-                  "point": 20.5,
-                  "price": -110
-                },
-                {
-                  "name": "NC State Wolfpack",
-                  "point": -20.5,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:50:08Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 149.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 149.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "lowvig",
-          "title": "LowVig.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:49:40Z",
-              "outcomes": [
-                {
-                  "name": "Elon Phoenix",
-                  "point": 20.5,
-                  "price": -106
-                },
-                {
-                  "name": "NC State Wolfpack",
-                  "point": -20.5,
-                  "price": -106
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:49:40Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 149.5,
-                  "price": -108
-                },
-                {
-                  "name": "Under",
-                  "point": 149.5,
-                  "price": -108
-                }
-              ]
-            }
-          }
-        },
         {
           "key": "draftkings",
           "title": "DraftKings",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:50:09Z",
+              "last_update": "2026-11-29T02:53:34Z",
               "outcomes": [
                 {
-                  "name": "Elon Phoenix",
-                  "point": 20.5,
-                  "price": -112
+                  "name": "Notre Dame Fighting Irish",
+                  "point": -18.5,
+                  "price": -135
                 },
                 {
-                  "name": "NC State Wolfpack",
-                  "point": -20.5,
-                  "price": -108
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 149.5,
-                  "price": -112
-                },
-                {
-                  "name": "Under",
-                  "point": 149.5,
-                  "price": -108
+                  "name": "Stonehill Skyhawks",
+                  "point": 18.5,
+                  "price": 105
                 }
               ]
             }
           }
         },
         {
-          "key": "bovada",
-          "title": "Bovada",
+          "key": "betmgm",
+          "title": "BetMGM",
           "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:48:09Z",
-              "outcomes": [
-                {
-                  "name": "Elon Phoenix",
-                  "point": 20.5,
-                  "price": -110
-                },
-                {
-                  "name": "NC State Wolfpack",
-                  "point": -20.5,
-                  "price": -110
-                }
-              ]
-            },
             "totals": {
-              "last_update": "2026-11-28T15:48:09Z",
+              "last_update": "2026-11-29T02:55:43Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 149.5,
+                  "point": 122.5,
                   "price": -110
                 },
                 {
                   "name": "Under",
-                  "point": 149.5,
-                  "price": -110
+                  "point": 122.5,
+                  "price": -118
                 }
               ]
             }
@@ -159,104 +57,17 @@
           "title": "FanDuel",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:49:38Z",
+              "last_update": "2026-11-29T02:53:58Z",
               "outcomes": [
                 {
-                  "name": "Elon Phoenix",
-                  "point": 20.5,
-                  "price": -110
+                  "name": "Notre Dame Fighting Irish",
+                  "point": -17.5,
+                  "price": -130
                 },
                 {
-                  "name": "NC State Wolfpack",
-                  "point": -20.5,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:49:38Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 149.5,
-                  "price": -115
-                },
-                {
-                  "name": "Under",
-                  "point": 149.5,
-                  "price": -105
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "betmgm",
-          "title": "BetMGM",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:49:37Z",
-              "outcomes": [
-                {
-                  "name": "Elon Phoenix",
-                  "point": 20.5,
-                  "price": -110
-                },
-                {
-                  "name": "NC State Wolfpack",
-                  "point": -20.5,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:49:37Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 149.5,
-                  "price": -115
-                },
-                {
-                  "name": "Under",
-                  "point": 149.5,
-                  "price": -105
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "betus",
-          "title": "BetUS",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:49:37Z",
-              "outcomes": [
-                {
-                  "name": "Elon Phoenix",
-                  "point": 20.5,
-                  "price": -110
-                },
-                {
-                  "name": "NC State Wolfpack",
-                  "point": -20.5,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:49:37Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 149.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 149.5,
-                  "price": -110
+                  "name": "Stonehill Skyhawks",
+                  "point": 17.5,
+                  "price": -102
                 }
               ]
             }
@@ -267,112 +78,16 @@
           "title": "BetRivers",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:50:09Z",
+              "last_update": "2026-11-29T02:52:39Z",
               "outcomes": [
                 {
-                  "name": "Elon Phoenix",
-                  "point": 20.5,
-                  "price": -117
+                  "name": "Notre Dame Fighting Irish",
+                  "point": -19.5,
+                  "price": -148
                 },
                 {
-                  "name": "NC State Wolfpack",
-                  "point": -20.5,
-                  "price": -106
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 149.5,
-                  "price": -112
-                },
-                {
-                  "name": "Under",
-                  "point": 149.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "6b7546051f151f75d04c67037d323b96",
-      "commence_time": "2026-11-28T18:00:00Z",
-      "home_team": "Georgia Tech Yellow Jackets",
-      "away_team": "Alcorn St Braves",
-      "acc_team": "Georgia Tech",
-      "bookmakers": [
-        {
-          "key": "betonlineag",
-          "title": "BetOnline.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Alcorn St Braves",
-                  "point": 26.5,
-                  "price": -105
-                },
-                {
-                  "name": "Georgia Tech Yellow Jackets",
-                  "point": -26.5,
-                  "price": -115
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 162.0,
-                  "price": -115
-                },
-                {
-                  "name": "Under",
-                  "point": 162.0,
-                  "price": -105
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "lowvig",
-          "title": "LowVig.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:49:40Z",
-              "outcomes": [
-                {
-                  "name": "Alcorn St Braves",
-                  "point": 26.5,
-                  "price": -101
-                },
-                {
-                  "name": "Georgia Tech Yellow Jackets",
-                  "point": -26.5,
-                  "price": -111
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:49:40Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 162.0,
-                  "price": -113
-                },
-                {
-                  "name": "Under",
-                  "point": 162.0,
+                  "name": "Stonehill Skyhawks",
+                  "point": 19.5,
                   "price": -103
                 }
               ]
@@ -380,180 +95,21 @@
           }
         },
         {
-          "key": "draftkings",
-          "title": "DraftKings",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Alcorn St Braves",
-                  "point": 27.5,
-                  "price": -113
-                },
-                {
-                  "name": "Georgia Tech Yellow Jackets",
-                  "point": -27.5,
-                  "price": -107
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 162.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 162.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "betmgm",
-          "title": "BetMGM",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:49:37Z",
-              "outcomes": [
-                {
-                  "name": "Alcorn St Braves",
-                  "point": 27.5,
-                  "price": -110
-                },
-                {
-                  "name": "Georgia Tech Yellow Jackets",
-                  "point": -27.5,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:49:37Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 162.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 162.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:49:38Z",
-              "outcomes": [
-                {
-                  "name": "Alcorn St Braves",
-                  "point": 26.5,
-                  "price": -102
-                },
-                {
-                  "name": "Georgia Tech Yellow Jackets",
-                  "point": -26.5,
-                  "price": -120
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:49:38Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 162.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 162.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "betrivers",
-          "title": "BetRivers",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Alcorn St Braves",
-                  "point": 27.5,
-                  "price": -112
-                },
-                {
-                  "name": "Georgia Tech Yellow Jackets",
-                  "point": -27.5,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 162.5,
-                  "price": -109
-                },
-                {
-                  "name": "Under",
-                  "point": 162.5,
-                  "price": -114
-                }
-              ]
-            }
-          }
-        },
-        {
           "key": "bovada",
           "title": "Bovada",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:48:09Z",
+              "last_update": "2026-11-29T02:52:44Z",
               "outcomes": [
                 {
-                  "name": "Alcorn St Braves",
-                  "point": 27.0,
-                  "price": -110
+                  "name": "Notre Dame Fighting Irish",
+                  "point": -19.5,
+                  "price": 100
                 },
                 {
-                  "name": "Georgia Tech Yellow Jackets",
-                  "point": -27.0,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:48:09Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 162.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 162.5,
-                  "price": -110
+                  "name": "Stonehill Skyhawks",
+                  "point": 19.5,
+                  "price": -130
                 }
               ]
             }
@@ -563,114 +119,27 @@
     },
     {
       "id": "2969a91168251baffa46c87c548deab4",
-      "commence_time": "2026-11-29T01:00:00Z",
+      "commence_time": "2026-11-29T01:12:16Z",
       "home_team": "Minnesota Golden Gophers",
       "away_team": "California Golden Bears",
       "acc_team": "California",
       "bookmakers": [
         {
-          "key": "betonlineag",
-          "title": "BetOnline.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "California Golden Bears",
-                  "point": 6.0,
-                  "price": -110
-                },
-                {
-                  "name": "Minnesota Golden Gophers",
-                  "point": -6.0,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 143.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 143.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "lowvig",
-          "title": "LowVig.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:49:40Z",
-              "outcomes": [
-                {
-                  "name": "California Golden Bears",
-                  "point": 6.0,
-                  "price": -106
-                },
-                {
-                  "name": "Minnesota Golden Gophers",
-                  "point": -6.0,
-                  "price": -106
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:49:40Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 143.5,
-                  "price": -108
-                },
-                {
-                  "name": "Under",
-                  "point": 143.5,
-                  "price": -108
-                }
-              ]
-            }
-          }
-        },
-        {
           "key": "draftkings",
           "title": "DraftKings",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:50:09Z",
+              "last_update": "2026-11-29T02:58:48Z",
               "outcomes": [
                 {
                   "name": "California Golden Bears",
-                  "point": 6.5,
-                  "price": -114
+                  "point": -11.5,
+                  "price": 100
                 },
                 {
                   "name": "Minnesota Golden Gophers",
-                  "point": -6.5,
-                  "price": -106
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 143.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 143.5,
-                  "price": -110
+                  "point": 11.5,
+                  "price": -130
                 }
               ]
             }
@@ -681,32 +150,17 @@
           "title": "FanDuel",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:49:38Z",
+              "last_update": "2026-11-29T02:59:13Z",
               "outcomes": [
                 {
                   "name": "California Golden Bears",
-                  "point": 6.5,
-                  "price": -110
+                  "point": -11.5,
+                  "price": 114
                 },
                 {
                   "name": "Minnesota Golden Gophers",
-                  "point": -6.5,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:49:38Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 143.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 143.5,
-                  "price": -110
+                  "point": 11.5,
+                  "price": -152
                 }
               ]
             }
@@ -717,32 +171,32 @@
           "title": "BetMGM",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:49:37Z",
+              "last_update": "2026-11-29T02:59:13Z",
               "outcomes": [
                 {
                   "name": "California Golden Bears",
-                  "point": 6.5,
-                  "price": -115
+                  "point": -11.5,
+                  "price": -118
                 },
                 {
                   "name": "Minnesota Golden Gophers",
-                  "point": -6.5,
-                  "price": -105
+                  "point": 11.5,
+                  "price": -110
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-11-28T15:49:37Z",
+              "last_update": "2026-11-29T02:59:13Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 143.5,
+                  "point": 123.5,
                   "price": -110
                 },
                 {
                   "name": "Under",
-                  "point": 143.5,
-                  "price": -110
+                  "point": 123.5,
+                  "price": -115
                 }
               ]
             }
@@ -753,68 +207,32 @@
           "title": "BetRivers",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:50:09Z",
+              "last_update": "2026-11-29T02:58:49Z",
               "outcomes": [
                 {
                   "name": "California Golden Bears",
-                  "point": 6.5,
+                  "point": -10.5,
+                  "price": -136
+                },
+                {
+                  "name": "Minnesota Golden Gophers",
+                  "point": 10.5,
+                  "price": -108
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-11-29T02:58:49Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 122.5,
                   "price": -109
                 },
                 {
-                  "name": "Minnesota Golden Gophers",
-                  "point": -6.5,
-                  "price": -114
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 142.5,
-                  "price": -112
-                },
-                {
                   "name": "Under",
-                  "point": 142.5,
-                  "price": -112
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "betus",
-          "title": "BetUS",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:49:37Z",
-              "outcomes": [
-                {
-                  "name": "California Golden Bears",
-                  "point": 6.0,
-                  "price": -110
-                },
-                {
-                  "name": "Minnesota Golden Gophers",
-                  "point": -6.0,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:49:37Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 143.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 143.5,
-                  "price": -110
+                  "point": 122.5,
+                  "price": -127
                 }
               ]
             }
@@ -825,293 +243,17 @@
           "title": "Bovada",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:48:09Z",
+              "last_update": "2026-11-29T02:54:57Z",
               "outcomes": [
                 {
                   "name": "California Golden Bears",
-                  "point": 6.5,
-                  "price": -115
+                  "point": -10.0,
+                  "price": -110
                 },
                 {
                   "name": "Minnesota Golden Gophers",
-                  "point": -6.5,
-                  "price": -105
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:48:09Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 143.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 143.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "ec961e773c72348f784ad65dd8fd83a3",
-      "commence_time": "2026-11-29T01:00:00Z",
-      "home_team": "Notre Dame Fighting Irish",
-      "away_team": "Stonehill Skyhawks",
-      "acc_team": "Notre Dame",
-      "bookmakers": [
-        {
-          "key": "betonlineag",
-          "title": "BetOnline.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Notre Dame Fighting Irish",
-                  "point": -29.5,
-                  "price": -105
-                },
-                {
-                  "name": "Stonehill Skyhawks",
-                  "point": 29.5,
-                  "price": -115
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 148.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 148.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "lowvig",
-          "title": "LowVig.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:49:40Z",
-              "outcomes": [
-                {
-                  "name": "Notre Dame Fighting Irish",
-                  "point": -29.5,
-                  "price": -101
-                },
-                {
-                  "name": "Stonehill Skyhawks",
-                  "point": 29.5,
-                  "price": -111
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:49:40Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 148.5,
-                  "price": -108
-                },
-                {
-                  "name": "Under",
-                  "point": 148.5,
-                  "price": -108
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "draftkings",
-          "title": "DraftKings",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Notre Dame Fighting Irish",
-                  "point": -29.5,
-                  "price": -114
-                },
-                {
-                  "name": "Stonehill Skyhawks",
-                  "point": 29.5,
-                  "price": -106
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 148.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 148.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "betmgm",
-          "title": "BetMGM",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:49:37Z",
-              "outcomes": [
-                {
-                  "name": "Notre Dame Fighting Irish",
-                  "point": -29.5,
-                  "price": -115
-                },
-                {
-                  "name": "Stonehill Skyhawks",
-                  "point": 29.5,
-                  "price": -105
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:49:37Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 148.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 148.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:49:38Z",
-              "outcomes": [
-                {
-                  "name": "Notre Dame Fighting Irish",
-                  "point": -30.5,
-                  "price": -110
-                },
-                {
-                  "name": "Stonehill Skyhawks",
-                  "point": 30.5,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:49:38Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 148.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 148.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "betrivers",
-          "title": "BetRivers",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Notre Dame Fighting Irish",
-                  "point": -30.5,
-                  "price": -110
-                },
-                {
-                  "name": "Stonehill Skyhawks",
-                  "point": 30.5,
-                  "price": -113
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:50:09Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 149.5,
-                  "price": -112
-                },
-                {
-                  "name": "Under",
-                  "point": 149.5,
-                  "price": -112
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-11-28T15:48:09Z",
-              "outcomes": [
-                {
-                  "name": "Notre Dame Fighting Irish",
-                  "point": -30.0,
-                  "price": -110
-                },
-                {
-                  "name": "Stonehill Skyhawks",
-                  "point": 30.0,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-11-28T15:48:09Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 148.5,
-                  "price": -115
-                },
-                {
-                  "name": "Under",
-                  "point": 148.5,
-                  "price": -105
+                  "point": 10.0,
+                  "price": -120
                 }
               ]
             }
@@ -1131,22 +273,22 @@
           "title": "DraftKings",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:50:09Z",
+              "last_update": "2026-11-29T02:58:48Z",
               "outcomes": [
                 {
                   "name": "Creighton Bluejays",
-                  "point": 5.5,
-                  "price": -107
+                  "point": 6.5,
+                  "price": -112
                 },
                 {
                   "name": "Louisville Cardinals",
-                  "point": -5.5,
-                  "price": -113
+                  "point": -6.5,
+                  "price": -108
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-11-28T15:50:09Z",
+              "last_update": "2026-11-29T02:58:48Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -1167,22 +309,22 @@
           "title": "FanDuel",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:49:38Z",
+              "last_update": "2026-11-29T02:59:13Z",
               "outcomes": [
                 {
                   "name": "Creighton Bluejays",
                   "point": 5.5,
-                  "price": -110
+                  "price": -102
                 },
                 {
                   "name": "Louisville Cardinals",
                   "point": -5.5,
-                  "price": -110
+                  "price": -120
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-11-28T15:49:38Z",
+              "last_update": "2026-11-29T02:59:13Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -1203,32 +345,32 @@
           "title": "Bovada",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:48:09Z",
+              "last_update": "2026-11-29T02:57:06Z",
               "outcomes": [
                 {
                   "name": "Creighton Bluejays",
-                  "point": 5.5,
-                  "price": -105
+                  "point": 6.5,
+                  "price": -110
                 },
                 {
                   "name": "Louisville Cardinals",
-                  "point": -5.5,
-                  "price": -115
+                  "point": -6.5,
+                  "price": -110
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-11-28T15:48:09Z",
+              "last_update": "2026-11-29T02:57:06Z",
               "outcomes": [
                 {
                   "name": "Over",
                   "point": 158.5,
-                  "price": -110
+                  "price": -115
                 },
                 {
                   "name": "Under",
                   "point": 158.5,
-                  "price": -110
+                  "price": -105
                 }
               ]
             }
@@ -1239,32 +381,32 @@
           "title": "LowVig.ag",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:49:40Z",
+              "last_update": "2026-11-29T02:58:23Z",
               "outcomes": [
                 {
                   "name": "Creighton Bluejays",
-                  "point": 6.0,
-                  "price": -108
+                  "point": 5.5,
+                  "price": -104
                 },
                 {
                   "name": "Louisville Cardinals",
-                  "point": -6.0,
-                  "price": -104
+                  "point": -5.5,
+                  "price": -108
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-11-28T15:49:40Z",
+              "last_update": "2026-11-29T02:58:23Z",
               "outcomes": [
                 {
                   "name": "Over",
                   "point": 159.0,
-                  "price": -103
+                  "price": -108
                 },
                 {
                   "name": "Under",
                   "point": 159.0,
-                  "price": -113
+                  "price": -108
                 }
               ]
             }
@@ -1275,32 +417,32 @@
           "title": "BetOnline.ag",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:50:09Z",
+              "last_update": "2026-11-29T02:57:56Z",
               "outcomes": [
                 {
                   "name": "Creighton Bluejays",
-                  "point": 6.0,
-                  "price": -112
+                  "point": 5.5,
+                  "price": -108
                 },
                 {
                   "name": "Louisville Cardinals",
-                  "point": -6.0,
-                  "price": -108
+                  "point": -5.5,
+                  "price": -112
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-11-28T15:50:09Z",
+              "last_update": "2026-11-29T02:57:56Z",
               "outcomes": [
                 {
                   "name": "Over",
                   "point": 159.0,
-                  "price": -105
+                  "price": -110
                 },
                 {
                   "name": "Under",
                   "point": 159.0,
-                  "price": -115
+                  "price": -110
                 }
               ]
             }
@@ -1311,7 +453,7 @@
           "title": "BetRivers",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:50:09Z",
+              "last_update": "2026-11-29T02:58:49Z",
               "outcomes": [
                 {
                   "name": "Creighton Bluejays",
@@ -1326,7 +468,7 @@
               ]
             },
             "totals": {
-              "last_update": "2026-11-28T15:50:09Z",
+              "last_update": "2026-11-29T02:58:49Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -1347,7 +489,7 @@
           "title": "BetMGM",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:49:37Z",
+              "last_update": "2026-11-29T02:59:13Z",
               "outcomes": [
                 {
                   "name": "Creighton Bluejays",
@@ -1362,17 +504,17 @@
               ]
             },
             "totals": {
-              "last_update": "2026-11-28T15:49:37Z",
+              "last_update": "2026-11-29T02:59:13Z",
               "outcomes": [
                 {
                   "name": "Over",
                   "point": 158.5,
-                  "price": -110
+                  "price": -115
                 },
                 {
                   "name": "Under",
                   "point": 158.5,
-                  "price": -110
+                  "price": -105
                 }
               ]
             }
@@ -1383,32 +525,293 @@
           "title": "BetUS",
           "markets": {
             "spreads": {
-              "last_update": "2026-11-28T15:49:37Z",
+              "last_update": "2026-11-29T02:59:13Z",
               "outcomes": [
                 {
                   "name": "Creighton Bluejays",
-                  "point": 6.0,
-                  "price": -112
+                  "point": 5.5,
+                  "price": -110
                 },
                 {
                   "name": "Louisville Cardinals",
-                  "point": -6.0,
-                  "price": -108
+                  "point": -5.5,
+                  "price": -110
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-11-28T15:49:37Z",
+              "last_update": "2026-11-29T02:59:13Z",
               "outcomes": [
                 {
                   "name": "Over",
                   "point": 159.0,
-                  "price": -105
+                  "price": -110
                 },
                 {
                   "name": "Under",
                   "point": 159.0,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "0bbc7d3691b970ab8f64500e6a2a9e9a",
+      "commence_time": "2026-11-29T21:00:00Z",
+      "home_team": "Stanford Cardinal",
+      "away_team": "Portland Pilots",
+      "acc_team": "Stanford",
+      "bookmakers": [
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-11-29T02:57:56Z",
+              "outcomes": [
+                {
+                  "name": "Portland Pilots",
+                  "point": 17.0,
+                  "price": -110
+                },
+                {
+                  "name": "Stanford Cardinal",
+                  "point": -17.0,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-11-29T02:57:56Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 147.0,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 147.0,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "lowvig",
+          "title": "LowVig.ag",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-11-29T02:58:23Z",
+              "outcomes": [
+                {
+                  "name": "Portland Pilots",
+                  "point": 17.0,
+                  "price": -106
+                },
+                {
+                  "name": "Stanford Cardinal",
+                  "point": -17.0,
+                  "price": -106
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-11-29T02:58:23Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 147.0,
+                  "price": -108
+                },
+                {
+                  "name": "Under",
+                  "point": 147.0,
+                  "price": -108
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-11-29T02:59:13Z",
+              "outcomes": [
+                {
+                  "name": "Portland Pilots",
+                  "point": 17.5,
+                  "price": -110
+                },
+                {
+                  "name": "Stanford Cardinal",
+                  "point": -17.5,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-11-29T02:59:13Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 145.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 145.5,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-11-29T02:58:48Z",
+              "outcomes": [
+                {
+                  "name": "Portland Pilots",
+                  "point": 17.5,
                   "price": -115
+                },
+                {
+                  "name": "Stanford Cardinal",
+                  "point": -17.5,
+                  "price": -105
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-11-29T02:58:48Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 147.5,
+                  "price": -107
+                },
+                {
+                  "name": "Under",
+                  "point": 147.5,
+                  "price": -113
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-11-29T02:57:06Z",
+              "outcomes": [
+                {
+                  "name": "Portland Pilots",
+                  "point": 17.0,
+                  "price": -110
+                },
+                {
+                  "name": "Stanford Cardinal",
+                  "point": -17.0,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-11-29T02:57:06Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 147.5,
+                  "price": -105
+                },
+                {
+                  "name": "Under",
+                  "point": 147.5,
+                  "price": -115
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-11-29T02:59:13Z",
+              "outcomes": [
+                {
+                  "name": "Portland Pilots",
+                  "point": 17.5,
+                  "price": -115
+                },
+                {
+                  "name": "Stanford Cardinal",
+                  "point": -17.5,
+                  "price": -105
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-11-29T02:59:13Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 146.5,
+                  "price": -115
+                },
+                {
+                  "name": "Under",
+                  "point": 146.5,
+                  "price": -105
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betus",
+          "title": "BetUS",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-11-29T02:59:13Z",
+              "outcomes": [
+                {
+                  "name": "Portland Pilots",
+                  "point": 17.0,
+                  "price": -110
+                },
+                {
+                  "name": "Stanford Cardinal",
+                  "point": -17.0,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-11-29T02:59:13Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 147.0,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 147.0,
+                  "price": -110
                 }
               ]
             }
