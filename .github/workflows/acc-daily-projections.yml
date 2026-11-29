@@ -9,6 +9,7 @@ on:
       - 'scripts/acc_game_identity.py'
       - 'data/game_identity_aliases.json'
       - 'scripts/research_engine.py'
+      - 'scripts/acc_merge_game_logs.py'
       - 'scripts/acc_experimental_models.py'
       - 'scripts/acc_availability.py'
       - 'scripts/acc_opponent_model.py'
