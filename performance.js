@@ -103,6 +103,26 @@ function comparisonPanel(d,pending){
  }
  return panel('Experimental model comparison',html+note(d?.experimental_comparison?.method||'Same-player prospective evaluation only; no backfilled predictions.'));
 }
+
+function uniquePanel(d){
+ const u=d?.unique_opportunities;
+ if(!u)return panel('Unique Betting Opportunities · primary record',note('Awaiting the rebuilt unique-opportunity grading report. Existing all-sportsbook records below are not deduplicated.'));
+ const models=Object.entries(u.models||{}), active=u.active_model, m=u.models?.[active];
+ const label=v=>v==='v4'?'V4 control':v;
+ let body=note(u.method||'');
+ if(m){
+ const s=m.positive_roi||{}, old=m.all_quotes||{};
+ body+='<h4>'+esc(label(active))+' · active model</h4><div class="perf-grid">'+kpi('Unique settled',s.settled??0)+kpi('W–L–P',s.settled?s.wins+'–'+s.losses+'–'+s.pushes:'—')+kpi('Hit rate',percent(s.hit_rate_percent))+kpi('Net P/L',s.settled?pnl(s.profit_units):'—',cls(s.profit_units))+kpi('Realized ROI',percent(s.roi_percent),cls(s.roi_percent))+kpi('Removed quote duplicates',m.duplicates_removed??0)+'</div>';
+ body+=note('All-book comparison: '+(old.settled??0)+' settled · '+(old.wins??0)+'–'+(old.losses??0)+'–'+(old.pushes??0)+' · ROI '+percent(old.roi_percent)+'. '+((s.selections??0)-(s.settled??0))+' unique selections still ungraded.');
+ body+=chart(m.by_date);
+ const tiers=Object.entries(m.by_tier||{}).sort(([a],[b])=>parseFloat(a)-parseFloat(b));
+ if(tiers.length)body+='<h4>Active model · edge calibration</h4>'+table(['Edge tier','Settled','W–L–P','Expected win %','Actual win %','Expected ROI','Realized ROI','Net units'],tiers.map(([k,t])=>[k,t.settled,t.wins+'–'+t.losses+'–'+t.pushes,percent(t.mean_win_probability_percent),percent(t.hit_rate_percent),percent(t.mean_expected_roi_percent),percent(t.roi_percent),pnl(t.profit_units)]));
+ body+=groups('Stat category',m.by_market)+groups('Side',m.by_side)+groups('Game date',m.by_date);
+ }else body+=note('The active model has no archived odds-backed observations yet; no zero record is inferred.');
+ if(models.length)body+='<h4>Unique records by model · do not combine</h4>'+table(['Model','Unique settled','W–L–P','Hit rate','ROI','Net units','All-book settled','All-book ROI'],models.map(([v,x])=>{const s=x.positive_roi||{},a=x.all_quotes||{};return [label(v),s.settled??0,s.settled?s.wins+'–'+s.losses+'–'+s.pushes:'—',percent(s.hit_rate_percent),percent(s.roi_percent),s.settled?pnl(s.profit_units):'—',a.settled??0,percent(a.roi_percent)];}));
+ for(const [v,x] of models){if(v===active)continue;body+='<details><summary>'+esc(label(v))+' · unique edge tiers</summary>'+groups('Expected ROI tier',x.by_tier)+'</details>';}
+ return panel('Unique Betting Opportunities · primary record',body+note('Completed game dates before '+(u.through_date_exclusive||'—')+'. Hypothetical research only; model periods and coverage can differ.'));
+}
 function exactPanel(d){
  if(!d)return panel('Archived Sportsbook Edges',note('Exact-edge grading report is not available. Check the archive and grading workflows.'));
  const m=d.positive_roi||{};
@@ -112,7 +132,7 @@ function exactPanel(d){
  html+=chart(d.by_date);
  for(const [label,obj] of [['Expected ROI tier',d.by_tier],['Stat category',d.by_market],['Sportsbook',d.by_bookmaker],['Model version',d.by_model_version],['Game date',d.by_date]])html+=groups(label,obj);
  html+=note((d.quotes_priced??0)+' priced sides · '+(m.selections??0)+' positive selections · '+((m.selections??0)-(m.settled??0))+' not settled. Report: '+(d.generated_at_utc||'unknown'));
- html+=note(d.method||'');return panel('Archived Sportsbook Edges · performance',html);
+ html+=note(d.method||'');return panel('All Sportsbook Edges · secondary quote-level record',html);
 }
 function latestPanel(d){
  if(!d)return panel('Latest pregame projection accuracy',note('Exact pregame projection report not yet available.'));
@@ -142,7 +162,7 @@ function legacyPanel(d){
  if(!d)return '';
  return '<details class="panel performance-history"><summary>Legacy sportsbook evaluation · projection vs line</summary>'+note('Separate historical method; not the positive-ROI edge strategy.')+note((d.settled??0)+' settled · '+(d.wins??0)+' wins / '+(d.losses??0)+' losses / '+(d.pushes??0)+' pushes · '+(d.settled?pnl(d.profit_units):'—')+' · ROI '+percent(d.roi_percent))+table(['Date','Games checked','Quotes','Unmatched player/market','Selections'],(d.days||[]).slice(-14).reverse().map(x=>[x.date,x.events,x.quotes_offered,x.issues?.unmatched_player_or_market??0,x.hypothetical_selections]))+note(d.caution||'')+'</details>';
 }
-if(typeof module!=='undefined'&&module.exports)module.exports={series,chart,pendingPanel,easternDate,exactPanel,latestPanel,morningPanel,healthPanel,legacyPanel};
+if(typeof module!=='undefined'&&module.exports)module.exports={series,chart,pendingPanel,easternDate,uniquePanel,exactPanel,latestPanel,morningPanel,healthPanel,legacyPanel};
 if(!root.document)return;
 const doc=root.document,el=doc.getElementById('performanceResults');if(!el)return;
 let sequence=0;
@@ -151,7 +171,7 @@ async function load(){
  async function get(name){try{const r=await fetch('data/'+name+'.json?ts='+Date.now(),{cache:'no-store'});return r.ok?await r.json():null;}catch{return null;}}
  const [pending,exact,morning,health,legacy]=await Promise.all(['pregame_pending','pregame_edge_grading','daily_grading','pipeline_health','daily_odds_evaluation'].map(get));
  if(token!==sequence)return;
- el.innerHTML=pendingPanel(pending)+commonCohortPanel(exact)+clvPanel(exact)+comparisonPanel(exact,pending)+exactPanel(exact)+latestPanel(exact)+morningPanel(morning)+healthPanel(health)+legacyPanel(legacy);
+ el.innerHTML=uniquePanel(exact)+pendingPanel(pending)+commonCohortPanel(exact)+clvPanel(exact)+comparisonPanel(exact,pending)+exactPanel(exact)+latestPanel(exact)+morningPanel(morning)+healthPanel(health)+legacyPanel(legacy);
 }
 doc.querySelector('[data-tab="accuracy"]')?.addEventListener('click',load);
 doc.getElementById('refreshPerformance')?.addEventListener('click',load);

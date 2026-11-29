@@ -1,3 +1,4 @@
+import unittest
 import sys, unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
@@ -115,3 +116,35 @@ class ClosingLineTests(unittest.TestCase):
         for records,status in [([early],'no_later_observation'),([early,rec('18:00',-176)],'stale_last_quote'),([early,rec('19:45',-176,updated='16:00')],'stale_last_quote'),([early,rec('20:01',-176)],'no_later_observation')]:
             self.assertEqual(closing_line_report(records,'2026-11-26')['rows'][0]['status'],status)
         self.assertEqual(closing_line_report([early,close],date)['overall']['signals'],0)
+
+ 
+class UniqueOpportunityRegressionTests(unittest.TestCase):
+    def test_one_market_across_books_lines_and_sides_without_outcome_selection(self):
+        from acc_grade_pregame import unique_rows, unique_model_summary
+        def q(book, line, side, edge, result, pnl, market='Points', gid='g1'):
+            return dict(date='2026-11-27',game_id=gid,team='Duke',player='Example Player',
+                        market=market,bookmaker=book,line=line,side=side,american_odds=-110,
+                        expected_roi_percent=edge,win_probability=.6,result=result,profit_units=pnl)
+        rows=[q('a',10.5,'over',12,'win',.909091),
+              q('b',10.5,'over',15,'win',.909091),
+              q('c',11.5,'under',20,'loss',-1),
+              q('a',4.5,'over',7,'win',.909091,'Rebounds'),
+              q('a',10.5,'over',9,'ungraded',None,gid='g2'),
+              q('b',10.5,'over',-2,'win',.909091,gid='g3')]
+        picked=unique_rows(rows)
+        self.assertEqual(len(picked),3)
+        self.assertEqual(next(x for x in picked if x['market']=='Points' and x['game_id']=='g1')['bookmaker'],'c')
+        report=unique_model_summary(rows)
+        self.assertEqual(report['positive_roi']['settled'],2)
+        self.assertEqual(report['positive_roi']['wins'],1)
+        self.assertEqual(report['positive_roi']['losses'],1)
+        self.assertEqual(report['duplicates_removed'],2)
+        self.assertEqual(report['by_tier']['20–30%']['losses'],1)
+
+    def test_ties_are_stable_and_ungraded_best_is_not_replaced(self):
+        from acc_grade_pregame import unique_rows
+        a=dict(date='2026-11-27',game_id='g',team='Duke',player='Example',market='Points',
+               bookmaker='a',line=10.5,side='over',american_odds=-110,expected_roi_percent=10,result='ungraded')
+        b={**a,'bookmaker':'b','result':'win'}
+        self.assertEqual(unique_rows([b,a]),[a])
+        self.assertEqual(unique_rows([a,b]),[a])

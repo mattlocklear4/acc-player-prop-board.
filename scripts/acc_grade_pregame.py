@@ -226,6 +226,75 @@ def grade(records, logs, today):
         errors=[p['stats'][field]['error'] for p in projections if field in p['stats']]
         metrics[field]={'n':len(errors),'mae':round(statistics.mean(map(abs,errors)),3) if errors else None,'bias':round(statistics.mean(errors),3) if errors else None}
     return {'generated_at_utc':dt.datetime.now(dt.timezone.utc).isoformat(),'method':'Latest actually captured pre-tipoff projection per game; latest odds-backed capture per game. Each distinct sportsbook/market/player/line/side priced quote is graded independently; positive expected ROI only in summaries. Flat 1-unit hypothetical stake; correlated quotes are not independent bets. No backfill or post-tipoff repricing.','status':'PARTIAL' if issues or any(q['result']=='ungraded' for q in pos) else 'OK','games':len(latest),'players_graded':len(projections),'projection_metrics':metrics,'quotes_priced':len(quotes),'positive_roi':summary(pos),'by_tier':groups(lambda q:tier(q['expected_roi_percent'])),'by_bookmaker':groups(lambda q:q['bookmaker']),'by_market':groups(lambda q:q['market']),'by_model_version':groups(lambda q:q.get('model_version') or 'unknown'),'by_date':groups(lambda q:q['date']),'issues':issues,'projection_rows':projections,'rows':quotes}
+
+# A model's primary research record must not count the same player's stat
+# multiple times. Choose entirely from archived pregame inputs, never results.
+UNIQUE_METHOD = ('One positive-ROI selection per model, Eastern game date, canonical game, '
+                 'team, player and stat market. From the latest valid odds-backed pregame '
+                 'snapshot choose the highest archived expected ROI across all books, '
+                 'lines and sides; ties use deterministic book/side/line/odds order. '
+                 'Select before considering settlement; ungraded picks stay ungraded. '
+                 'Flat one-unit hypothetical stake. Different players and stats can still '
+                 'be correlated. Model records must not be summed.')
+
+def unique_rows(rows):
+    import math
+    chosen = {}
+    for q in rows:
+        edge = num(q.get('expected_roi_percent'))
+        if edge is None or not math.isfinite(edge) or edge <= 0:
+            continue
+        key = (q.get('date'), q.get('game_id'), norm(q.get('team') or ''),
+               norm(q.get('player') or ''), q.get('market'))
+        if not all(key):
+            continue
+        rank = (-edge, str(q.get('bookmaker') or ''), str(q.get('side') or ''),
+                str(q.get('line')), str(q.get('american_odds')))
+        if key not in chosen or rank < chosen[key][0]:
+            chosen[key] = (rank, q)
+    return [chosen[k][1] for k in sorted(chosen)]
+
+def unique_tier(x):
+    return ('0–5%' if x < 5 else '5–10%' if x < 10 else '10–20%' if x < 20
+            else '20–30%' if x < 30 else '30–40%' if x < 40 else '40%+')
+
+def unique_summary(rows):
+    s = summary(rows)
+    decisions = [q for q in rows if q['result'] in ('win', 'loss')]
+    probs = [q['win_probability'] for q in decisions]
+    s['hit_rate_percent'] = round(100*s['wins']/len(decisions), 2) if decisions else None
+    s['mean_win_probability_percent'] = round(100*statistics.mean(probs), 2) if probs else None
+    return s
+
+def unique_model_summary(rows):
+    pos = [q for q in rows if q['expected_roi_percent'] > 0]
+    chosen = unique_rows(pos)
+    def groups(key):
+        g = defaultdict(list)
+        for q in chosen:
+            g[key(q)].append(q)
+        return {k: unique_summary(v) for k,v in sorted(g.items())}
+    return {'positive_roi': unique_summary(chosen), 'all_quotes': summary(pos),
+            'duplicates_removed': len(pos)-len(chosen),
+            'by_tier': groups(lambda q: unique_tier(q['expected_roi_percent'])),
+            'by_market': groups(lambda q: q['market']),
+            'by_side': groups(lambda q: q['side']),
+            'by_date': groups(lambda q: q['date'])}
+
+def unique_opportunity_report(records, logs, today, base):
+    from acc_combined_model import ACTIVE_VERSION
+    _, latest_odds, _ = select_snapshots(records, lambda date: date < today)
+    pools = defaultdict(list)
+    for _, r in latest_odds.values():
+        for version, quotes in (r.get('experimental_quotes') or {}).items():
+            if quotes:
+                pools[version].append({**r, 'quotes': quotes, 'experimental_quotes': {}})
+    models = {'v4': unique_model_summary(base['rows'])}
+    for version, snapshots in sorted(pools.items()):
+        models[version] = unique_model_summary(grade(snapshots, logs, today)['rows'])
+    return {'method': UNIQUE_METHOD, 'active_model': ACTIVE_VERSION,
+            'through_date_exclusive': today, 'models': models}
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--pending-only',action='store_true')
@@ -252,6 +321,7 @@ def main():
     from acc_model_comparison import compare
     result['experimental_comparison']=compare(records,logs,today)
     result['closing_line_value']=closing_line_report(records,today)
+    result['unique_opportunities']=unique_opportunity_report(records,logs,today,result)
     OUT.write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps({'games':result['games'],'players_graded':result['players_graded'],'positive_roi':result['positive_roi']}))
 if __name__=='__main__':main()
