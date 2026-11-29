@@ -80,6 +80,50 @@ class HybridTests(unittest.TestCase):
         self.assertEqual(len(rows),1)
         self.assertIn('ambiguous ESPN',issues['Duke'][0])
 
+class GameDateReconciliationTests(unittest.TestCase):
+    def fixtures(self):
+        c=dict(season='2027',team='Louisville',opponent="St. John's",player='Karter Knox',
+               minutes='22',points='15',reb='2',assists='2',three_pm='1',
+               game_id='378719',game_date='2026-11-27',athlete_id='200',athlete_source_id='531')
+        e={**c,'source':'ESPN_UNOFFICIAL','team':'Louisville Cardinals',
+           'opponent':"St. John's Red Storm",'game_id':'espn_530',
+           'game_date':'2026-11-26','athlete_id':'531'}
+        t={**e,'opponent':'Tennessee Volunteers','game_id':'espn_534','game_date':'2026-11-27',
+           'minutes':'29','points':'14','reb':'3'}
+        return c,e,t
+
+    def test_consecutive_games_utc_rollover(self):
+        c,e,t=self.fixtures()
+        rows,issues,coverage=merge_current_games([c],[e,t],'2026-11-28')
+        self.assertEqual([(x['game_date'],x['reb']) for x in rows],[('2026-11-26','2'),('2026-11-27','3')])
+        self.assertEqual([x['athlete_id'] for x in rows],['200','200'])
+        self.assertEqual(coverage['Louisville']['merged_games'],2)
+        self.assertEqual(issues,{})
+
+    def test_target_day_excluded_even_with_adjacent_utc_date(self):
+        c,e,t=self.fixtures()
+        rows,_,_=merge_current_games([c],[e,t],'2026-11-27')
+        self.assertEqual([(x['game_date'],x['reb']) for x in rows],[('2026-11-26','2')])
+
+    def test_explicit_start_timestamp_normalizes_without_espn(self):
+        c,_,_=self.fixtures()
+        c['game_start_utc']='2026-11-27T02:00:00Z'
+        rows,_,_=merge_current_games([c],[],'2026-11-27')
+        self.assertEqual([x['game_date'] for x in rows],['2026-11-26'])
+
+    def test_disputed_legacy_match_does_not_double_count(self):
+        c,e,t=self.fixtures()
+        e['reb']='9'
+        rows,issues,_=merge_current_games([c],[e,t],'2026-11-28')
+        self.assertEqual(rows,[])
+        self.assertTrue(any('unverified adjacent-day' in x for x in issues['Louisville']))
+
+    def test_same_day_unrelated_unresolved_games_are_quarantined(self):
+        c,e,t=self.fixtures()
+        rows,issues,_=merge_current_games([c],[t],'2026-11-28')
+        self.assertEqual(rows,[])
+        self.assertTrue(any('ambiguous same-day' in x for x in issues['Louisville']))
+
 class RegulationMinutesTests(unittest.TestCase):
     def check_rotation(self, raw):
         allocated=allocate_team_minutes(raw)
