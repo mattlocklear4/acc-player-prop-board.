@@ -22,13 +22,44 @@ def cb(endpoint,params={}):
     return req('https://api.collegebasketballdata.com/'+endpoint+'?'+urllib.parse.urlencode(params),{'Authorization':'Bearer '+os.environ['CBBD_API_KEY'],'Accept':'application/json'})
 def odds(endpoint,params={}):
     return req('https://api.the-odds-api.com/v4/'+endpoint+'?'+urllib.parse.urlencode({'apiKey':os.environ['ODDS_API_KEY'],**params}),{'Accept':'application/json'})
-def team_index(teams):
+def team_index(teams,schedule=()):
     index=defaultdict(set)
     for t in teams:
         id=t.get('id');school=t.get('school');mascot=t.get('mascot')
         if id is None or not school:continue
         for name in [school, str(school)+' '+str(mascot or ''),t.get('abbreviation')]:
             if name:index[norm(name)].add(id)
+    for g in schedule:
+        for side in ('home','away'):
+            id=g.get(side+'TeamId');name=g.get(side+'Team')
+            if id is not None and name:index[norm(name)].add(id)
+    # Explicit school/mascot aliases; resolve only if exactly one directory identity.
+    groups=[
+      ('Western Illinois','Western Illinois Leathernecks'),
+      ('Houston Christian','Houston Christian Huskies','Houston Baptist','Houston Baptist Huskies'),
+      ('Washington State','Washington St.','Washington State Cougars'),
+      ('Murray State','Murray St.','Murray State Racers'),
+      ('Montana State','Montana St.','Montana State Bobcats'),
+      ('South Dakota','South Dakota Coyotes'),
+      ('Binghamton','Binghamton Bearcats'),
+      ('Fairleigh Dickinson','Fairleigh Dickinson Knights','FDU','FDU Knights'),
+      ('Lindenwood','Lindenwood Lions'),
+      ('Missouri State','Missouri St.','Missouri State Bears'),
+      ('Chicago State','Chicago St.','Chicago State Cougars'),
+      ('Evansville','Evansville Purple Aces'),
+      ('Montana','Montana Grizzlies'),
+      ('Arizona State','Arizona St.','Arizona State Sun Devils'),
+      ('Southeast Missouri','Southeast Missouri State','SE Missouri State','Southeast Missouri State Redhawks','Southeast Missouri Redhawks','SE Missouri State Redhawks','SE Missouri St. Redhawks','SEMO Redhawks'),
+      ('Wichita State','Wichita St.','Wichita State Shockers'),
+      ('Florida A&M','Florida A&M Rattlers','Florida AM'),
+      ('Kennesaw State','Kennesaw St.','Kennesaw State Owls'),
+      ('Rider','Rider Broncs'),
+      ('Connecticut','UConn','Connecticut Huskies','UConn Huskies'),
+      ('NC State','North Carolina State','NC State Wolfpack','North Carolina State Wolfpack')]
+    for group in groups:
+        ids=set().union(*(index.get(norm(x),set()) for x in group))
+        if len(ids)==1:
+            for x in group:index[norm(x)]=set(ids)
     # Explicit reviewed provider spelling alternatives.
     for a,b in [('Connecticut Huskies','UConn Huskies'),('NC State Wolfpack','North Carolina State Wolfpack'),('Southeast Missouri State Redhawks','Southeast Missouri Redhawks'),('Houston Baptist Huskies','Houston Christian Huskies'),('Fairleigh Dickinson Knights','FDU Knights'),('Miami Hurricanes','Miami (FL) Hurricanes')]:
         ids=index.get(norm(a),set())|index.get(norm(b),set())
@@ -46,7 +77,11 @@ def match(schedule,events,index,at):
     for e in events:
         if dt(e['commence_time'])<=at:continue
         h,a=unique_team(index,e['home_team']),unique_team(index,e['away_team'])
-        if h is None or a is None:seen['unmapped_team']+=1;continue
+        if h is None or a is None:
+            seen['unmapped_team']+=1
+            if h is None:seen['unmapped:'+e['home_team']]+=1
+            if a is None:seen['unmapped:'+e['away_team']]+=1
+            continue
         candidates=[g for g in pairs.get((h,a),[]) if abs((dt(g['startDate'])-dt(e['commence_time'])).total_seconds())<=900]
         if len(candidates)!=1:seen['no_unique_oriented_tip_match']+=1;continue
         g=candidates[0]
@@ -78,7 +113,7 @@ def snapshot(teams):
     events,h,ot=odds('sports/basketball_ncaab/odds/',{'bookmakers':','.join([*BOOKS,*EXTRA]),'markets':'totals','oddsFormat':'american','dateFormat':'iso','commenceTimeFrom':stamp(start),'commenceTimeTo':stamp(end)})
     if not all(isinstance(x,list) and len(x)<3000 for x in (games,lines,events)):raise ValueError('Unexpected response or cap')
     if abs((ot-ct).total_seconds())>60:raise ValueError('Receipts too far apart')
-    matched,excluded,eligible=match(games,events,team_index(teams),max(ct,ot))
+    matched,excluded,eligible=match(games,events,team_index(teams,games),max(ct,ot))
     idx=defaultdict(list)
     for r in lines:idx[r['gameId']].append(r)
     coverage=Counter();cbcoverage=Counter();rows=[];book_rows=defaultdict(list)
