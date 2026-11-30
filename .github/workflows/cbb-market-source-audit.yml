@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/cbb-market-source-audit.yml'
+      - 'research/market_source_audit.py'
+      - 'tests/test_market_source_audit.py'
   schedule:
     - cron: '40 1,13,17 * * *'
 permissions:
