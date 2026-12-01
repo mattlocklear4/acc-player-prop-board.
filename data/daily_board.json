@@ -1,11 +1,11 @@
 {
-  "date_eastern": "2026-11-29",
-  "generated_at_utc": "2026-11-29T22:00:09.705916+00:00",
-  "schedule_status": "FALLBACK_CBBD",
+  "date_eastern": "2026-11-30",
+  "generated_at_utc": "2026-12-01T00:09:58.778860+00:00",
+  "schedule_status": "OK_ESPN_CANONICAL",
   "kenpom_source": {
     "source": "supabase_snapshot",
-    "snapshot_id": "819057ec-f217-4a3d-8a9d-3dcd6d4cd5f0",
-    "imported_at": "2026-11-28T13:57:58.004181+00:00",
+    "snapshot_id": "03fe5019-45df-4fa5-90eb-b4462432b22c",
+    "imported_at": "2026-11-30T18:18:55.945169+00:00",
     "source_as_of": null,
     "team_count": 365
   },
