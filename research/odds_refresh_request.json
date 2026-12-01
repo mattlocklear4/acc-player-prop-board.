@@ -1,5 +1,5 @@
 {
-  "date_eastern": "2026-11-28",
-  "request_id": "2026-11-28-morning-full-slate",
-  "reason": "Morning snapshot missing at 10:04 ET; request regular full-slate collection before earliest tip"
+  "date_eastern": "2026-12-01",
+  "request_id": "2026-12-01-auto-recovery-full-slate",
+  "reason": "Recover overdue initial player prop snapshot; regular full slate, no additional cap changes"
 }

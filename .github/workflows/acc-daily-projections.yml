@@ -21,6 +21,11 @@ on:
       - 'scripts/supabase_kenpom.py'
       - 'research/projection_refresh_request.json'
       - '.github/workflows/acc-daily-projections.yml'
+  # Recover a missing daily board from independent upstream completions.
+  workflow_run:
+    workflows: ['ACC Schedule Dry Run (v2.3)', 'ACC daily pipeline health']
+    types: [completed]
+    branches: [main]
   schedule:
     - cron: '0 13 * * *'
     - cron: '0 14 * * *'
@@ -34,10 +39,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -46,19 +54,25 @@ jobs:
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-          POLL_ONLY: ${{ github.event_name == 'schedule' && github.event.schedule == '7,22,37,52 * * * *' }}
+          POLL_ONLY: ${{ github.event_name == 'workflow_run' || (github.event_name == 'schedule' && github.event.schedule == '7,22,37,52 * * * *') }}
         run: |
           python - <<'PY'
           import os,json,sys
           from datetime import datetime,timezone
           from pathlib import Path
+          from zoneinfo import ZoneInfo
           sys.path.insert(0,'scripts')
           refresh=True
           if os.environ.get('POLL_ONLY','').lower()=='true':
-              from supabase_kenpom import fetch_latest_kenpom
-              _,meta=fetch_latest_kenpom(datetime.now(timezone.utc))
-              board=json.loads(Path('data/daily_board.json').read_text())
-              refresh=(board.get('kenpom_source') or {}).get('snapshot_id')!=meta['snapshot_id']
+              path=Path('data/daily_board.json')
+              board=json.loads(path.read_text()) if path.exists() else {}
+              today=datetime.now(ZoneInfo('America/New_York')).date().isoformat()
+              if board.get('date_eastern')!=today:
+                  refresh=True
+              else:
+                  from supabase_kenpom import fetch_latest_kenpom
+                  _,meta=fetch_latest_kenpom(datetime.now(timezone.utc))
+                  refresh=(board.get('kenpom_source') or {}).get('snapshot_id')!=meta['snapshot_id']
           print('Projection refresh required:',refresh)
           with open(os.environ['GITHUB_OUTPUT'],'a') as f:
               f.write('refresh='+str(refresh).lower()+'\n')

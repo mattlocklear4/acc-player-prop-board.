@@ -5,15 +5,23 @@ on:
     branches: [main]
     paths:
       - 'research/odds_refresh_request.json'
+  # Event-driven fallback: recover a missed odds cron after upstream completion.
+  workflow_run:
+    workflows: ['ACC daily pregame projections', 'ACC Schedule Dry Run (v2.3)', 'ACC Vegas odds snapshots', 'ACC daily pipeline health']
+    types: [completed]
+    branches: [main]
   schedule:
     - cron: '7,37 * * * *'
+    - cron: '18,48 * * * *'
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: acc-daily-odds
   cancel-in-progress: false
 jobs:
   collect:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -25,6 +33,7 @@ jobs:
         env:
           MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
           REQUEST_PUSH: ${{ github.event_name == 'push' }}
+          REPAIR_CRON: ${{ github.event_name == 'schedule' && github.event.schedule == '18,48 * * * *' }}
         run: |
           python - <<'PY' >> "$GITHUB_OUTPUT"
           import datetime,os,json,pathlib,sys
@@ -48,6 +57,7 @@ jobs:
               valid_request=request.get('date_eastern')==today
           allowed=upcoming and (exists or manual or valid_request or initial_collection_due(board,n))
           if requested and not valid_request:allowed=False
+          if os.environ.get('REPAIR_CRON','').lower()=='true' and exists:allowed=False
           print('run='+str(allowed).lower())
           print('date='+today)
           PY
@@ -84,6 +94,7 @@ jobs:
             node scripts/acc_capture_pregame.cjs
           fi
       - name: Publish immutable morning odds, intraday observations and pre-tip captures
+        id: publish
         if: always() && steps.gate.outputs.run == 'true'
         env:
           TODAY: ${{ steps.gate.outputs.date }}
@@ -109,10 +120,15 @@ jobs:
             git add data/odds_snapshots/ data/archives/pregame/
             if git diff --cached --quiet; then exit 0; fi
             git commit -m 'Archive ACC intraday sportsbook observations and exact pregame quotes'
-            if git push origin HEAD:main; then exit 0; fi
+            if git push origin HEAD:main; then echo "changed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
             if [ "$attempt" -eq 3 ]; then exit 1; fi
             sleep 3
           done
+      - name: Deploy new odds and archived selections
+        if: always() && steps.publish.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-pages.yml --ref main
       - uses: actions/upload-artifact@v4
         if: always() && steps.gate.outputs.run == 'true'
         with:
