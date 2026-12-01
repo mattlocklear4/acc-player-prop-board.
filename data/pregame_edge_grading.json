@@ -1,34 +1,34 @@
 {
-  "generated_at_utc": "2026-11-29T21:56:25.900188+00:00",
+  "generated_at_utc": "2026-12-01T00:21:18.462927+00:00",
   "method": "Latest actually captured pre-tipoff projection per game; latest odds-backed capture per game. Each distinct sportsbook/market/player/line/side priced quote is graded independently; positive expected ROI only in summaries. Flat 1-unit hypothetical stake; correlated quotes are not independent bets. No backfill or post-tipoff repricing.",
   "status": "PARTIAL",
-  "games": 22,
-  "players_graded": 194,
+  "games": 24,
+  "players_graded": 216,
   "projection_metrics": {
     "Minutes": {
-      "n": 194,
-      "mae": 5.229,
-      "bias": -2.227
+      "n": 216,
+      "mae": 5.095,
+      "bias": -2.113
     },
     "Points": {
-      "n": 194,
-      "mae": 3.989,
-      "bias": -0.346
+      "n": 216,
+      "mae": 3.888,
+      "bias": -0.408
     },
     "Rebounds": {
-      "n": 194,
-      "mae": 1.89,
-      "bias": -0.228
+      "n": 216,
+      "mae": 1.829,
+      "bias": -0.253
     },
     "Assists": {
-      "n": 194,
-      "mae": 1.007,
-      "bias": -0.071
+      "n": 216,
+      "mae": 1.02,
+      "bias": -0.115
     },
     "Threes": {
-      "n": 194,
-      "mae": 0.718,
-      "bias": -0.134
+      "n": 216,
+      "mae": 0.72,
+      "bias": -0.177
     }
   },
   "quotes_priced": 370,
@@ -897,6 +897,30 @@
       "date": "2026-11-28",
       "game_id": "espn_event_401920536",
       "player": "Will Hanke",
+      "reason": "missing_or_ambiguous_final_player"
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "Elise Assui",
+      "reason": "missing_or_ambiguous_final_player"
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "JD Jones",
+      "reason": "missing_or_ambiguous_final_player"
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "Jalen Crawford",
+      "reason": "missing_or_ambiguous_final_player"
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "Shon Abaev",
       "reason": "missing_or_ambiguous_final_player"
     }
   ],
@@ -7688,6 +7712,776 @@
           "projection": 1.0953503925657238,
           "actual": 1.0,
           "error": 0.09535039256572375
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "player": "Aidan Cammann",
+      "team": "Stanford",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:33:35.522816+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 14.8,
+          "actual": 16.0,
+          "error": -1.1999999999999993
+        },
+        "Points": {
+          "projection": 4.6637499183709235,
+          "actual": 9.0,
+          "error": -4.3362500816290765
+        },
+        "Rebounds": {
+          "projection": 2.1546648031345565,
+          "actual": 3.0,
+          "error": -0.8453351968654435
+        },
+        "Assists": {
+          "projection": 0.7072390150584318,
+          "actual": 0.0,
+          "error": 0.7072390150584318
+        },
+        "Threes": {
+          "projection": 0.37874259365443425,
+          "actual": 1.0,
+          "error": -0.6212574063455658
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "player": "Anthony Batson Jr.",
+      "team": "Stanford",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:33:35.522816+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 4.9,
+          "actual": 1.0,
+          "error": 3.9000000000000004
+        },
+        "Points": {
+          "projection": 0.42499471733775057,
+          "actual": 0.0,
+          "error": 0.42499471733775057
+        },
+        "Rebounds": {
+          "projection": 0.20799088939857285,
+          "actual": 0.0,
+          "error": 0.20799088939857285
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "player": "Austin Maurer",
+      "team": "Stanford",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:33:35.522816+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 20.8,
+          "actual": 24.0,
+          "error": -3.1999999999999993
+        },
+        "Points": {
+          "projection": 8.216239690193579,
+          "actual": 3.0,
+          "error": 5.216239690193579
+        },
+        "Rebounds": {
+          "projection": 4.0550104200243355,
+          "actual": 7.0,
+          "error": -2.9449895799756645
+        },
+        "Assists": {
+          "projection": 0.4892398955138069,
+          "actual": 1.0,
+          "error": -0.5107601044861931
+        },
+        "Threes": {
+          "projection": 0.3939746843313485,
+          "actual": 1.0,
+          "error": -0.6060253156686515
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "player": "Aziz Olajuwon",
+      "team": "Stanford",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:33:35.522816+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 24.1,
+          "actual": 19.0,
+          "error": 5.100000000000001
+        },
+        "Points": {
+          "projection": 8.516842075559397,
+          "actual": 5.0,
+          "error": 3.5168420755593974
+        },
+        "Rebounds": {
+          "projection": 4.997501332271283,
+          "actual": 2.0,
+          "error": 2.997501332271283
+        },
+        "Assists": {
+          "projection": 0.6503464507468073,
+          "actual": 0.0,
+          "error": 0.6503464507468073
+        },
+        "Threes": {
+          "projection": 1.2810647060152756,
+          "actual": 1.0,
+          "error": 0.28106470601527556
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "player": "Christian Bliss",
+      "team": "Stanford",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:33:35.522816+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 16.9,
+          "actual": 13.0,
+          "error": 3.8999999999999986
+        },
+        "Points": {
+          "projection": 6.903708719009392,
+          "actual": 5.0,
+          "error": 1.9037087190093924
+        },
+        "Rebounds": {
+          "projection": 2.6934028915465267,
+          "actual": 2.0,
+          "error": 0.6934028915465267
+        },
+        "Assists": {
+          "projection": 2.7431003560636795,
+          "actual": 0.0,
+          "error": 2.7431003560636795
+        },
+        "Threes": {
+          "projection": 1.2286000982961989,
+          "actual": 1.0,
+          "error": 0.22860009829619887
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "player": "Donavin Young",
+      "team": "Stanford",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:33:35.522816+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 5.9,
+          "actual": 11.0,
+          "error": -5.1
+        },
+        "Points": {
+          "projection": 1.1468734995240455,
+          "actual": 0.0,
+          "error": 1.1468734995240455
+        },
+        "Rebounds": {
+          "projection": 1.1667464921748518,
+          "actual": 3.0,
+          "error": -1.8332535078251482
+        },
+        "Assists": {
+          "projection": 0.2475730549737734,
+          "actual": 1.0,
+          "error": -0.7524269450262266
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "player": "Drew Anderson",
+      "team": "Stanford",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:33:35.522816+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 3.7,
+          "actual": 6.0,
+          "error": -2.3
+        },
+        "Points": {
+          "projection": 1.9254862703873599,
+          "actual": 2.0,
+          "error": -0.07451372961264013
+        },
+        "Rebounds": {
+          "projection": 0.0,
+          "actual": 2.0,
+          "error": -2.0
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "player": "Elias Obenyah",
+      "team": "Stanford",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:33:35.522816+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 11.0,
+          "actual": 25.0,
+          "error": -14.0
+        },
+        "Points": {
+          "projection": 3.516428594182321,
+          "actual": 19.0,
+          "error": -15.48357140581768
+        },
+        "Rebounds": {
+          "projection": 1.436329698801029,
+          "actual": 2.0,
+          "error": -0.563670301198971
+        },
+        "Assists": {
+          "projection": 0.6662808006314996,
+          "actual": 3.0,
+          "error": -2.3337191993685003
+        },
+        "Threes": {
+          "projection": 0.32906624678413665,
+          "actual": 3.0,
+          "error": -2.6709337532158632
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "player": "Evan Stinson",
+      "team": "Stanford",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:33:35.522816+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 19.1,
+          "actual": 16.0,
+          "error": 3.1000000000000014
+        },
+        "Points": {
+          "projection": 5.447266348975828,
+          "actual": 5.0,
+          "error": 0.44726634897582773
+        },
+        "Rebounds": {
+          "projection": 1.8732081187020606,
+          "actual": 2.0,
+          "error": -0.1267918812979394
+        },
+        "Assists": {
+          "projection": 1.1924151229403757,
+          "actual": 2.0,
+          "error": -0.8075848770596243
+        },
+        "Threes": {
+          "projection": 0.5047853295608361,
+          "actual": 0.0,
+          "error": 0.5047853295608361
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "player": "Isaiah Rogers",
+      "team": "Stanford",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:33:35.522816+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 13.6,
+          "actual": 13.0,
+          "error": 0.5999999999999996
+        },
+        "Points": {
+          "projection": 3.4101103408850157,
+          "actual": 2.0,
+          "error": 1.4101103408850157
+        },
+        "Rebounds": {
+          "projection": 0.9877796968116487,
+          "actual": 2.0,
+          "error": -1.0122203031883514
+        },
+        "Assists": {
+          "projection": 0.6290908493909918,
+          "actual": 1.0,
+          "error": -0.3709091506090082
+        },
+        "Threes": {
+          "projection": 0.3744524340854616,
+          "actual": 0.0,
+          "error": 0.3744524340854616
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "player": "Julius Price",
+      "team": "Stanford",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:33:35.522816+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 31.8,
+          "actual": 31.0,
+          "error": 0.8000000000000007
+        },
+        "Points": {
+          "projection": 17.1100773333691,
+          "actual": 22.0,
+          "error": -4.889922666630898
+        },
+        "Rebounds": {
+          "projection": 3.6042520052041414,
+          "actual": 5.0,
+          "error": -1.3957479947958586
+        },
+        "Assists": {
+          "projection": 1.6494262427219937,
+          "actual": 5.0,
+          "error": -3.3505737572780063
+        },
+        "Threes": {
+          "projection": 1.5534752400879872,
+          "actual": 5.0,
+          "error": -3.4465247599120126
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "player": "Nick Townsend",
+      "team": "Stanford",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:33:35.522816+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 32.5,
+          "actual": 22.0,
+          "error": 10.5
+        },
+        "Points": {
+          "projection": 12.249455275229359,
+          "actual": 9.0,
+          "error": 3.2494552752293586
+        },
+        "Rebounds": {
+          "projection": 6.7218428551570755,
+          "actual": 7.0,
+          "error": -0.27815714484292453
+        },
+        "Assists": {
+          "projection": 4.473183038610218,
+          "actual": 5.0,
+          "error": -0.5268169613897822
+        },
+        "Threes": {
+          "projection": 0.5494378996385876,
+          "actual": 1.0,
+          "error": -0.4505621003614124
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "player": "Tallis Toure",
+      "team": "Stanford",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:33:35.522816+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 0.9,
+          "actual": 1.0,
+          "error": -0.09999999999999998
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Rebounds": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "Alex Steen",
+      "team": "Florida State",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:24:51.587635+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 14.8,
+          "actual": 19.0,
+          "error": -4.199999999999999
+        },
+        "Points": {
+          "projection": 6.111697387566022,
+          "actual": 7.0,
+          "error": -0.8883026124339777
+        },
+        "Rebounds": {
+          "projection": 4.216280219205421,
+          "actual": 3.0,
+          "error": 1.2162802192054212
+        },
+        "Assists": {
+          "projection": 1.1490793749694879,
+          "actual": 1.0,
+          "error": 0.14907937496948787
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "Amare Robinson",
+      "team": "Florida State",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:24:51.587635+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 1.6,
+          "actual": 2.0,
+          "error": -0.3999999999999999
+        },
+        "Points": {
+          "projection": 0.6586397389277391,
+          "actual": 0.0,
+          "error": 0.6586397389277391
+        },
+        "Rebounds": {
+          "projection": 0.6335104895104896,
+          "actual": 0.0,
+          "error": 0.6335104895104896
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "Anthony Robinson II",
+      "team": "Florida State",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:24:51.587635+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 24.1,
+          "actual": 28.0,
+          "error": -3.8999999999999986
+        },
+        "Points": {
+          "projection": 12.257863434485389,
+          "actual": 8.0,
+          "error": 4.2578634344853885
+        },
+        "Rebounds": {
+          "projection": 4.289425665680473,
+          "actual": 4.0,
+          "error": 0.289425665680473
+        },
+        "Assists": {
+          "projection": 2.7680481946386952,
+          "actual": 8.0,
+          "error": -5.231951805361305
+        },
+        "Threes": {
+          "projection": 0.5963907342657343,
+          "actual": 0.0,
+          "error": 0.5963907342657343
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "Brandon Bass Jr.",
+      "team": "Florida State",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:24:51.587635+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 14.1,
+          "actual": 25.0,
+          "error": -10.9
+        },
+        "Points": {
+          "projection": 6.84729290393923,
+          "actual": 12.0,
+          "error": -5.15270709606077
+        },
+        "Rebounds": {
+          "projection": 1.495779347979302,
+          "actual": 6.0,
+          "error": -4.504220652020698
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 2.0,
+          "error": -2.0
+        },
+        "Threes": {
+          "projection": 1.2316287955005452,
+          "actual": 4.0,
+          "error": -2.768371204499455
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "Cooper Schwieger",
+      "team": "Florida State",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:24:51.587635+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 13.0,
+          "actual": 13.0,
+          "error": 0.0
+        },
+        "Points": {
+          "projection": 2.431919422938173,
+          "actual": 3.0,
+          "error": -0.5680805770618269
+        },
+        "Rebounds": {
+          "projection": 2.794962234734962,
+          "actual": 1.0,
+          "error": 1.794962234734962
+        },
+        "Assists": {
+          "projection": 0.42507708251344617,
+          "actual": 0.0,
+          "error": 0.42507708251344617
+        },
+        "Threes": {
+          "projection": 0.15479955650410196,
+          "actual": 1.0,
+          "error": -0.8452004434958981
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "Kam Taylor",
+      "team": "Florida State",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:24:51.587635+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 27.0,
+          "actual": 24.0,
+          "error": 3.0
+        },
+        "Points": {
+          "projection": 11.178597860893433,
+          "actual": 11.0,
+          "error": 0.17859786089343288
+        },
+        "Rebounds": {
+          "projection": 3.0305680356158873,
+          "actual": 2.0,
+          "error": 1.0305680356158873
+        },
+        "Assists": {
+          "projection": 2.1206895370327885,
+          "actual": 3.0,
+          "error": -0.8793104629672115
+        },
+        "Threes": {
+          "projection": 0.5067404551327844,
+          "actual": 1.0,
+          "error": -0.49325954486721557
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "Marcis Ponder",
+      "team": "Florida State",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:24:51.587635+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 18.7,
+          "actual": 20.0,
+          "error": -1.3000000000000007
+        },
+        "Points": {
+          "projection": 7.427017912764772,
+          "actual": 14.0,
+          "error": -6.572982087235228
+        },
+        "Rebounds": {
+          "projection": 8.383679347826085,
+          "actual": 10.0,
+          "error": -1.6163206521739149
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "Martay Barnes",
+      "team": "Florida State",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:24:51.587635+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 11.3,
+          "actual": 18.0,
+          "error": -6.699999999999999
+        },
+        "Points": {
+          "projection": 3.884652137192106,
+          "actual": 6.0,
+          "error": -2.115347862807894
+        },
+        "Rebounds": {
+          "projection": 1.1711229902576057,
+          "actual": 1.0,
+          "error": 0.1711229902576057
+        },
+        "Assists": {
+          "projection": 1.739470836355003,
+          "actual": 2.0,
+          "error": -0.2605291636449969
+        },
+        "Threes": {
+          "projection": 0.6931136064789911,
+          "actual": 2.0,
+          "error": -1.3068863935210089
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "Sebastian Rancik",
+      "team": "Florida State",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-11-29T19:24:51.587635+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 28.1,
+          "actual": 30.0,
+          "error": -1.8999999999999986
+        },
+        "Points": {
+          "projection": 20.557219420142918,
+          "actual": 24.0,
+          "error": -3.4427805798570823
+        },
+        "Rebounds": {
+          "projection": 4.711720304836203,
+          "actual": 7.0,
+          "error": -2.288279695163797
+        },
+        "Assists": {
+          "projection": 2.2336209120727077,
+          "actual": 0.0,
+          "error": 2.2336209120727077
+        },
+        "Threes": {
+          "projection": 0.9980873295557764,
+          "actual": 2.0,
+          "error": -1.0019126704442236
         }
       }
     }
@@ -17974,76 +18768,76 @@
     "models": {
       "v5-rotation-participation": {
         "control_model": "v4 control",
-        "paired_players": 194,
+        "paired_players": 216,
         "projection_metrics": {
           "Minutes": {
             "control": {
-              "n": 194,
-              "mae": 5.229,
-              "rmse": 6.522,
-              "bias": -2.227
+              "n": 216,
+              "mae": 5.095,
+              "rmse": 6.411,
+              "bias": -2.113
             },
             "experimental": {
-              "n": 194,
-              "mae": 5.107,
-              "rmse": 6.727,
-              "bias": -1.513
+              "n": 216,
+              "mae": 5.038,
+              "rmse": 6.657,
+              "bias": -1.469
             }
           },
           "Points": {
             "control": {
-              "n": 194,
-              "mae": 3.989,
-              "rmse": 5.415,
-              "bias": -0.346
+              "n": 216,
+              "mae": 3.888,
+              "rmse": 5.329,
+              "bias": -0.408
             },
             "experimental": {
-              "n": 194,
-              "mae": 4.178,
-              "rmse": 5.72,
-              "bias": -0.064
+              "n": 216,
+              "mae": 4.05,
+              "rmse": 5.604,
+              "bias": -0.149
             }
           },
           "Rebounds": {
             "control": {
-              "n": 194,
-              "mae": 1.89,
-              "rmse": 2.427,
-              "bias": -0.228
+              "n": 216,
+              "mae": 1.829,
+              "rmse": 2.364,
+              "bias": -0.253
             },
             "experimental": {
-              "n": 194,
-              "mae": 1.922,
-              "rmse": 2.467,
-              "bias": -0.089
+              "n": 216,
+              "mae": 1.856,
+              "rmse": 2.4,
+              "bias": -0.122
             }
           },
           "Assists": {
             "control": {
-              "n": 194,
-              "mae": 1.007,
-              "rmse": 1.45,
-              "bias": -0.071
+              "n": 216,
+              "mae": 1.02,
+              "rmse": 1.48,
+              "bias": -0.115
             },
             "experimental": {
-              "n": 194,
-              "mae": 1.039,
-              "rmse": 1.489,
-              "bias": -0.01
+              "n": 216,
+              "mae": 1.051,
+              "rmse": 1.524,
+              "bias": -0.059
             }
           },
           "Threes": {
             "control": {
-              "n": 194,
-              "mae": 0.718,
-              "rmse": 1.118,
-              "bias": -0.134
+              "n": 216,
+              "mae": 0.72,
+              "rmse": 1.127,
+              "bias": -0.177
             },
             "experimental": {
-              "n": 194,
-              "mae": 0.716,
-              "rmse": 1.118,
-              "bias": -0.096
+              "n": 216,
+              "mae": 0.717,
+              "rmse": 1.125,
+              "bias": -0.141
             }
           }
         },
@@ -18131,76 +18925,76 @@
       },
       "v6-rotation-shot-volume": {
         "control_model": "v4 control",
-        "paired_players": 194,
+        "paired_players": 216,
         "projection_metrics": {
           "Minutes": {
             "control": {
-              "n": 194,
-              "mae": 5.229,
-              "rmse": 6.522,
-              "bias": -2.227
+              "n": 216,
+              "mae": 5.095,
+              "rmse": 6.411,
+              "bias": -2.113
             },
             "experimental": {
-              "n": 194,
-              "mae": 5.107,
-              "rmse": 6.727,
-              "bias": -1.513
+              "n": 216,
+              "mae": 5.038,
+              "rmse": 6.657,
+              "bias": -1.469
             }
           },
           "Points": {
             "control": {
-              "n": 194,
-              "mae": 3.989,
-              "rmse": 5.415,
-              "bias": -0.346
+              "n": 216,
+              "mae": 3.888,
+              "rmse": 5.329,
+              "bias": -0.408
             },
             "experimental": {
-              "n": 194,
-              "mae": 4.098,
-              "rmse": 5.63,
-              "bias": -0.23
+              "n": 216,
+              "mae": 4.008,
+              "rmse": 5.542,
+              "bias": -0.295
             }
           },
           "Rebounds": {
             "control": {
-              "n": 194,
-              "mae": 1.89,
-              "rmse": 2.427,
-              "bias": -0.228
+              "n": 216,
+              "mae": 1.829,
+              "rmse": 2.364,
+              "bias": -0.253
             },
             "experimental": {
-              "n": 194,
-              "mae": 1.922,
-              "rmse": 2.467,
-              "bias": -0.089
+              "n": 216,
+              "mae": 1.856,
+              "rmse": 2.4,
+              "bias": -0.122
             }
           },
           "Assists": {
             "control": {
-              "n": 194,
-              "mae": 1.007,
-              "rmse": 1.45,
-              "bias": -0.071
+              "n": 216,
+              "mae": 1.02,
+              "rmse": 1.48,
+              "bias": -0.115
             },
             "experimental": {
-              "n": 194,
-              "mae": 1.039,
-              "rmse": 1.489,
-              "bias": -0.01
+              "n": 216,
+              "mae": 1.051,
+              "rmse": 1.524,
+              "bias": -0.059
             }
           },
           "Threes": {
             "control": {
-              "n": 194,
-              "mae": 0.718,
-              "rmse": 1.118,
-              "bias": -0.134
+              "n": 216,
+              "mae": 0.72,
+              "rmse": 1.127,
+              "bias": -0.177
             },
             "experimental": {
-              "n": 194,
-              "mae": 0.719,
-              "rmse": 1.086,
-              "bias": -0.073
+              "n": 216,
+              "mae": 0.722,
+              "rmse": 1.101,
+              "bias": -0.114
             }
           }
         },
@@ -18433,76 +19227,76 @@
       },
       "v8-opponent-specific": {
         "control_model": "v6-rotation-shot-volume",
-        "paired_players": 119,
+        "paired_players": 141,
         "projection_metrics": {
           "Minutes": {
             "control": {
-              "n": 119,
-              "mae": 4.527,
-              "rmse": 5.922,
-              "bias": -1.703
+              "n": 141,
+              "mae": 4.512,
+              "rmse": 5.936,
+              "bias": -1.607
             },
             "experimental": {
-              "n": 119,
-              "mae": 4.527,
-              "rmse": 5.922,
-              "bias": -1.703
+              "n": 141,
+              "mae": 4.512,
+              "rmse": 5.936,
+              "bias": -1.607
             }
           },
           "Points": {
             "control": {
-              "n": 119,
-              "mae": 4.158,
-              "rmse": 5.583,
-              "bias": -0.271
+              "n": 141,
+              "mae": 4.012,
+              "rmse": 5.454,
+              "bias": -0.364
             },
             "experimental": {
-              "n": 119,
-              "mae": 4.13,
-              "rmse": 5.551,
-              "bias": -0.256
+              "n": 141,
+              "mae": 3.992,
+              "rmse": 5.434,
+              "bias": -0.387
             }
           },
           "Rebounds": {
             "control": {
-              "n": 119,
-              "mae": 1.891,
-              "rmse": 2.47,
-              "bias": 0.29
+              "n": 141,
+              "mae": 1.796,
+              "rmse": 2.367,
+              "bias": 0.18
             },
             "experimental": {
-              "n": 119,
-              "mae": 1.899,
-              "rmse": 2.481,
-              "bias": 0.296
+              "n": 141,
+              "mae": 1.803,
+              "rmse": 2.377,
+              "bias": 0.178
             }
           },
           "Assists": {
             "control": {
-              "n": 119,
-              "mae": 0.995,
-              "rmse": 1.413,
-              "bias": 0.024
+              "n": 141,
+              "mae": 1.02,
+              "rmse": 1.481,
+              "bias": -0.055
             },
             "experimental": {
-              "n": 119,
-              "mae": 0.982,
-              "rmse": 1.391,
-              "bias": 0.015
+              "n": 141,
+              "mae": 1.01,
+              "rmse": 1.465,
+              "bias": -0.066
             }
           },
           "Threes": {
             "control": {
-              "n": 119,
-              "mae": 0.763,
-              "rmse": 1.1,
-              "bias": -0.077
+              "n": 141,
+              "mae": 0.761,
+              "rmse": 1.121,
+              "bias": -0.14
             },
             "experimental": {
-              "n": 119,
+              "n": 141,
               "mae": 0.76,
-              "rmse": 1.101,
-              "bias": -0.084
+              "rmse": 1.124,
+              "bias": -0.148
             }
           }
         },
@@ -18590,76 +19384,76 @@
       },
       "v9-intelligent-rotation": {
         "control_model": "v6-rotation-shot-volume",
-        "paired_players": 133,
+        "paired_players": 155,
         "projection_metrics": {
           "Minutes": {
             "control": {
-              "n": 133,
-              "mae": 4.553,
-              "rmse": 5.895,
-              "bias": -1.705
+              "n": 155,
+              "mae": 4.535,
+              "rmse": 5.911,
+              "bias": -1.617
             },
             "experimental": {
-              "n": 133,
-              "mae": 4.612,
-              "rmse": 5.98,
-              "bias": -1.695
+              "n": 155,
+              "mae": 4.586,
+              "rmse": 5.984,
+              "bias": -1.608
             }
           },
           "Points": {
             "control": {
-              "n": 133,
-              "mae": 4.103,
-              "rmse": 5.525,
-              "bias": -0.392
+              "n": 155,
+              "mae": 3.977,
+              "rmse": 5.415,
+              "bias": -0.459
             },
             "experimental": {
-              "n": 133,
-              "mae": 4.072,
-              "rmse": 5.547,
-              "bias": -0.386
+              "n": 155,
+              "mae": 3.951,
+              "rmse": 5.434,
+              "bias": -0.454
             }
           },
           "Rebounds": {
             "control": {
-              "n": 133,
-              "mae": 1.853,
-              "rmse": 2.422,
-              "bias": 0.1
+              "n": 155,
+              "mae": 1.772,
+              "rmse": 2.333,
+              "bias": 0.027
             },
             "experimental": {
-              "n": 133,
-              "mae": 1.855,
-              "rmse": 2.425,
-              "bias": 0.1
+              "n": 155,
+              "mae": 1.774,
+              "rmse": 2.336,
+              "bias": 0.028
             }
           },
           "Assists": {
             "control": {
-              "n": 133,
-              "mae": 1.005,
-              "rmse": 1.455,
-              "bias": -0.05
+              "n": 155,
+              "mae": 1.026,
+              "rmse": 1.509,
+              "bias": -0.111
             },
             "experimental": {
-              "n": 133,
-              "mae": 0.999,
-              "rmse": 1.454,
-              "bias": -0.053
+              "n": 155,
+              "mae": 1.021,
+              "rmse": 1.508,
+              "bias": -0.114
             }
           },
           "Threes": {
             "control": {
-              "n": 133,
-              "mae": 0.759,
-              "rmse": 1.122,
-              "bias": -0.106
+              "n": 155,
+              "mae": 0.757,
+              "rmse": 1.138,
+              "bias": -0.159
             },
             "experimental": {
-              "n": 133,
-              "mae": 0.757,
-              "rmse": 1.123,
-              "bias": -0.107
+              "n": 155,
+              "mae": 0.755,
+              "rmse": 1.138,
+              "bias": -0.159
             }
           }
         },
@@ -18747,76 +19541,76 @@
       },
       "v10-player-distributions": {
         "control_model": "v6-rotation-shot-volume",
-        "paired_players": 133,
+        "paired_players": 155,
         "projection_metrics": {
           "Minutes": {
             "control": {
-              "n": 133,
-              "mae": 4.553,
-              "rmse": 5.895,
-              "bias": -1.705
+              "n": 155,
+              "mae": 4.535,
+              "rmse": 5.911,
+              "bias": -1.617
             },
             "experimental": {
-              "n": 133,
-              "mae": 4.553,
-              "rmse": 5.895,
-              "bias": -1.705
+              "n": 155,
+              "mae": 4.535,
+              "rmse": 5.911,
+              "bias": -1.617
             }
           },
           "Points": {
             "control": {
-              "n": 133,
-              "mae": 4.103,
-              "rmse": 5.525,
-              "bias": -0.392
+              "n": 155,
+              "mae": 3.977,
+              "rmse": 5.415,
+              "bias": -0.459
             },
             "experimental": {
-              "n": 133,
-              "mae": 4.103,
-              "rmse": 5.525,
-              "bias": -0.392
+              "n": 155,
+              "mae": 3.977,
+              "rmse": 5.415,
+              "bias": -0.459
             }
           },
           "Rebounds": {
             "control": {
-              "n": 133,
-              "mae": 1.853,
-              "rmse": 2.422,
-              "bias": 0.1
+              "n": 155,
+              "mae": 1.772,
+              "rmse": 2.333,
+              "bias": 0.027
             },
             "experimental": {
-              "n": 133,
-              "mae": 1.853,
-              "rmse": 2.422,
-              "bias": 0.1
+              "n": 155,
+              "mae": 1.772,
+              "rmse": 2.333,
+              "bias": 0.027
             }
           },
           "Assists": {
             "control": {
-              "n": 133,
-              "mae": 1.005,
-              "rmse": 1.455,
-              "bias": -0.05
+              "n": 155,
+              "mae": 1.026,
+              "rmse": 1.509,
+              "bias": -0.111
             },
             "experimental": {
-              "n": 133,
-              "mae": 1.005,
-              "rmse": 1.455,
-              "bias": -0.05
+              "n": 155,
+              "mae": 1.026,
+              "rmse": 1.509,
+              "bias": -0.111
             }
           },
           "Threes": {
             "control": {
-              "n": 133,
-              "mae": 0.759,
-              "rmse": 1.122,
-              "bias": -0.106
+              "n": 155,
+              "mae": 0.757,
+              "rmse": 1.138,
+              "bias": -0.159
             },
             "experimental": {
-              "n": 133,
-              "mae": 0.759,
-              "rmse": 1.122,
-              "bias": -0.106
+              "n": 155,
+              "mae": 0.757,
+              "rmse": 1.138,
+              "bias": -0.159
             }
           }
         },
@@ -18904,76 +19698,76 @@
       },
       "v11-combined": {
         "control_model": "v4 control",
-        "paired_players": 119,
+        "paired_players": 141,
         "projection_metrics": {
           "Minutes": {
             "control": {
-              "n": 119,
-              "mae": 4.871,
-              "rmse": 6.009,
-              "bias": -2.638
+              "n": 141,
+              "mae": 4.722,
+              "rmse": 5.909,
+              "bias": -2.399
             },
             "experimental": {
-              "n": 119,
-              "mae": 4.593,
-              "rmse": 6.016,
-              "bias": -1.692
+              "n": 141,
+              "mae": 4.568,
+              "rmse": 6.015,
+              "bias": -1.598
             }
           },
           "Points": {
             "control": {
-              "n": 119,
-              "mae": 4.036,
-              "rmse": 5.431,
-              "bias": -0.42
+              "n": 141,
+              "mae": 3.874,
+              "rmse": 5.296,
+              "bias": -0.504
             },
             "experimental": {
-              "n": 119,
-              "mae": 4.095,
-              "rmse": 5.574,
-              "bias": -0.249
+              "n": 141,
+              "mae": 3.962,
+              "rmse": 5.454,
+              "bias": -0.382
             }
           },
           "Rebounds": {
             "control": {
-              "n": 119,
-              "mae": 1.857,
-              "rmse": 2.409,
-              "bias": 0.109
+              "n": 141,
+              "mae": 1.769,
+              "rmse": 2.313,
+              "bias": 0.018
             },
             "experimental": {
-              "n": 119,
-              "mae": 1.902,
-              "rmse": 2.485,
-              "bias": 0.296
+              "n": 141,
+              "mae": 1.806,
+              "rmse": 2.38,
+              "bias": 0.179
             }
           },
           "Assists": {
             "control": {
-              "n": 119,
-              "mae": 0.942,
-              "rmse": 1.344,
-              "bias": -0.051
+              "n": 141,
+              "mae": 0.972,
+              "rmse": 1.41,
+              "bias": -0.122
             },
             "experimental": {
-              "n": 119,
-              "mae": 0.975,
-              "rmse": 1.39,
-              "bias": 0.012
+              "n": 141,
+              "mae": 1.004,
+              "rmse": 1.464,
+              "bias": -0.07
             }
           },
           "Threes": {
             "control": {
-              "n": 119,
-              "mae": 0.755,
-              "rmse": 1.138,
-              "bias": -0.131
+              "n": 141,
+              "mae": 0.752,
+              "rmse": 1.149,
+              "bias": -0.197
             },
             "experimental": {
-              "n": 119,
+              "n": 141,
               "mae": 0.758,
-              "rmse": 1.101,
-              "bias": -0.085
+              "rmse": 1.124,
+              "bias": -0.149
             }
           }
         },
@@ -19061,76 +19855,76 @@
       },
       "v12-active-minutes": {
         "control_model": "v11-combined",
-        "paired_players": 71,
+        "paired_players": 93,
         "projection_metrics": {
           "Minutes": {
             "control": {
-              "n": 71,
-              "mae": 4.342,
-              "rmse": 5.901,
-              "bias": -1.951
+              "n": 93,
+              "mae": 4.363,
+              "rmse": 5.927,
+              "bias": -1.746
             },
             "experimental": {
-              "n": 71,
-              "mae": 3.88,
-              "rmse": 5.14,
-              "bias": -1.241
+              "n": 93,
+              "mae": 3.971,
+              "rmse": 5.268,
+              "bias": -1.029
             }
           },
           "Points": {
             "control": {
-              "n": 71,
-              "mae": 4.124,
-              "rmse": 5.404,
-              "bias": 0.072
+              "n": 93,
+              "mae": 3.915,
+              "rmse": 5.257,
+              "bias": -0.205
             },
             "experimental": {
-              "n": 71,
-              "mae": 3.995,
-              "rmse": 5.248,
-              "bias": 0.428
+              "n": 93,
+              "mae": 3.869,
+              "rmse": 5.143,
+              "bias": 0.133
             }
           },
           "Rebounds": {
             "control": {
-              "n": 71,
-              "mae": 1.817,
-              "rmse": 2.433,
-              "bias": 0.097
+              "n": 93,
+              "mae": 1.691,
+              "rmse": 2.282,
+              "bias": -0.034
             },
             "experimental": {
-              "n": 71,
-              "mae": 1.858,
-              "rmse": 2.469,
-              "bias": 0.206
+              "n": 93,
+              "mae": 1.718,
+              "rmse": 2.308,
+              "bias": 0.072
             }
           },
           "Assists": {
             "control": {
-              "n": 71,
-              "mae": 0.938,
-              "rmse": 1.327,
-              "bias": -0.068
+              "n": 93,
+              "mae": 0.99,
+              "rmse": 1.457,
+              "bias": -0.172
             },
             "experimental": {
-              "n": 71,
-              "mae": 0.917,
-              "rmse": 1.286,
-              "bias": -0.013
+              "n": 93,
+              "mae": 0.965,
+              "rmse": 1.403,
+              "bias": -0.121
             }
           },
           "Threes": {
             "control": {
-              "n": 71,
-              "mae": 0.825,
-              "rmse": 1.193,
-              "bias": -0.077
+              "n": 93,
+              "mae": 0.809,
+              "rmse": 1.204,
+              "bias": -0.175
             },
             "experimental": {
-              "n": 71,
-              "mae": 0.828,
-              "rmse": 1.169,
-              "bias": -0.046
+              "n": 93,
+              "mae": 0.816,
+              "rmse": 1.188,
+              "bias": -0.145
             }
           }
         },
@@ -19227,8 +20021,8 @@
         "v10-player-distributions",
         "v11-combined"
       ],
-      "paired_players": 119,
-      "projection_games": 13,
+      "paired_players": 141,
+      "projection_games": 15,
       "paired_settled_quote_sides": 322,
       "unique_outcomes": 141,
       "quote_games": 11,
@@ -19236,34 +20030,34 @@
         "v4": {
           "projection_metrics": {
             "Minutes": {
-              "n": 119,
-              "mae": 4.871,
-              "rmse": 6.009,
-              "bias": -2.638
+              "n": 141,
+              "mae": 4.722,
+              "rmse": 5.909,
+              "bias": -2.399
             },
             "Points": {
-              "n": 119,
-              "mae": 4.036,
-              "rmse": 5.431,
-              "bias": -0.42
+              "n": 141,
+              "mae": 3.874,
+              "rmse": 5.296,
+              "bias": -0.504
             },
             "Rebounds": {
-              "n": 119,
-              "mae": 1.857,
-              "rmse": 2.409,
-              "bias": 0.109
+              "n": 141,
+              "mae": 1.769,
+              "rmse": 2.313,
+              "bias": 0.018
             },
             "Assists": {
-              "n": 119,
-              "mae": 0.942,
-              "rmse": 1.344,
-              "bias": -0.051
+              "n": 141,
+              "mae": 0.972,
+              "rmse": 1.41,
+              "bias": -0.122
             },
             "Threes": {
-              "n": 119,
-              "mae": 0.755,
-              "rmse": 1.138,
-              "bias": -0.131
+              "n": 141,
+              "mae": 0.752,
+              "rmse": 1.149,
+              "bias": -0.197
             }
           },
           "calibration": {
@@ -19393,34 +20187,34 @@
         "v5-rotation-participation": {
           "projection_metrics": {
             "Minutes": {
-              "n": 119,
-              "mae": 4.527,
-              "rmse": 5.922,
-              "bias": -1.703
+              "n": 141,
+              "mae": 4.512,
+              "rmse": 5.936,
+              "bias": -1.607
             },
             "Points": {
-              "n": 119,
-              "mae": 4.2,
-              "rmse": 5.65,
-              "bias": -0.046
+              "n": 141,
+              "mae": 4.0,
+              "rmse": 5.481,
+              "bias": -0.178
             },
             "Rebounds": {
-              "n": 119,
-              "mae": 1.891,
-              "rmse": 2.47,
-              "bias": 0.29
+              "n": 141,
+              "mae": 1.796,
+              "rmse": 2.367,
+              "bias": 0.18
             },
             "Assists": {
-              "n": 119,
-              "mae": 0.995,
-              "rmse": 1.413,
-              "bias": 0.024
+              "n": 141,
+              "mae": 1.02,
+              "rmse": 1.481,
+              "bias": -0.055
             },
             "Threes": {
-              "n": 119,
-              "mae": 0.748,
-              "rmse": 1.139,
-              "bias": -0.083
+              "n": 141,
+              "mae": 0.744,
+              "rmse": 1.146,
+              "bias": -0.154
             }
           },
           "calibration": {
@@ -19550,34 +20344,34 @@
         "v6-rotation-shot-volume": {
           "projection_metrics": {
             "Minutes": {
-              "n": 119,
-              "mae": 4.527,
-              "rmse": 5.922,
-              "bias": -1.703
+              "n": 141,
+              "mae": 4.512,
+              "rmse": 5.936,
+              "bias": -1.607
             },
             "Points": {
-              "n": 119,
-              "mae": 4.158,
-              "rmse": 5.583,
-              "bias": -0.271
+              "n": 141,
+              "mae": 4.012,
+              "rmse": 5.454,
+              "bias": -0.364
             },
             "Rebounds": {
-              "n": 119,
-              "mae": 1.891,
-              "rmse": 2.47,
-              "bias": 0.29
+              "n": 141,
+              "mae": 1.796,
+              "rmse": 2.367,
+              "bias": 0.18
             },
             "Assists": {
-              "n": 119,
-              "mae": 0.995,
-              "rmse": 1.413,
-              "bias": 0.024
+              "n": 141,
+              "mae": 1.02,
+              "rmse": 1.481,
+              "bias": -0.055
             },
             "Threes": {
-              "n": 119,
-              "mae": 0.763,
-              "rmse": 1.1,
-              "bias": -0.077
+              "n": 141,
+              "mae": 0.761,
+              "rmse": 1.121,
+              "bias": -0.14
             }
           },
           "calibration": {
@@ -19707,34 +20501,34 @@
         "v8-opponent-specific": {
           "projection_metrics": {
             "Minutes": {
-              "n": 119,
-              "mae": 4.527,
-              "rmse": 5.922,
-              "bias": -1.703
+              "n": 141,
+              "mae": 4.512,
+              "rmse": 5.936,
+              "bias": -1.607
             },
             "Points": {
-              "n": 119,
-              "mae": 4.13,
-              "rmse": 5.551,
-              "bias": -0.256
+              "n": 141,
+              "mae": 3.992,
+              "rmse": 5.434,
+              "bias": -0.387
             },
             "Rebounds": {
-              "n": 119,
-              "mae": 1.899,
-              "rmse": 2.481,
-              "bias": 0.296
+              "n": 141,
+              "mae": 1.803,
+              "rmse": 2.377,
+              "bias": 0.178
             },
             "Assists": {
-              "n": 119,
-              "mae": 0.982,
-              "rmse": 1.391,
-              "bias": 0.015
+              "n": 141,
+              "mae": 1.01,
+              "rmse": 1.465,
+              "bias": -0.066
             },
             "Threes": {
-              "n": 119,
+              "n": 141,
               "mae": 0.76,
-              "rmse": 1.101,
-              "bias": -0.084
+              "rmse": 1.124,
+              "bias": -0.148
             }
           },
           "calibration": {
@@ -19864,34 +20658,34 @@
         "v9-intelligent-rotation": {
           "projection_metrics": {
             "Minutes": {
-              "n": 119,
-              "mae": 4.593,
-              "rmse": 6.016,
-              "bias": -1.692
+              "n": 141,
+              "mae": 4.568,
+              "rmse": 6.015,
+              "bias": -1.598
             },
             "Points": {
-              "n": 119,
-              "mae": 4.124,
-              "rmse": 5.607,
-              "bias": -0.264
+              "n": 141,
+              "mae": 3.983,
+              "rmse": 5.474,
+              "bias": -0.358
             },
             "Rebounds": {
-              "n": 119,
-              "mae": 1.893,
-              "rmse": 2.473,
-              "bias": 0.29
+              "n": 141,
+              "mae": 1.798,
+              "rmse": 2.369,
+              "bias": 0.181
             },
             "Assists": {
-              "n": 119,
-              "mae": 0.988,
-              "rmse": 1.412,
-              "bias": 0.02
+              "n": 141,
+              "mae": 1.014,
+              "rmse": 1.479,
+              "bias": -0.058
             },
             "Threes": {
-              "n": 119,
-              "mae": 0.762,
-              "rmse": 1.1,
-              "bias": -0.078
+              "n": 141,
+              "mae": 0.759,
+              "rmse": 1.121,
+              "bias": -0.141
             }
           },
           "calibration": {
@@ -20021,34 +20815,34 @@
         "v10-player-distributions": {
           "projection_metrics": {
             "Minutes": {
-              "n": 119,
-              "mae": 4.527,
-              "rmse": 5.922,
-              "bias": -1.703
+              "n": 141,
+              "mae": 4.512,
+              "rmse": 5.936,
+              "bias": -1.607
             },
             "Points": {
-              "n": 119,
-              "mae": 4.158,
-              "rmse": 5.583,
-              "bias": -0.271
+              "n": 141,
+              "mae": 4.012,
+              "rmse": 5.454,
+              "bias": -0.364
             },
             "Rebounds": {
-              "n": 119,
-              "mae": 1.891,
-              "rmse": 2.47,
-              "bias": 0.29
+              "n": 141,
+              "mae": 1.796,
+              "rmse": 2.367,
+              "bias": 0.18
             },
             "Assists": {
-              "n": 119,
-              "mae": 0.995,
-              "rmse": 1.413,
-              "bias": 0.024
+              "n": 141,
+              "mae": 1.02,
+              "rmse": 1.481,
+              "bias": -0.055
             },
             "Threes": {
-              "n": 119,
-              "mae": 0.763,
-              "rmse": 1.1,
-              "bias": -0.077
+              "n": 141,
+              "mae": 0.761,
+              "rmse": 1.121,
+              "bias": -0.14
             }
           },
           "calibration": {
@@ -20178,34 +20972,34 @@
         "v11-combined": {
           "projection_metrics": {
             "Minutes": {
-              "n": 119,
-              "mae": 4.593,
-              "rmse": 6.016,
-              "bias": -1.692
+              "n": 141,
+              "mae": 4.568,
+              "rmse": 6.015,
+              "bias": -1.598
             },
             "Points": {
-              "n": 119,
-              "mae": 4.095,
-              "rmse": 5.574,
-              "bias": -0.249
+              "n": 141,
+              "mae": 3.962,
+              "rmse": 5.454,
+              "bias": -0.382
             },
             "Rebounds": {
-              "n": 119,
-              "mae": 1.902,
-              "rmse": 2.485,
-              "bias": 0.296
+              "n": 141,
+              "mae": 1.806,
+              "rmse": 2.38,
+              "bias": 0.179
             },
             "Assists": {
-              "n": 119,
-              "mae": 0.975,
-              "rmse": 1.39,
-              "bias": 0.012
+              "n": 141,
+              "mae": 1.004,
+              "rmse": 1.464,
+              "bias": -0.07
             },
             "Threes": {
-              "n": 119,
+              "n": 141,
               "mae": 0.758,
-              "rmse": 1.101,
-              "bias": -0.085
+              "rmse": 1.124,
+              "bias": -0.149
             }
           },
           "calibration": {
@@ -41249,7 +42043,7 @@
   "unique_opportunities": {
     "method": "One positive-ROI selection per model, Eastern game date, canonical game, team, player and stat market. From the latest valid odds-backed pregame snapshot choose the highest archived expected ROI across all books, lines and sides; ties use deterministic book/side/line/odds order. Select before considering settlement; ungraded picks stay ungraded. Flat one-unit hypothetical stake. Different players and stats can still be correlated. Model records must not be summed.",
     "active_model": "v12-active-minutes",
-    "through_date_exclusive": "2026-11-29",
+    "through_date_exclusive": "2026-11-30",
     "models": {
       "v4": {
         "positive_roi": {
