@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-11-29T21:52:07.625986+00:00",
+  "generated_at_utc": "2026-12-01T00:21:00.742537+00:00",
   "status": "PARTIAL",
-  "players_graded": 323,
-  "projected_players": 454,
+  "players_graded": 345,
+  "projected_players": 480,
   "days": [
     {
       "date": "2026-11-21",
@@ -75,33 +75,42 @@
       "projected_players": 59,
       "issues": 19,
       "snapshot_utc": "2026-11-28T12:05:02.099147+00:00"
+    },
+    {
+      "date": "2026-11-29",
+      "games": 2,
+      "games_with_final_logs": 2,
+      "players_graded": 22,
+      "projected_players": 26,
+      "issues": 4,
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00"
     }
   ],
   "metrics": {
     "Minutes": {
-      "n": 323,
-      "mae": 5.48,
-      "bias": -1.15
+      "n": 345,
+      "mae": 5.38,
+      "bias": -1.147
     },
     "Points": {
-      "n": 322,
-      "mae": 4.189,
-      "bias": -0.002
+      "n": 344,
+      "mae": 4.112,
+      "bias": -0.063
     },
     "Rebounds": {
-      "n": 322,
-      "mae": 1.886,
-      "bias": -0.002
+      "n": 344,
+      "mae": 1.848,
+      "bias": -0.032
     },
     "Assists": {
-      "n": 322,
-      "mae": 1.038,
-      "bias": -0.003
+      "n": 344,
+      "mae": 1.044,
+      "bias": -0.036
     },
     "Threes": {
-      "n": 322,
-      "mae": 0.674,
-      "bias": -0.067
+      "n": 344,
+      "mae": 0.678,
+      "bias": -0.099
     }
   },
   "issues": [
@@ -805,6 +814,30 @@
       "date": "2026-11-28",
       "game_id": "espn_event_401920536",
       "player": "Will Hanke",
+      "reason": "player_not_uniquely_matched"
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "Elise Assui",
+      "reason": "player_not_uniquely_matched"
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "JD Jones",
+      "reason": "player_not_uniquely_matched"
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "Jalen Crawford",
+      "reason": "player_not_uniquely_matched"
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "player": "Shon Abaev",
       "reason": "player_not_uniquely_matched"
     }
   ],
@@ -12091,6 +12124,776 @@
           "projection": 1.134,
           "actual": 1.0,
           "error": 0.134
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "team": "Florida State",
+      "player": "Alex Steen",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T20:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 14.8,
+          "actual": 19.0,
+          "error": -4.2
+        },
+        "Points": {
+          "projection": 6.112,
+          "actual": 7.0,
+          "error": -0.888
+        },
+        "Rebounds": {
+          "projection": 4.216,
+          "actual": 3.0,
+          "error": 1.216
+        },
+        "Assists": {
+          "projection": 1.149,
+          "actual": 1.0,
+          "error": 0.149
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "team": "Florida State",
+      "player": "Amare Robinson",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T20:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 1.6,
+          "actual": 2.0,
+          "error": -0.4
+        },
+        "Points": {
+          "projection": 0.659,
+          "actual": 0.0,
+          "error": 0.659
+        },
+        "Rebounds": {
+          "projection": 0.634,
+          "actual": 0.0,
+          "error": 0.634
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "team": "Florida State",
+      "player": "Anthony Robinson II",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T20:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 24.1,
+          "actual": 28.0,
+          "error": -3.9
+        },
+        "Points": {
+          "projection": 12.258,
+          "actual": 8.0,
+          "error": 4.258
+        },
+        "Rebounds": {
+          "projection": 4.289,
+          "actual": 4.0,
+          "error": 0.289
+        },
+        "Assists": {
+          "projection": 2.768,
+          "actual": 8.0,
+          "error": -5.232
+        },
+        "Threes": {
+          "projection": 0.596,
+          "actual": 0.0,
+          "error": 0.596
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "team": "Florida State",
+      "player": "Brandon Bass Jr.",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T20:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 14.1,
+          "actual": 25.0,
+          "error": -10.9
+        },
+        "Points": {
+          "projection": 6.847,
+          "actual": 12.0,
+          "error": -5.153
+        },
+        "Rebounds": {
+          "projection": 1.496,
+          "actual": 6.0,
+          "error": -4.504
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 2.0,
+          "error": -2.0
+        },
+        "Threes": {
+          "projection": 1.232,
+          "actual": 4.0,
+          "error": -2.768
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "team": "Florida State",
+      "player": "Cooper Schwieger",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T20:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 13.0,
+          "actual": 13.0,
+          "error": 0.0
+        },
+        "Points": {
+          "projection": 2.432,
+          "actual": 3.0,
+          "error": -0.568
+        },
+        "Rebounds": {
+          "projection": 2.795,
+          "actual": 1.0,
+          "error": 1.795
+        },
+        "Assists": {
+          "projection": 0.425,
+          "actual": 0.0,
+          "error": 0.425
+        },
+        "Threes": {
+          "projection": 0.155,
+          "actual": 1.0,
+          "error": -0.845
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "team": "Florida State",
+      "player": "Kam Taylor",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T20:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 27.0,
+          "actual": 24.0,
+          "error": 3.0
+        },
+        "Points": {
+          "projection": 11.179,
+          "actual": 11.0,
+          "error": 0.179
+        },
+        "Rebounds": {
+          "projection": 3.031,
+          "actual": 2.0,
+          "error": 1.031
+        },
+        "Assists": {
+          "projection": 2.121,
+          "actual": 3.0,
+          "error": -0.879
+        },
+        "Threes": {
+          "projection": 0.507,
+          "actual": 1.0,
+          "error": -0.493
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "team": "Florida State",
+      "player": "Marcis Ponder",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T20:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 18.7,
+          "actual": 20.0,
+          "error": -1.3
+        },
+        "Points": {
+          "projection": 7.427,
+          "actual": 14.0,
+          "error": -6.573
+        },
+        "Rebounds": {
+          "projection": 8.384,
+          "actual": 10.0,
+          "error": -1.616
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "team": "Florida State",
+      "player": "Martay Barnes",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T20:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 11.3,
+          "actual": 18.0,
+          "error": -6.7
+        },
+        "Points": {
+          "projection": 3.885,
+          "actual": 6.0,
+          "error": -2.115
+        },
+        "Rebounds": {
+          "projection": 1.171,
+          "actual": 1.0,
+          "error": 0.171
+        },
+        "Assists": {
+          "projection": 1.739,
+          "actual": 2.0,
+          "error": -0.261
+        },
+        "Threes": {
+          "projection": 0.693,
+          "actual": 2.0,
+          "error": -1.307
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "team": "Florida State",
+      "player": "Sebastian Rancik",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T20:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 28.1,
+          "actual": 30.0,
+          "error": -1.9
+        },
+        "Points": {
+          "projection": 20.557,
+          "actual": 24.0,
+          "error": -3.443
+        },
+        "Rebounds": {
+          "projection": 4.712,
+          "actual": 7.0,
+          "error": -2.288
+        },
+        "Assists": {
+          "projection": 2.234,
+          "actual": 0.0,
+          "error": 2.234
+        },
+        "Threes": {
+          "projection": 0.998,
+          "actual": 2.0,
+          "error": -1.002
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "team": "Stanford",
+      "player": "Aidan Cammann",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T21:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 14.8,
+          "actual": 16.0,
+          "error": -1.2
+        },
+        "Points": {
+          "projection": 4.664,
+          "actual": 9.0,
+          "error": -4.336
+        },
+        "Rebounds": {
+          "projection": 2.155,
+          "actual": 3.0,
+          "error": -0.845
+        },
+        "Assists": {
+          "projection": 0.707,
+          "actual": 0.0,
+          "error": 0.707
+        },
+        "Threes": {
+          "projection": 0.379,
+          "actual": 1.0,
+          "error": -0.621
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "team": "Stanford",
+      "player": "Anthony Batson Jr.",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T21:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 4.9,
+          "actual": 1.0,
+          "error": 3.9
+        },
+        "Points": {
+          "projection": 0.425,
+          "actual": 0.0,
+          "error": 0.425
+        },
+        "Rebounds": {
+          "projection": 0.208,
+          "actual": 0.0,
+          "error": 0.208
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "team": "Stanford",
+      "player": "Austin Maurer",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T21:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 20.8,
+          "actual": 24.0,
+          "error": -3.2
+        },
+        "Points": {
+          "projection": 8.216,
+          "actual": 3.0,
+          "error": 5.216
+        },
+        "Rebounds": {
+          "projection": 4.055,
+          "actual": 7.0,
+          "error": -2.945
+        },
+        "Assists": {
+          "projection": 0.489,
+          "actual": 1.0,
+          "error": -0.511
+        },
+        "Threes": {
+          "projection": 0.394,
+          "actual": 1.0,
+          "error": -0.606
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "team": "Stanford",
+      "player": "Aziz Olajuwon",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T21:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 24.1,
+          "actual": 19.0,
+          "error": 5.1
+        },
+        "Points": {
+          "projection": 8.517,
+          "actual": 5.0,
+          "error": 3.517
+        },
+        "Rebounds": {
+          "projection": 4.998,
+          "actual": 2.0,
+          "error": 2.998
+        },
+        "Assists": {
+          "projection": 0.65,
+          "actual": 0.0,
+          "error": 0.65
+        },
+        "Threes": {
+          "projection": 1.281,
+          "actual": 1.0,
+          "error": 0.281
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "team": "Stanford",
+      "player": "Christian Bliss",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T21:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 16.9,
+          "actual": 13.0,
+          "error": 3.9
+        },
+        "Points": {
+          "projection": 6.904,
+          "actual": 5.0,
+          "error": 1.904
+        },
+        "Rebounds": {
+          "projection": 2.693,
+          "actual": 2.0,
+          "error": 0.693
+        },
+        "Assists": {
+          "projection": 2.743,
+          "actual": 0.0,
+          "error": 2.743
+        },
+        "Threes": {
+          "projection": 1.229,
+          "actual": 1.0,
+          "error": 0.229
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "team": "Stanford",
+      "player": "Donavin Young",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T21:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 5.9,
+          "actual": 11.0,
+          "error": -5.1
+        },
+        "Points": {
+          "projection": 1.147,
+          "actual": 0.0,
+          "error": 1.147
+        },
+        "Rebounds": {
+          "projection": 1.167,
+          "actual": 3.0,
+          "error": -1.833
+        },
+        "Assists": {
+          "projection": 0.248,
+          "actual": 1.0,
+          "error": -0.752
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "team": "Stanford",
+      "player": "Drew Anderson",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T21:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 3.7,
+          "actual": 6.0,
+          "error": -2.3
+        },
+        "Points": {
+          "projection": 1.925,
+          "actual": 2.0,
+          "error": -0.075
+        },
+        "Rebounds": {
+          "projection": 0.0,
+          "actual": 2.0,
+          "error": -2.0
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "team": "Stanford",
+      "player": "Elias Obenyah",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T21:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 11.0,
+          "actual": 25.0,
+          "error": -14.0
+        },
+        "Points": {
+          "projection": 3.516,
+          "actual": 19.0,
+          "error": -15.484
+        },
+        "Rebounds": {
+          "projection": 1.436,
+          "actual": 2.0,
+          "error": -0.564
+        },
+        "Assists": {
+          "projection": 0.666,
+          "actual": 3.0,
+          "error": -2.334
+        },
+        "Threes": {
+          "projection": 0.329,
+          "actual": 3.0,
+          "error": -2.671
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "team": "Stanford",
+      "player": "Evan Stinson",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T21:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 19.1,
+          "actual": 16.0,
+          "error": 3.1
+        },
+        "Points": {
+          "projection": 5.447,
+          "actual": 5.0,
+          "error": 0.447
+        },
+        "Rebounds": {
+          "projection": 1.873,
+          "actual": 2.0,
+          "error": -0.127
+        },
+        "Assists": {
+          "projection": 1.192,
+          "actual": 2.0,
+          "error": -0.808
+        },
+        "Threes": {
+          "projection": 0.505,
+          "actual": 0.0,
+          "error": 0.505
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "team": "Stanford",
+      "player": "Isaiah Rogers",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T21:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 13.6,
+          "actual": 13.0,
+          "error": 0.6
+        },
+        "Points": {
+          "projection": 3.41,
+          "actual": 2.0,
+          "error": 1.41
+        },
+        "Rebounds": {
+          "projection": 0.988,
+          "actual": 2.0,
+          "error": -1.012
+        },
+        "Assists": {
+          "projection": 0.629,
+          "actual": 1.0,
+          "error": -0.371
+        },
+        "Threes": {
+          "projection": 0.374,
+          "actual": 0.0,
+          "error": 0.374
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "team": "Stanford",
+      "player": "Julius Price",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T21:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 31.8,
+          "actual": 31.0,
+          "error": 0.8
+        },
+        "Points": {
+          "projection": 17.11,
+          "actual": 22.0,
+          "error": -4.89
+        },
+        "Rebounds": {
+          "projection": 3.604,
+          "actual": 5.0,
+          "error": -1.396
+        },
+        "Assists": {
+          "projection": 1.649,
+          "actual": 5.0,
+          "error": -3.351
+        },
+        "Threes": {
+          "projection": 1.553,
+          "actual": 5.0,
+          "error": -3.447
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "team": "Stanford",
+      "player": "Nick Townsend",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T21:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 32.5,
+          "actual": 22.0,
+          "error": 10.5
+        },
+        "Points": {
+          "projection": 12.249,
+          "actual": 9.0,
+          "error": 3.249
+        },
+        "Rebounds": {
+          "projection": 6.722,
+          "actual": 7.0,
+          "error": -0.278
+        },
+        "Assists": {
+          "projection": 4.473,
+          "actual": 5.0,
+          "error": -0.527
+        },
+        "Threes": {
+          "projection": 0.549,
+          "actual": 1.0,
+          "error": -0.451
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401917552",
+      "team": "Stanford",
+      "player": "Tallis Toure",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T21:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 0.9,
+          "actual": 1.0,
+          "error": -0.1
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Rebounds": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
         }
       }
     }
