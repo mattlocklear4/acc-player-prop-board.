@@ -85,7 +85,7 @@ def candidates(base,board,events,observations,now,target_game=None,retry_failed=
         elif age<25:continue
         elif not has_props:phase='opening'
         elif mins<=55 and not any(o.get('phase')=='close' and o.get('status')=='ODDS_RETRIEVED' for o in history):phase='close'
-        elif mins>55 and quote_age>=180:phase='refresh'
+        elif mins>55 and quote_age>=25:phase='refresh'
         else:continue
         out.append({'event':e,'tip':tip,'minutes':mins,'phase':phase,'schedule_home_team':g.get('home_team'),'schedule_away_team':g.get('away_team')})
     counts={}
