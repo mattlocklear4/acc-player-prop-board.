@@ -166,3 +166,26 @@ class FinalIdentityRegressionTests(unittest.TestCase):
         with patch('acc_grade_daily.participation_evidence',return_value={'espn_1':[dict(date=date,team='SMU Mustangs',player='Absent',status='did_not_play')]}):
             self.assertEqual(resolve_actual(logs,date,gid,'SMU','Absent')[1],'confirmed_did_not_play')
         self.assertEqual(resolve_actual({'espn_1':logs['espn_1']*2},date,gid,'SMU','Alternate Name')[1],'ambiguous_player_identity')
+
+class FirstEntryResearchTests(unittest.TestCase):
+    def test_first_qualifying_quote_is_locked_and_consensus_exact(self):
+        from acc_grade_pregame import entry_research_report
+        from acc_combined_model import ACTIVE_VERSION, VERSION
+        date='2026-12-01';gid='espn_event_1';tip=date+'T20:00:00Z'
+        def record(hour,line,edge,agree=True):
+            stamp=date+f'T{hour}:00:00Z'
+            q=dict(game_id=gid,team='Duke',player='Test Player',market='Assists',bookmaker='fanduel',
+                   side='over',line=line,american_odds=-110,win_probability=.6,expected_roi_percent=edge,
+                   projection_utc=stamp,odds_snapshot_utc=stamp,quote_updated_utc=stamp)
+            return dict(date_eastern=date,captured_at_utc=stamp,projection_utc=stamp,odds_snapshot_utc=stamp,
+                        game=dict(game_id=gid,tipoff_utc=tip),quotes=[dict(q,expected_roi_percent=10 if agree else -1)],
+                        experimental_quotes={VERSION:[q],ACTIVE_VERSION:[q]})
+        early=record('16',3.5,12,False)
+        later=record('18',4.5,25)
+        invalid=record('21',1.5,90)
+        logs={'espn_1':[dict(game_date=date,source='ESPN_UNOFFICIAL',team='Duke Blue Devils',player='Test Player',assists='4')]}
+        report=entry_research_report([later,invalid,early,early],logs,'2026-12-02')['strategies']
+        for name in ('all_v12','assists_only','edge_10_to_20'):
+            self.assertEqual(report[name]['positive_roi']['wins'],1)
+            self.assertEqual(report[name]['positive_roi']['settled'],1)
+        self.assertEqual(report['three_model_consensus']['positive_roi']['losses'],1)

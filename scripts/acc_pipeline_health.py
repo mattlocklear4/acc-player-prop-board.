@@ -139,7 +139,8 @@ def audit(root=ROOT, now=None, workflow_runs=None, check_git=False):
     else:
         issues = len(grading.get('issues', []))
         add('grading', 'warn' if issues else 'pass',
-            f"{grading.get('players_graded', 0)} players graded; {issues} unresolved matching issues.")
+            f"{grading.get('players_graded', 0)} players graded; {issues} unresolved identity/coverage issues; "
+            f"{len(grading.get('participation_exclusions', []))} participation exclusions (not imputed as zero).")
 
     board = load('data/daily_board.json')
     if not board or board.get('date_eastern') != today.isoformat():
