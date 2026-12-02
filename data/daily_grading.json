@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-02T12:33:28.265415+00:00",
-  "status": "PARTIAL",
-  "players_graded": 442,
+  "generated_at_utc": "2026-12-02T14:49:14.111770+00:00",
+  "status": "OK",
+  "players_graded": 467,
   "projected_players": 645,
   "days": [
     {
@@ -10,7 +10,8 @@
       "games_with_final_logs": 3,
       "players_graded": 31,
       "projected_players": 41,
-      "issues": 10,
+      "issues": 0,
+      "participation_exclusions": 10,
       "snapshot_utc": "2026-11-21T13:33:34.124874+00:00"
     },
     {
@@ -19,7 +20,8 @@
       "games_with_final_logs": 2,
       "players_graded": 10,
       "projected_players": 15,
-      "issues": 5,
+      "issues": 0,
+      "participation_exclusions": 5,
       "snapshot_utc": "2026-11-22T13:51:59.480690+00:00"
     },
     {
@@ -28,25 +30,28 @@
       "games_with_final_logs": 4,
       "players_graded": 37,
       "projected_players": 38,
-      "issues": 1,
+      "issues": 0,
+      "participation_exclusions": 1,
       "snapshot_utc": "2026-11-23T14:20:39.502987+00:00"
     },
     {
       "date": "2026-11-24",
       "games": 8,
       "games_with_final_logs": 8,
-      "players_graded": 70,
+      "players_graded": 71,
       "projected_players": 90,
-      "issues": 20,
+      "issues": 0,
+      "participation_exclusions": 19,
       "snapshot_utc": "2026-11-24T14:15:32.945572+00:00"
     },
     {
       "date": "2026-11-25",
       "games": 7,
       "games_with_final_logs": 7,
-      "players_graded": 42,
+      "players_graded": 53,
       "projected_players": 72,
-      "issues": 16,
+      "issues": 0,
+      "participation_exclusions": 19,
       "snapshot_utc": "2026-11-25T14:16:23.458792+00:00"
     },
     {
@@ -55,7 +60,8 @@
       "games_with_final_logs": 5,
       "players_graded": 28,
       "projected_players": 39,
-      "issues": 11,
+      "issues": 0,
+      "participation_exclusions": 11,
       "snapshot_utc": "2026-11-26T12:42:45.629063+00:00"
     },
     {
@@ -64,7 +70,8 @@
       "games_with_final_logs": 7,
       "players_graded": 65,
       "projected_players": 100,
-      "issues": 35,
+      "issues": 0,
+      "participation_exclusions": 35,
       "snapshot_utc": "2026-11-27T12:18:18.376615+00:00"
     },
     {
@@ -73,1105 +80,1305 @@
       "games_with_final_logs": 5,
       "players_graded": 40,
       "projected_players": 59,
-      "issues": 19,
+      "issues": 0,
+      "participation_exclusions": 19,
       "snapshot_utc": "2026-11-28T12:05:02.099147+00:00"
     },
     {
       "date": "2026-11-29",
       "games": 2,
       "games_with_final_logs": 2,
-      "players_graded": 22,
+      "players_graded": 23,
       "projected_players": 26,
-      "issues": 4,
+      "issues": 0,
+      "participation_exclusions": 3,
       "snapshot_utc": "2026-11-29T19:24:51.587635+00:00"
     },
     {
       "date": "2026-12-01",
       "games": 12,
       "games_with_final_logs": 12,
-      "players_graded": 97,
+      "players_graded": 109,
       "projected_players": 165,
-      "issues": 54,
+      "issues": 0,
+      "participation_exclusions": 56,
       "snapshot_utc": "2026-12-01T05:25:01.350591+00:00"
     }
   ],
   "metrics": {
     "Minutes": {
-      "n": 442,
-      "mae": 5.573,
-      "bias": -1.478
+      "n": 467,
+      "mae": 5.51,
+      "bias": -1.529
     },
     "Points": {
-      "n": 441,
-      "mae": 4.05,
-      "bias": 0.043
+      "n": 466,
+      "mae": 4.089,
+      "bias": 0.008
     },
     "Rebounds": {
-      "n": 441,
-      "mae": 1.822,
-      "bias": 0.024
+      "n": 466,
+      "mae": 1.823,
+      "bias": 0.068
     },
     "Assists": {
-      "n": 441,
-      "mae": 1.001,
-      "bias": -0.015
+      "n": 466,
+      "mae": 1.016,
+      "bias": 0.004
     },
     "Threes": {
-      "n": 441,
-      "mae": 0.67,
-      "bias": -0.075
+      "n": 466,
+      "mae": 0.677,
+      "bias": -0.076
     }
   },
-  "issues": [
+  "issues": [],
+  "participation_exclusions": [
     {
       "date": "2026-11-21",
       "game_id": "espn_event_401909730",
+      "team": "Wake Forest",
       "player": "Anson Beard Jr.",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-21",
       "game_id": "espn_event_401909730",
+      "team": "Wake Forest",
       "player": "Justin Abson",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-21",
       "game_id": "espn_event_401909730",
+      "team": "Wake Forest",
       "player": "Ring Nyeri",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-21",
       "game_id": "espn_event_401909719",
+      "team": "Syracuse",
       "player": "Ethan Butler",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-21",
       "game_id": "espn_event_401909719",
+      "team": "Syracuse",
       "player": "Francis Folefac",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-21",
       "game_id": "espn_event_401909719",
+      "team": "Syracuse",
       "player": "Iker Martinez",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-21",
       "game_id": "espn_event_401909567",
+      "team": "Duke",
       "player": "Bryson Howard",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-21",
       "game_id": "espn_event_401909567",
+      "team": "Duke",
       "player": "Jacob Theodosiou",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-21",
       "game_id": "espn_event_401909567",
+      "team": "Duke",
       "player": "Maxime Meyer",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-21",
       "game_id": "espn_event_401909567",
+      "team": "Duke",
       "player": "Nick Arnold",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-22",
       "game_id": "espn_event_401920381",
+      "team": "Virginia Tech",
       "player": "Eltayeb Eltayeb",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-22",
       "game_id": "espn_event_401920381",
+      "team": "Virginia Tech",
       "player": "Ethan Copeland",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-22",
       "game_id": "espn_event_401920381",
+      "team": "Virginia Tech",
       "player": "James Caldarella",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-22",
       "game_id": "espn_event_401920381",
+      "team": "Virginia Tech",
       "player": "Ned Hull",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-22",
       "game_id": "espn_event_401920381",
+      "team": "Virginia Tech",
       "player": "Solomon Davis",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-23",
       "game_id": "espn_event_401913102",
+      "team": "North Carolina",
       "player": "Neo Avdalas",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401906806",
+      "team": "Pittsburgh",
       "player": "Benjamin Mayhew",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401906806",
+      "team": "Pittsburgh",
       "player": "Kraig Gilbert",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401920309",
+      "team": "Georgia Tech",
       "player": "Cody Cross",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401920309",
+      "team": "Georgia Tech",
       "player": "Haiden Harper",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401920309",
+      "team": "Georgia Tech",
       "player": "Ilja Kurucs",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401920309",
+      "team": "Georgia Tech",
       "player": "Jackson McVey",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401915942",
+      "team": "Louisville",
       "player": "Boyuan Zhang",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401915942",
+      "team": "Louisville",
       "player": "Isaac Ellis",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401915942",
+      "team": "Louisville",
       "player": "Will Hanke",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401921711",
+      "team": "Clemson",
       "player": "Harris Reynolds",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401911026",
+      "team": "Notre Dame",
       "player": "Brady Stevens",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401911026",
+      "team": "Notre Dame",
       "player": "Devin Brown",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401911026",
+      "team": "Notre Dame",
       "player": "Jake Burow",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401911026",
+      "team": "Notre Dame",
       "player": "Luke Devine",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401911026",
+      "team": "Notre Dame",
       "player": "Nick Shrewsberry",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401911026",
+      "team": "Notre Dame",
       "player": "Tommy Ahneman",
-      "reason": "player_not_uniquely_matched"
-    },
-    {
-      "date": "2026-11-24",
-      "game_id": "espn_event_401909699",
-      "player": "Elise Assui",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401909763",
+      "team": "Stanford",
       "player": "Anthony Batson Jr.",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401909763",
+      "team": "Stanford",
       "player": "Drew Anderson",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-24",
       "game_id": "espn_event_401909763",
+      "team": "Stanford",
       "player": "Isaiah Rogers",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401920428",
+      "team": "Virginia",
       "player": "Carter Lang",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401920428",
+      "team": "Virginia",
       "player": "Christian Harmon",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401920428",
+      "team": "Virginia",
       "player": "Favour Ibe",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401920428",
+      "team": "Virginia",
       "player": "Jurian Dixon",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401920428",
+      "team": "Virginia",
       "player": "Nick Rotter",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401920428",
+      "team": "Virginia",
       "player": "Owen Odom",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401920428",
+      "team": "Virginia",
       "player": "Quincy Watson",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401920428",
+      "team": "Virginia",
       "player": "Silas Barksdale",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401918971",
       "team": "SMU",
-      "reason": "team_not_matched"
+      "player": "Gehrig Normand",
+      "reason": "not_listed_in_final_stats"
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "team": "SMU",
+      "player": "Jermaine O'Neal Jr.",
+      "reason": "not_listed_in_final_stats"
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "team": "SMU",
+      "player": "Niccolo Kalischer-Stork",
+      "reason": "not_listed_in_final_stats"
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "team": "SMU",
+      "player": "Nigel Walls",
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401918960",
+      "team": "NC State",
       "player": "Robert Jurkovic",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401918960",
+      "team": "NC State",
       "player": "Shah Hall",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401929287",
+      "team": "Wake Forest",
       "player": "Anson Beard Jr.",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401929287",
+      "team": "Wake Forest",
       "player": "Ring Nyeri",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401929287",
+      "team": "Wake Forest",
       "player": "Vincent Chaudhri",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401929287",
+      "team": "Wake Forest",
       "player": "Vincent Ricchiuti",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-25",
       "game_id": "espn_event_401921672",
+      "team": "Stanford",
       "player": "Anthony Batson Jr.",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-26",
       "game_id": "espn_event_401920537",
+      "team": "Miami",
       "player": "Caleb Gaskins",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-26",
       "game_id": "espn_event_401909506",
+      "team": "Pittsburgh",
       "player": "Benjamin Mayhew",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-26",
       "game_id": "espn_event_401909506",
+      "team": "Pittsburgh",
       "player": "Colin Hawkins",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-26",
       "game_id": "espn_event_401909506",
+      "team": "Pittsburgh",
       "player": "Dominique Diomande",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-26",
       "game_id": "espn_event_401909506",
+      "team": "Pittsburgh",
       "player": "Jermal Jones",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-26",
       "game_id": "espn_event_401909506",
+      "team": "Pittsburgh",
       "player": "Kraig Gilbert",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-26",
       "game_id": "espn_event_401909506",
+      "team": "Pittsburgh",
       "player": "Macari Moore",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-26",
       "game_id": "espn_event_401909506",
+      "team": "Pittsburgh",
       "player": "Timofei Rudovskii",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-26",
       "game_id": "espn_event_401920530",
+      "team": "Louisville",
       "player": "Boyuan Zhang",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-26",
       "game_id": "espn_event_401920530",
+      "team": "Louisville",
       "player": "Isaac Ellis",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-26",
       "game_id": "espn_event_401920530",
+      "team": "Louisville",
       "player": "Will Hanke",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920429",
+      "team": "Virginia",
       "player": "Carter Lang",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920429",
+      "team": "Virginia",
       "player": "Christian Harmon",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920429",
+      "team": "Virginia",
       "player": "Favour Ibe",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920429",
+      "team": "Virginia",
       "player": "Nick Rotter",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920429",
+      "team": "Virginia",
       "player": "Owen Odom",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920429",
+      "team": "Virginia",
       "player": "Quincy Watson",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920429",
+      "team": "Virginia",
       "player": "Silas Barksdale",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401929288",
+      "team": "Wake Forest",
       "player": "Anson Beard Jr.",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401929288",
+      "team": "Wake Forest",
       "player": "Justin Abson",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401929288",
+      "team": "Wake Forest",
       "player": "Maddox Watson",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401929288",
+      "team": "Wake Forest",
       "player": "Ring Nyeri",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401929288",
+      "team": "Wake Forest",
       "player": "Vincent Chaudhri",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401929283",
+      "team": "Boston College",
       "player": "Aly Tounkara",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401929283",
+      "team": "Boston College",
       "player": "Andrija Bukumirovic",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401929283",
+      "team": "Boston College",
       "player": "JB Frankel",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401929283",
+      "team": "Boston College",
       "player": "Jack Bailey",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401929283",
+      "team": "Boston College",
       "player": "Jordan Ghee",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401929283",
+      "team": "Boston College",
       "player": "Will Eggemeier",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920382",
+      "team": "Virginia Tech",
       "player": "Eltayeb Eltayeb",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920382",
+      "team": "Virginia Tech",
       "player": "Ethan Copeland",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920382",
+      "team": "Virginia Tech",
       "player": "James Caldarella",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920382",
+      "team": "Virginia Tech",
       "player": "Ned Hull",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920382",
+      "team": "Virginia Tech",
       "player": "Sin'Cere Jones",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920382",
+      "team": "Virginia Tech",
       "player": "Solomon Davis",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401912711",
+      "team": "North Carolina",
       "player": "Cade Bennerman",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401912711",
+      "team": "North Carolina",
       "player": "Evan Smith",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401912711",
+      "team": "North Carolina",
       "player": "John Holbrook",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401912711",
+      "team": "North Carolina",
       "player": "Kevin Thomas",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401912711",
+      "team": "North Carolina",
       "player": "Neo Avdalas",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920543",
+      "team": "Miami",
       "player": "Caleb Gaskins",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920543",
+      "team": "Miami",
       "player": "Christopher Birden Jr.",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920543",
+      "team": "Miami",
       "player": "DeSean Goode",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920543",
+      "team": "Miami",
       "player": "Egor Ryzhov",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920543",
+      "team": "Miami",
       "player": "Quin Berger",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-27",
       "game_id": "espn_event_401920534",
+      "team": "Louisville",
       "player": "Isaac Ellis",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401920310",
+      "team": "Georgia Tech",
       "player": "Colby Garland",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
+      "team": "Notre Dame",
       "player": "Brady Stevens",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
+      "team": "Notre Dame",
       "player": "Braeden Shrewsberry",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
+      "team": "Notre Dame",
       "player": "Gan-Erdene Solongo",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
+      "team": "Notre Dame",
       "player": "Jake Burow",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
+      "team": "Notre Dame",
       "player": "Luke Devine",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
+      "team": "Notre Dame",
       "player": "Nick Shrewsberry",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
+      "team": "Notre Dame",
       "player": "Tommy Ahneman",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
+      "team": "California",
       "player": "Amier Ali",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
+      "team": "California",
       "player": "BJ Fisher",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
+      "team": "California",
       "player": "Dhiaukuei Manyiel Dut",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
+      "team": "California",
       "player": "Dionycius Bakare",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
+      "team": "California",
       "player": "Gabriel Sularski",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
+      "team": "California",
       "player": "Jorell Clark",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
+      "team": "California",
       "player": "Luke Butler",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
+      "team": "California",
       "player": "Mantas Kocanas",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
+      "team": "California",
       "player": "Nicolas Mitrovic",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401920536",
+      "team": "Louisville",
       "player": "Isaac Ellis",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401920536",
+      "team": "Louisville",
       "player": "Will Hanke",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-29",
       "game_id": "espn_event_401922254",
-      "player": "Elise Assui",
-      "reason": "player_not_uniquely_matched"
-    },
-    {
-      "date": "2026-11-29",
-      "game_id": "espn_event_401922254",
+      "team": "Florida State",
       "player": "JD Jones",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-29",
       "game_id": "espn_event_401922254",
+      "team": "Florida State",
       "player": "Jalen Crawford",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-11-29",
       "game_id": "espn_event_401922254",
+      "team": "Florida State",
       "player": "Shon Abaev",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906785",
+      "team": "Boston College",
       "player": "Aly Tounkara",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906785",
+      "team": "Boston College",
       "player": "JB Frankel",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906785",
+      "team": "Boston College",
       "player": "Jack Bailey",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906785",
+      "team": "Boston College",
       "player": "Jordan Ghee",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906785",
+      "team": "Boston College",
       "player": "Will Eggemeier",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906854",
+      "team": "Florida State",
       "player": "Amare Robinson",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906854",
-      "player": "Elise Assui",
-      "reason": "player_not_uniquely_matched"
-    },
-    {
-      "date": "2026-12-01",
-      "game_id": "espn_event_401906854",
+      "team": "Florida State",
       "player": "JD Jones",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906854",
+      "team": "Florida State",
       "player": "Jalen Crawford",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906854",
+      "team": "Florida State",
       "player": "Shon Abaev",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
+      "team": "Pittsburgh",
       "player": "Armani Mighty",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
+      "team": "Pittsburgh",
       "player": "Benjamin Mayhew",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
+      "team": "Pittsburgh",
       "player": "Colin Hawkins",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
+      "team": "Pittsburgh",
       "player": "Dominique Diomande",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
+      "team": "Pittsburgh",
       "player": "Jermal Jones",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
+      "team": "Pittsburgh",
       "player": "Kraig Gilbert",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
+      "team": "Pittsburgh",
       "player": "Macari Moore",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
+      "team": "Pittsburgh",
       "player": "Timofei Rudovskii",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918962",
+      "team": "NC State",
       "player": "Comeh Emuobor",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918962",
+      "team": "NC State",
       "player": "Kingston Whitty",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918962",
+      "team": "NC State",
       "player": "Robert Jurkovic",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918962",
+      "team": "NC State",
       "player": "Shah Hall",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918077",
+      "team": "Clemson",
       "player": "Amare James",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918077",
+      "team": "Clemson",
       "player": "Harris Reynolds",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918077",
+      "team": "Clemson",
       "player": "Will Stevens",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401912712",
+      "team": "North Carolina",
       "player": "Angelo Brizzi",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401912712",
+      "team": "North Carolina",
       "player": "Cade Bennerman",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401912712",
+      "team": "North Carolina",
       "player": "Evan Smith",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401912712",
+      "team": "North Carolina",
       "player": "John Holbrook",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401912712",
+      "team": "North Carolina",
       "player": "Neo Avdalas",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918973",
       "team": "SMU",
-      "reason": "team_not_matched"
+      "player": "Gehrig Normand",
+      "reason": "not_listed_in_final_stats"
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "espn_event_401918973",
+      "team": "SMU",
+      "player": "Jermaine O'Neal Jr.",
+      "reason": "not_listed_in_final_stats"
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "espn_event_401918973",
+      "team": "SMU",
+      "player": "Niccolo Kalischer-Stork",
+      "reason": "not_listed_in_final_stats"
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "espn_event_401918973",
+      "team": "SMU",
+      "player": "Nigel Walls",
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906870",
+      "team": "Louisville",
       "player": "Boyuan Zhang",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906870",
+      "team": "Louisville",
       "player": "Isaac Ellis",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906870",
+      "team": "Louisville",
       "player": "Will Hanke",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
+      "team": "Wake Forest",
       "player": "Anson Beard Jr.",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
+      "team": "Wake Forest",
       "player": "Justin Abson",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
+      "team": "Wake Forest",
       "player": "Maddox Watson",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
+      "team": "Wake Forest",
       "player": "Ring Nyeri",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
+      "team": "Wake Forest",
       "player": "Vincent Chaudhri",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
+      "team": "Wake Forest",
       "player": "Vincent Ricchiuti",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
+      "team": "Virginia Tech",
       "player": "Eltayeb Eltayeb",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
+      "team": "Virginia Tech",
       "player": "Ethan Copeland",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
+      "team": "Virginia Tech",
       "player": "James Caldarella",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
+      "team": "Virginia Tech",
       "player": "Ned Hull",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
+      "team": "Virginia Tech",
       "player": "Sin'Cere Jones",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
+      "team": "Virginia Tech",
       "player": "Solomon Davis",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906808",
+      "team": "Syracuse",
       "player": "Ethan Butler",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906808",
+      "team": "Syracuse",
       "player": "Gavin Doty",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906808",
+      "team": "Syracuse",
       "player": "Iker Martinez",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906808",
+      "team": "Syracuse",
       "player": "Tasman Goodrick",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906775",
+      "team": "Duke",
       "player": "Bryson Howard",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906775",
+      "team": "Duke",
       "player": "Jacob Theodosiou",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906775",
+      "team": "Duke",
       "player": "Maxime Meyer",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906775",
+      "team": "Duke",
       "player": "Nick Arnold",
-      "reason": "player_not_uniquely_matched"
+      "reason": "not_listed_in_final_stats"
     }
   ],
   "rows": [
@@ -5799,6 +6006,41 @@
       "date": "2026-11-24",
       "game_id": "espn_event_401909699",
       "team": "Florida State",
+      "player": "Elise Assui",
+      "snapshot_utc": "2026-11-24T14:15:32.945572+00:00",
+      "tipoff_utc": "2026-11-25T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 16.5,
+          "actual": 23.0,
+          "error": -6.5
+        },
+        "Points": {
+          "projection": 3.051,
+          "actual": 9.0,
+          "error": -5.949
+        },
+        "Rebounds": {
+          "projection": 4.462,
+          "actual": 2.0,
+          "error": 2.462
+        },
+        "Assists": {
+          "projection": 0.503,
+          "actual": 0.0,
+          "error": 0.503
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "game_id": "espn_event_401909699",
+      "team": "Florida State",
       "player": "JD Jones",
       "snapshot_utc": "2026-11-24T14:15:32.945572+00:00",
       "tipoff_utc": "2026-11-25T02:00:00+00:00",
@@ -6667,6 +6909,391 @@
           "projection": 1.996,
           "actual": 2.0,
           "error": -0.004
+        }
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "team": "SMU",
+      "player": "Billy White III",
+      "snapshot_utc": "2026-11-25T14:16:23.458792+00:00",
+      "tipoff_utc": "2026-11-26T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 18.0,
+          "actual": 24.0,
+          "error": -6.0
+        },
+        "Points": {
+          "projection": 5.095,
+          "actual": 6.0,
+          "error": -0.905
+        },
+        "Rebounds": {
+          "projection": 2.226,
+          "actual": 3.0,
+          "error": -0.774
+        },
+        "Assists": {
+          "projection": 1.957,
+          "actual": 1.0,
+          "error": 0.957
+        },
+        "Threes": {
+          "projection": 1.484,
+          "actual": 2.0,
+          "error": -0.516
+        }
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "team": "SMU",
+      "player": "Cameron Lomax",
+      "snapshot_utc": "2026-11-25T14:16:23.458792+00:00",
+      "tipoff_utc": "2026-11-26T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 10.5,
+          "actual": 11.0,
+          "error": -0.5
+        },
+        "Points": {
+          "projection": 3.396,
+          "actual": 13.0,
+          "error": -9.604
+        },
+        "Rebounds": {
+          "projection": 0.99,
+          "actual": 0.0,
+          "error": 0.99
+        },
+        "Assists": {
+          "projection": 1.957,
+          "actual": 1.0,
+          "error": 0.957
+        },
+        "Threes": {
+          "projection": 0.247,
+          "actual": 2.0,
+          "error": -1.753
+        }
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "team": "SMU",
+      "player": "David Terrell Jr.",
+      "snapshot_utc": "2026-11-25T14:16:23.458792+00:00",
+      "tipoff_utc": "2026-11-26T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 19.367,
+          "actual": 13.0,
+          "error": 6.367
+        },
+        "Points": {
+          "projection": 7.111,
+          "actual": 2.0,
+          "error": 5.111
+        },
+        "Rebounds": {
+          "projection": 1.813,
+          "actual": 0.0,
+          "error": 1.813
+        },
+        "Assists": {
+          "projection": 5.891,
+          "actual": 0.0,
+          "error": 5.891
+        },
+        "Threes": {
+          "projection": 0.518,
+          "actual": 0.0,
+          "error": 0.518
+        }
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "team": "SMU",
+      "player": "Jacob Patrick",
+      "snapshot_utc": "2026-11-25T14:16:23.458792+00:00",
+      "tipoff_utc": "2026-11-26T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 11.333,
+          "actual": 9.0,
+          "error": 2.333
+        },
+        "Points": {
+          "projection": 6.469,
+          "actual": 3.0,
+          "error": 3.469
+        },
+        "Rebounds": {
+          "projection": 1.979,
+          "actual": 0.0,
+          "error": 1.979
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 1.979,
+          "actual": 1.0,
+          "error": 0.979
+        }
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "team": "SMU",
+      "player": "Jaden Toombs",
+      "snapshot_utc": "2026-11-25T14:16:23.458792+00:00",
+      "tipoff_utc": "2026-11-26T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 23.333,
+          "actual": 21.0,
+          "error": 2.333
+        },
+        "Points": {
+          "projection": 11.321,
+          "actual": 10.0,
+          "error": 1.321
+        },
+        "Rebounds": {
+          "projection": 5.772,
+          "actual": 3.0,
+          "error": 2.772
+        },
+        "Assists": {
+          "projection": 3.092,
+          "actual": 0.0,
+          "error": 3.092
+        },
+        "Threes": {
+          "projection": 0.241,
+          "actual": 1.0,
+          "error": -0.759
+        }
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "team": "SMU",
+      "player": "Jakub Szumert",
+      "snapshot_utc": "2026-11-25T14:16:23.458792+00:00",
+      "tipoff_utc": "2026-11-26T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 22.25,
+          "actual": 22.0,
+          "error": 0.25
+        },
+        "Points": {
+          "projection": 13.828,
+          "actual": 7.0,
+          "error": 6.828
+        },
+        "Rebounds": {
+          "projection": 6.185,
+          "actual": 3.0,
+          "error": 3.185
+        },
+        "Assists": {
+          "projection": 1.468,
+          "actual": 1.0,
+          "error": 0.468
+        },
+        "Threes": {
+          "projection": 0.99,
+          "actual": 0.0,
+          "error": 0.99
+        }
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "team": "SMU",
+      "player": "Jaylin Stewart",
+      "snapshot_utc": "2026-11-25T14:16:23.458792+00:00",
+      "tipoff_utc": "2026-11-26T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 8.0,
+          "actual": 18.0,
+          "error": -10.0
+        },
+        "Points": {
+          "projection": 6.793,
+          "actual": 3.0,
+          "error": 3.793
+        },
+        "Rebounds": {
+          "projection": 0.99,
+          "actual": 1.0,
+          "error": -0.01
+        },
+        "Assists": {
+          "projection": 0.979,
+          "actual": 2.0,
+          "error": -1.021
+        },
+        "Threes": {
+          "projection": 0.99,
+          "actual": 1.0,
+          "error": -0.01
+        }
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "team": "SMU",
+      "player": "Johan Munch",
+      "snapshot_utc": "2026-11-25T14:16:23.458792+00:00",
+      "tipoff_utc": "2026-11-26T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 15.817,
+          "actual": 21.0,
+          "error": -5.183
+        },
+        "Points": {
+          "projection": 5.536,
+          "actual": 8.0,
+          "error": -2.464
+        },
+        "Rebounds": {
+          "projection": 5.388,
+          "actual": 7.0,
+          "error": -1.612
+        },
+        "Assists": {
+          "projection": 0.507,
+          "actual": 3.0,
+          "error": -2.493
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "team": "SMU",
+      "player": "Nic Codie",
+      "snapshot_utc": "2026-11-25T14:16:23.458792+00:00",
+      "tipoff_utc": "2026-11-26T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 12.333,
+          "actual": 15.0,
+          "error": -2.667
+        },
+        "Points": {
+          "projection": 1.294,
+          "actual": 2.0,
+          "error": -0.706
+        },
+        "Rebounds": {
+          "projection": 2.639,
+          "actual": 1.0,
+          "error": 1.639
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "team": "SMU",
+      "player": "Oziyah Sellers",
+      "snapshot_utc": "2026-11-25T14:16:23.458792+00:00",
+      "tipoff_utc": "2026-11-26T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 25.733,
+          "actual": 29.0,
+          "error": -3.267
+        },
+        "Points": {
+          "projection": 15.127,
+          "actual": 2.0,
+          "error": 13.127
+        },
+        "Rebounds": {
+          "projection": 4.407,
+          "actual": 2.0,
+          "error": 2.407
+        },
+        "Assists": {
+          "projection": 1.695,
+          "actual": 1.0,
+          "error": 0.695
+        },
+        "Threes": {
+          "projection": 2.448,
+          "actual": 0.0,
+          "error": 2.448
+        }
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "team": "SMU",
+      "player": "Rowan Brumbaugh",
+      "snapshot_utc": "2026-11-25T14:16:23.458792+00:00",
+      "tipoff_utc": "2026-11-26T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 21.667,
+          "actual": 17.0,
+          "error": 4.667
+        },
+        "Points": {
+          "projection": 7.44,
+          "actual": 3.0,
+          "error": 4.44
+        },
+        "Rebounds": {
+          "projection": 1.979,
+          "actual": 1.0,
+          "error": 0.979
+        },
+        "Assists": {
+          "projection": 2.936,
+          "actual": 1.0,
+          "error": 1.936
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
         }
       }
     },
@@ -12639,6 +13266,41 @@
       "date": "2026-11-29",
       "game_id": "espn_event_401922254",
       "team": "Florida State",
+      "player": "Elise Assui",
+      "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
+      "tipoff_utc": "2026-11-29T20:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 18.9,
+          "actual": 21.0,
+          "error": -2.1
+        },
+        "Points": {
+          "projection": 5.405,
+          "actual": 8.0,
+          "error": -2.595
+        },
+        "Rebounds": {
+          "projection": 3.37,
+          "actual": 1.0,
+          "error": 2.37
+        },
+        "Assists": {
+          "projection": 0.425,
+          "actual": 2.0,
+          "error": -1.575
+        },
+        "Threes": {
+          "projection": 0.461,
+          "actual": 2.0,
+          "error": -1.539
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "espn_event_401922254",
+      "team": "Florida State",
       "player": "Kam Taylor",
       "snapshot_utc": "2026-11-29T19:24:51.587635+00:00",
       "tipoff_utc": "2026-11-29T20:00:00+00:00",
@@ -13682,6 +14344,41 @@
           "projection": 0.26,
           "actual": 0.0,
           "error": 0.26
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "espn_event_401906854",
+      "team": "Florida State",
+      "player": "Elise Assui",
+      "snapshot_utc": "2026-12-01T05:25:01.350591+00:00",
+      "tipoff_utc": "2026-12-02T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 18.4,
+          "actual": 28.0,
+          "error": -9.6
+        },
+        "Points": {
+          "projection": 5.261,
+          "actual": 8.0,
+          "error": -2.739
+        },
+        "Rebounds": {
+          "projection": 2.944,
+          "actual": 3.0,
+          "error": -0.056
+        },
+        "Assists": {
+          "projection": 0.61,
+          "actual": 0.0,
+          "error": 0.61
+        },
+        "Threes": {
+          "projection": 0.666,
+          "actual": 2.0,
+          "error": -1.334
         }
       }
     },
@@ -15047,6 +15744,391 @@
           "projection": 0.6,
           "actual": 0.0,
           "error": 0.6
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "espn_event_401918973",
+      "team": "SMU",
+      "player": "Billy White III",
+      "snapshot_utc": "2026-12-01T05:25:01.350591+00:00",
+      "tipoff_utc": "2026-12-02T01:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 17.4,
+          "actual": 16.0,
+          "error": 1.4
+        },
+        "Points": {
+          "projection": 8.704,
+          "actual": 3.0,
+          "error": 5.704
+        },
+        "Rebounds": {
+          "projection": 2.123,
+          "actual": 1.0,
+          "error": 1.123
+        },
+        "Assists": {
+          "projection": 1.23,
+          "actual": 1.0,
+          "error": 0.23
+        },
+        "Threes": {
+          "projection": 2.473,
+          "actual": 1.0,
+          "error": 1.473
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "espn_event_401918973",
+      "team": "SMU",
+      "player": "Cameron Lomax",
+      "snapshot_utc": "2026-12-01T05:25:01.350591+00:00",
+      "tipoff_utc": "2026-12-02T01:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 8.5,
+          "actual": 8.0,
+          "error": 0.5
+        },
+        "Points": {
+          "projection": 4.253,
+          "actual": 4.0,
+          "error": 0.253
+        },
+        "Rebounds": {
+          "projection": 0.728,
+          "actual": 0.0,
+          "error": 0.728
+        },
+        "Assists": {
+          "projection": 0.941,
+          "actual": 2.0,
+          "error": -1.059
+        },
+        "Threes": {
+          "projection": 0.583,
+          "actual": 0.0,
+          "error": 0.583
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "espn_event_401918973",
+      "team": "SMU",
+      "player": "David Terrell Jr.",
+      "snapshot_utc": "2026-12-01T05:25:01.350591+00:00",
+      "tipoff_utc": "2026-12-02T01:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 17.6,
+          "actual": 20.0,
+          "error": -2.4
+        },
+        "Points": {
+          "projection": 4.702,
+          "actual": 13.0,
+          "error": -8.298
+        },
+        "Rebounds": {
+          "projection": 0.959,
+          "actual": 4.0,
+          "error": -3.041
+        },
+        "Assists": {
+          "projection": 4.757,
+          "actual": 6.0,
+          "error": -1.243
+        },
+        "Threes": {
+          "projection": 0.445,
+          "actual": 0.0,
+          "error": 0.445
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "espn_event_401918973",
+      "team": "SMU",
+      "player": "Jacob Patrick",
+      "snapshot_utc": "2026-12-01T05:25:01.350591+00:00",
+      "tipoff_utc": "2026-12-02T01:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 9.2,
+          "actual": 10.0,
+          "error": -0.8
+        },
+        "Points": {
+          "projection": 2.97,
+          "actual": 3.0,
+          "error": -0.03
+        },
+        "Rebounds": {
+          "projection": 1.475,
+          "actual": 1.0,
+          "error": 0.475
+        },
+        "Assists": {
+          "projection": 0.635,
+          "actual": 0.0,
+          "error": 0.635
+        },
+        "Threes": {
+          "projection": 0.632,
+          "actual": 1.0,
+          "error": -0.368
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "espn_event_401918973",
+      "team": "SMU",
+      "player": "Jaden Toombs",
+      "snapshot_utc": "2026-12-01T05:25:01.350591+00:00",
+      "tipoff_utc": "2026-12-02T01:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 19.3,
+          "actual": 19.0,
+          "error": 0.3
+        },
+        "Points": {
+          "projection": 9.514,
+          "actual": 6.0,
+          "error": 3.514
+        },
+        "Rebounds": {
+          "projection": 5.464,
+          "actual": 3.0,
+          "error": 2.464
+        },
+        "Assists": {
+          "projection": 2.085,
+          "actual": 4.0,
+          "error": -1.915
+        },
+        "Threes": {
+          "projection": 0.149,
+          "actual": 0.0,
+          "error": 0.149
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "espn_event_401918973",
+      "team": "SMU",
+      "player": "Jakub Szumert",
+      "snapshot_utc": "2026-12-01T05:25:01.350591+00:00",
+      "tipoff_utc": "2026-12-02T01:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 18.3,
+          "actual": 31.0,
+          "error": -12.7
+        },
+        "Points": {
+          "projection": 7.12,
+          "actual": 22.0,
+          "error": -14.88
+        },
+        "Rebounds": {
+          "projection": 4.724,
+          "actual": 8.0,
+          "error": -3.276
+        },
+        "Assists": {
+          "projection": 0.951,
+          "actual": 3.0,
+          "error": -2.049
+        },
+        "Threes": {
+          "projection": 0.251,
+          "actual": 2.0,
+          "error": -1.749
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "espn_event_401918973",
+      "team": "SMU",
+      "player": "Jaylin Stewart",
+      "snapshot_utc": "2026-12-01T05:25:01.350591+00:00",
+      "tipoff_utc": "2026-12-02T01:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 11.4,
+          "actual": 21.0,
+          "error": -9.6
+        },
+        "Points": {
+          "projection": 6.556,
+          "actual": 7.0,
+          "error": -0.444
+        },
+        "Rebounds": {
+          "projection": 1.572,
+          "actual": 3.0,
+          "error": -1.428
+        },
+        "Assists": {
+          "projection": 1.578,
+          "actual": 1.0,
+          "error": 0.578
+        },
+        "Threes": {
+          "projection": 1.572,
+          "actual": 1.0,
+          "error": 0.572
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "espn_event_401918973",
+      "team": "SMU",
+      "player": "Johan Munch",
+      "snapshot_utc": "2026-12-01T05:25:01.350591+00:00",
+      "tipoff_utc": "2026-12-02T01:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 14.3,
+          "actual": 17.0,
+          "error": -2.7
+        },
+        "Points": {
+          "projection": 4.54,
+          "actual": 4.0,
+          "error": 0.54
+        },
+        "Rebounds": {
+          "projection": 4.856,
+          "actual": 1.0,
+          "error": 3.856
+        },
+        "Assists": {
+          "projection": 0.922,
+          "actual": 1.0,
+          "error": -0.078
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "espn_event_401918973",
+      "team": "SMU",
+      "player": "Nic Codie",
+      "snapshot_utc": "2026-12-01T05:25:01.350591+00:00",
+      "tipoff_utc": "2026-12-02T01:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 10.5,
+          "actual": 4.0,
+          "error": 6.5
+        },
+        "Points": {
+          "projection": 2.693,
+          "actual": 0.0,
+          "error": 2.693
+        },
+        "Rebounds": {
+          "projection": 2.496,
+          "actual": 0.0,
+          "error": 2.496
+        },
+        "Assists": {
+          "projection": 0.358,
+          "actual": 0.0,
+          "error": 0.358
+        },
+        "Threes": {
+          "projection": 0.178,
+          "actual": 0.0,
+          "error": 0.178
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "espn_event_401918973",
+      "team": "SMU",
+      "player": "Oziyah Sellers",
+      "snapshot_utc": "2026-12-01T05:25:01.350591+00:00",
+      "tipoff_utc": "2026-12-02T01:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 24.2,
+          "actual": 32.0,
+          "error": -7.8
+        },
+        "Points": {
+          "projection": 11.273,
+          "actual": 30.0,
+          "error": -18.727
+        },
+        "Rebounds": {
+          "projection": 3.033,
+          "actual": 1.0,
+          "error": 2.033
+        },
+        "Assists": {
+          "projection": 1.49,
+          "actual": 2.0,
+          "error": -0.51
+        },
+        "Threes": {
+          "projection": 1.79,
+          "actual": 4.0,
+          "error": -2.21
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "espn_event_401918973",
+      "team": "SMU",
+      "player": "Rowan Brumbaugh",
+      "snapshot_utc": "2026-12-01T05:25:01.350591+00:00",
+      "tipoff_utc": "2026-12-02T01:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 18.8,
+          "actual": 22.0,
+          "error": -3.2
+        },
+        "Points": {
+          "projection": 7.121,
+          "actual": 6.0,
+          "error": 1.121
+        },
+        "Rebounds": {
+          "projection": 1.664,
+          "actual": 4.0,
+          "error": -2.336
+        },
+        "Assists": {
+          "projection": 3.132,
+          "actual": 0.0,
+          "error": 3.132
+        },
+        "Threes": {
+          "projection": 0.624,
+          "actual": 0.0,
+          "error": 0.624
         }
       }
     },

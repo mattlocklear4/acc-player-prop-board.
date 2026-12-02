@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-02T12:33:28.356264+00:00",
+  "generated_at_utc": "2026-12-02T14:49:14.173558+00:00",
   "status": "PARTIAL",
   "method": "Flat $1 hypothetical stake per distinct sportsbook quote, direction from immutable archived projection vs line; ties skipped; pushes refunded. All qualifying quotes are included, not an executable betting strategy.",
-  "snapshots": 9,
-  "quotes_offered": 1210,
-  "selections": 219,
-  "settled": 219,
-  "wins": 129,
-  "losses": 90,
+  "snapshots": 10,
+  "quotes_offered": 1228,
+  "selections": 222,
+  "settled": 222,
+  "wins": 130,
+  "losses": 92,
   "pushes": 0,
-  "profit_units": 11.8953,
-  "roi_percent": 5.43,
+  "profit_units": 10.8043,
+  "roi_percent": 4.87,
   "days": [
     {
       "date": "2026-11-21",
@@ -52,10 +52,10 @@
       "date": "2026-11-25",
       "events": 6,
       "quotes_offered": 128,
-      "hypothetical_selections": 9,
+      "hypothetical_selections": 12,
       "issues": {
-        "unmatched_player_or_market": 110,
-        "not_selected_by_projection": 9
+        "unmatched_player_or_market": 104,
+        "not_selected_by_projection": 12
       }
     },
     {
@@ -96,6 +96,15 @@
         "unmatched_player_or_market": 314,
         "not_selected_by_projection": 105
       }
+    },
+    {
+      "date": "2026-12-02",
+      "events": 6,
+      "quotes_offered": 18,
+      "hypothetical_selections": 0,
+      "issues": {
+        "unmatched_player_or_market": 18
+      }
     }
   ],
   "issues": [
@@ -117,7 +126,7 @@
     {
       "date": "2026-11-25",
       "reason": "unmatched_player_or_market",
-      "count": 110
+      "count": 104
     },
     {
       "date": "2026-11-26",
@@ -138,6 +147,11 @@
       "date": "2026-12-01",
       "reason": "unmatched_player_or_market",
       "count": 314
+    },
+    {
+      "date": "2026-12-02",
+      "reason": "unmatched_player_or_market",
+      "count": 18
     }
   ],
   "rows": [
@@ -956,6 +970,54 @@
       "profit_units": -1,
       "snapshot_utc": "2026-11-25T15:56:03.024880+00:00",
       "quote_updated_utc": "2026-11-25T15:55:38Z"
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "player": "Jaden Toombs",
+      "bookmaker": "betonlineag",
+      "market": "Assists",
+      "side": "over",
+      "line": 1.5,
+      "american_odds": -156,
+      "projection": 3.092,
+      "actual": 0.0,
+      "result": "loss",
+      "profit_units": -1,
+      "snapshot_utc": "2026-11-25T15:56:03.024880+00:00",
+      "quote_updated_utc": "2026-11-25T15:53:51Z"
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "player": "Jaden Toombs",
+      "bookmaker": "betonlineag",
+      "market": "Points",
+      "side": "over",
+      "line": 9.5,
+      "american_odds": -110,
+      "projection": 11.321,
+      "actual": 10.0,
+      "result": "win",
+      "profit_units": 0.909091,
+      "snapshot_utc": "2026-11-25T15:56:03.024880+00:00",
+      "quote_updated_utc": "2026-11-25T15:53:51Z"
+    },
+    {
+      "date": "2026-11-25",
+      "game_id": "espn_event_401918971",
+      "player": "Jaden Toombs",
+      "bookmaker": "betonlineag",
+      "market": "Rebounds",
+      "side": "over",
+      "line": 5.5,
+      "american_odds": -101,
+      "projection": 5.772,
+      "actual": 3.0,
+      "result": "loss",
+      "profit_units": -1,
+      "snapshot_utc": "2026-11-25T15:56:03.024880+00:00",
+      "quote_updated_utc": "2026-11-25T15:53:51Z"
     },
     {
       "date": "2026-11-25",
