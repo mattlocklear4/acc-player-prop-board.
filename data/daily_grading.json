@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T14:49:14.111770+00:00",
+  "generated_at_utc": "2026-12-02T14:50:20.134610+00:00",
   "status": "OK",
   "players_graded": 467,
   "projected_players": 645,
@@ -839,546 +839,546 @@
       "game_id": "espn_event_401920310",
       "team": "Georgia Tech",
       "player": "Colby Garland",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
       "team": "Notre Dame",
       "player": "Brady Stevens",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
       "team": "Notre Dame",
       "player": "Braeden Shrewsberry",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
       "team": "Notre Dame",
       "player": "Gan-Erdene Solongo",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
       "team": "Notre Dame",
       "player": "Jake Burow",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
       "team": "Notre Dame",
       "player": "Luke Devine",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
       "team": "Notre Dame",
       "player": "Nick Shrewsberry",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
       "team": "Notre Dame",
       "player": "Tommy Ahneman",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Amier Ali",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "BJ Fisher",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Dhiaukuei Manyiel Dut",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Dionycius Bakare",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Gabriel Sularski",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Jorell Clark",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Luke Butler",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Mantas Kocanas",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Nicolas Mitrovic",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401920536",
       "team": "Louisville",
       "player": "Isaac Ellis",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401920536",
       "team": "Louisville",
       "player": "Will Hanke",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-29",
       "game_id": "espn_event_401922254",
       "team": "Florida State",
       "player": "JD Jones",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-29",
       "game_id": "espn_event_401922254",
       "team": "Florida State",
       "player": "Jalen Crawford",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-29",
       "game_id": "espn_event_401922254",
       "team": "Florida State",
       "player": "Shon Abaev",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906785",
       "team": "Boston College",
       "player": "Aly Tounkara",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906785",
       "team": "Boston College",
       "player": "JB Frankel",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906785",
       "team": "Boston College",
       "player": "Jack Bailey",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906785",
       "team": "Boston College",
       "player": "Jordan Ghee",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906785",
       "team": "Boston College",
       "player": "Will Eggemeier",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906854",
       "team": "Florida State",
       "player": "Amare Robinson",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906854",
       "team": "Florida State",
       "player": "JD Jones",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906854",
       "team": "Florida State",
       "player": "Jalen Crawford",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906854",
       "team": "Florida State",
       "player": "Shon Abaev",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Armani Mighty",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Benjamin Mayhew",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Colin Hawkins",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Dominique Diomande",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Jermal Jones",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Kraig Gilbert",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Macari Moore",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Timofei Rudovskii",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918962",
       "team": "NC State",
       "player": "Comeh Emuobor",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918962",
       "team": "NC State",
       "player": "Kingston Whitty",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918962",
       "team": "NC State",
       "player": "Robert Jurkovic",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918962",
       "team": "NC State",
       "player": "Shah Hall",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918077",
       "team": "Clemson",
       "player": "Amare James",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918077",
       "team": "Clemson",
       "player": "Harris Reynolds",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918077",
       "team": "Clemson",
       "player": "Will Stevens",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401912712",
       "team": "North Carolina",
       "player": "Angelo Brizzi",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401912712",
       "team": "North Carolina",
       "player": "Cade Bennerman",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401912712",
       "team": "North Carolina",
       "player": "Evan Smith",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401912712",
       "team": "North Carolina",
       "player": "John Holbrook",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401912712",
       "team": "North Carolina",
       "player": "Neo Avdalas",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918973",
       "team": "SMU",
       "player": "Gehrig Normand",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918973",
       "team": "SMU",
       "player": "Jermaine O'Neal Jr.",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918973",
       "team": "SMU",
       "player": "Niccolo Kalischer-Stork",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918973",
       "team": "SMU",
       "player": "Nigel Walls",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906870",
       "team": "Louisville",
       "player": "Boyuan Zhang",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906870",
       "team": "Louisville",
       "player": "Isaac Ellis",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906870",
       "team": "Louisville",
       "player": "Will Hanke",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
       "team": "Wake Forest",
       "player": "Anson Beard Jr.",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
       "team": "Wake Forest",
       "player": "Justin Abson",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
       "team": "Wake Forest",
       "player": "Maddox Watson",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
       "team": "Wake Forest",
       "player": "Ring Nyeri",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
       "team": "Wake Forest",
       "player": "Vincent Chaudhri",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
       "team": "Wake Forest",
       "player": "Vincent Ricchiuti",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
       "team": "Virginia Tech",
       "player": "Eltayeb Eltayeb",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
       "team": "Virginia Tech",
       "player": "Ethan Copeland",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
       "team": "Virginia Tech",
       "player": "James Caldarella",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
       "team": "Virginia Tech",
       "player": "Ned Hull",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
       "team": "Virginia Tech",
       "player": "Sin'Cere Jones",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
       "team": "Virginia Tech",
       "player": "Solomon Davis",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906808",
       "team": "Syracuse",
       "player": "Ethan Butler",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906808",
       "team": "Syracuse",
       "player": "Gavin Doty",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906808",
       "team": "Syracuse",
       "player": "Iker Martinez",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906808",
       "team": "Syracuse",
       "player": "Tasman Goodrick",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906775",
       "team": "Duke",
       "player": "Bryson Howard",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906775",
       "team": "Duke",
       "player": "Jacob Theodosiou",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906775",
       "team": "Duke",
       "player": "Maxime Meyer",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906775",
       "team": "Duke",
       "player": "Nick Arnold",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     }
   ],
   "rows": [
