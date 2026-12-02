@@ -148,6 +148,29 @@ function entryResearchPanel(d){
  for(const [k,x] of entries)body+='<details><summary>'+esc(labels[k]||k)+' · daily entry results</summary>'+groups('Game date',x.by_date)+'</details>';
  return panel('Entry-time strategy research',body);
 }
+
+function lineDropPanel(p){
+ const r=p?.line_drop_research;
+ if(!r)return panel('Line Drop Research · Eastern time',note('Waiting for the automated timing report.'));
+ const bookNames={betonlineag:'BetOnline',fanduel:'FanDuel',draftkings:'DraftKings',williamhill_us:'Caesars',fanatics:'Fanatics'};
+ const time=s=>s?new Date(s).toLocaleString('en-US',{timeZone:'America/New_York',month:'numeric',day:'numeric',hour:'numeric',minute:'2-digit'}):'—';
+ const hh=h=>numeric(h)?(Math.floor(h)%12||12)+':'+String(Math.min(59,Math.round((h%1)*60))).padStart(2,'0')+(h<12?' AM':' PM'):'—';
+ const row=(k,m)=>[k,m.selections??0,m.settled??0,m.settled?m.wins+'–'+m.losses+'–'+m.pushes:'—',percent(m.mean_expected_roi_percent),percent(m.roi_percent),pnl(m.profit_units),m.clv_matched??0,(m.favorable??0)+' / '+(m.unfavorable??0)+' / '+(m.unchanged??0),val(m.mean_price_clv_pp),val(m.mean_minutes_to_nonpositive,0)];
+ const head=['ET / cohort','Edges','Settled','W–L–P','Avg exp. ROI','Realized ROI','P/L','CLV matched','Fav / unfav / flat','Price CLV pp','Min to nonpositive'];
+ let body=note(r.method||'');
+ const opening=r.today_opening?.overall||{},positive=r.today_first_positive?.overall||{};
+ body+='<div class="perf-kpis">'+kpi('Today · opening edges',opening.selections??0)+kpi('Today · first positive edges',positive.selections??0)+kpi('Opening markets priced',r.opening_markets_priced??0)+kpi('Raw markets observed',r.raw_markets_seen??0)+'</div>';
+ body+='<h4>First observed prop release by sportsbook</h4>'+table(['Sportsbook','Game drops','Prior empty check','Median first seen ET','Avg min to tip','Avg detection window (min)'],Object.entries(r.book_drops||{}).map(([k,m])=>[bookNames[k]||k,m.drops,m.bounded,hh(m.median_hour_et),val(m.mean_minutes_before_tip,0),val(m.mean_window_minutes,0)]));
+ body+='<h4>Release frequency by hour (ET)</h4>'+table(['Hour','Game/book drops','Bounded drops'],Object.entries(r.drop_hours||{}).map(([k,m])=>[k,m.drops,m.bounded]));
+ body+='<h4>Forward test · since '+esc(r.forward_start)+'</h4>'+table(head,[row('First line drop',r.forward_opening?.overall||{}),row('First positive edge',r.forward_first_positive?.overall||{})]);
+ body+='<h4>Opening line performance by entry hour · forward test</h4>'+table(head,Object.entries(r.forward_opening?.by_hour||{}).map(([k,m])=>row(k,m)));
+ body+='<h4>First positive edge by entry hour · forward test</h4>'+table(head,Object.entries(r.forward_first_positive?.by_hour||{}).map(([k,m])=>row(k,m)));
+ body+='<details><summary>All archived dates · exploratory timing and strategy comparisons</summary>'+table(head,[row('Opening lines',r.opening?.overall||{}),row('All first positive',r.first_positive?.overall||{}),row('Later positive after priced opener',r.later_positive?.overall||{}),row('Opening pricing unverified',r.unclassified_positive?.overall||{})]);
+ for(const [label,cohort] of [['Opening',r.opening],['First positive',r.first_positive]])for(const [sub,key] of [['Entry hour','by_hour'],['Stat','by_market'],['Edge range','by_edge'],['Sportsbook','by_book']])body+='<h4>'+esc(label+' · '+sub)+'</h4>'+table(head,Object.entries(cohort?.[key]||{}).map(([k,m])=>row(bookNames[k]||k,m)));
+ body+='</details><details open><summary>Recent first observed game/book releases</summary>'+table(['Game','Sportsbook','First seen ET','Previous check without book ET','Window min','Min to tip'],(r.recent_drops||[]).slice(0,40).map(x=>[x.game,bookNames[x.book]||x.book,time(x.first_utc),time(x.previous_empty_for_book_utc),val(x.window_minutes,0),val(x.minutes_before_tip,0)]))+'</details>';
+ return panel('Line Drop Research · Eastern time',body);
+}
+
 function latestPanel(d){
  if(!d)return panel('Latest pregame projection accuracy',note('Exact pregame projection report not yet available.'));
  let html=note((d.players_graded??0)+' player-game projections graded · '+(d.games??0)+' archived games · '+(d.issues||[]).length+' unresolved identity / coverage issues.');
@@ -186,7 +209,7 @@ async function load(){
  async function get(name){try{const r=await fetch('data/'+name+'.json?ts='+Date.now(),{cache:'no-store'});return r.ok?await r.json():null;}catch{return null;}}
  const [pending,exact,morning,health,legacy]=await Promise.all(['pregame_pending','pregame_edge_grading','daily_grading','pipeline_health','daily_odds_evaluation'].map(get));
  if(token!==sequence)return;
- el.innerHTML=uniquePanel(exact)+entryResearchPanel(exact)+pendingPanel(pending)+commonCohortPanel(exact)+clvPanel(exact)+comparisonPanel(exact,pending)+exactPanel(exact)+latestPanel(exact)+morningPanel(morning)+healthPanel(health)+legacyPanel(legacy);
+ el.innerHTML=lineDropPanel(pending)+entryResearchPanel(exact)+uniquePanel(exact)+pendingPanel(pending)+commonCohortPanel(exact)+clvPanel(exact)+comparisonPanel(exact,pending)+exactPanel(exact)+latestPanel(exact)+morningPanel(morning)+healthPanel(health)+legacyPanel(legacy);
 }
 doc.querySelector('[data-tab="accuracy"]')?.addEventListener('click',load);
 doc.getElementById('refreshPerformance')?.addEventListener('click',load);
