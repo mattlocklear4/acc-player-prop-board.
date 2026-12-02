@@ -44,4 +44,16 @@ class IntradayTests(unittest.TestCase):
         self.assertEqual(candidates(base,board,api,[],now,'2')[0]['phase'],'manual')
         self.assertEqual(candidates(base,board,api+[dict(c[1],id='ambiguous')],[],now,'2'),[])
         self.assertEqual(candidates(base,board,[dict(c[1],commence_time=b[1]['commence_time'])],[],now,'2'),[])
+
+    def test_existing_markets_are_resampled_on_half_hour_schedule(self):
+        now=dt.datetime(2026,12,2,15,tzinfo=dt.timezone.utc)
+        tip=(now+dt.timedelta(hours=8)).isoformat()
+        game={'game_id':'g','home_team':'School One','away_team':'School Two','tipoff_utc':tip,'teams':[{'players':[{}]}]}
+        event={'id':'api','home_team':'School One','away_team':'School Two','commence_time':tip}
+        old={'event_id':'api','schedule_game_id':'g','home_team':'School One','away_team':'School Two','props':[{}]}
+        board={'games':[game]}
+        for age,expected in [(15,[]),(30,['refresh'])]:
+            base={'generated_at_utc':(now-dt.timedelta(minutes=age)).isoformat(),'events':[old]}
+            self.assertEqual([x['phase'] for x in candidates(base,board,[event],[],now)],expected)
+
 if __name__=='__main__':unittest.main()
