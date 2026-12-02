@@ -148,3 +148,21 @@ class UniqueOpportunityRegressionTests(unittest.TestCase):
         b={**a,'bookmaker':'b','result':'win'}
         self.assertEqual(unique_rows([b,a]),[a])
         self.assertEqual(unique_rows([a,b]),[a])
+
+class FinalIdentityRegressionTests(unittest.TestCase):
+    def test_short_school_and_verified_name_variant(self):
+        from acc_grade_daily import resolve_actual, team_matches
+        from unittest.mock import patch
+        date='2026-12-01';gid='espn_event_1'
+        self.assertTrue(team_matches('SMU','SMU Mustangs'))
+        self.assertFalse(team_matches('Virginia','Virginia Tech Hokies'))
+        logs={'espn_1':[dict(game_date=date,source='ESPN_UNOFFICIAL',team='SMU Mustangs',player='Alternate Name',athlete_id='123',points='8')]}
+        with patch('acc_grade_daily.athlete_crosswalk',return_value={'456':'123'}):
+            a,status=resolve_actual(logs,date,gid,'SMU','Original Name','456')
+            self.assertEqual(status,'matched')
+            self.assertEqual(a['points'],'8')
+        self.assertEqual(resolve_actual(logs,date,gid,'SMU','Absent')[1],'not_listed_in_final_stats')
+        self.assertEqual(resolve_actual({},date,gid,'SMU','Absent')[1],'final_boxscore_not_collected')
+        with patch('acc_grade_daily.participation_evidence',return_value={'espn_1':[dict(date=date,team='SMU Mustangs',player='Absent',status='did_not_play')]}):
+            self.assertEqual(resolve_actual(logs,date,gid,'SMU','Absent')[1],'confirmed_did_not_play')
+        self.assertEqual(resolve_actual({'espn_1':logs['espn_1']*2},date,gid,'SMU','Alternate Name')[1],'ambiguous_player_identity')

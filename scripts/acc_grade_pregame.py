@@ -5,7 +5,7 @@ Original morning projection and direction-only odds reports remain unchanged.
 import argparse, csv, datetime as dt, json, statistics
 from collections import defaultdict
 from zoneinfo import ZoneInfo
-from acc_grade_daily import ROOT, LOGS, norm, num, timestamp, team_matches, FIELDS
+from acc_grade_daily import ROOT, LOGS, norm, num, timestamp, team_matches, FIELDS, resolve_actual
 from acc_game_identity import canonical_record, load_aliases
 
 ARCHIVES=ROOT/'data/archives/pregame'
@@ -189,17 +189,15 @@ def pending_report(records, today):
 
 def grade(records, logs, today):
     latest, latest_odds, issues=select_snapshots(records, lambda date: date<today)
-    projections=[]; quotes=[]
-    def actual(date,gid,team,player):
-        if not gid.startswith('espn_event_'):return None
-        candidates=[a for a in logs.get('espn_'+gid.removeprefix('espn_event_'),[]) if a.get('game_date')==date and a.get('source')=='ESPN_UNOFFICIAL' and team_matches(team,a.get('team')) and norm(player)==norm(a.get('player'))]
-        return candidates[0] if len(candidates)==1 else None
+    projections=[]; quotes=[]; exclusions=[]
     for (date,gid),(_,r) in sorted(latest.items()):
         for t in r['game'].get('teams') or []:
             for p in t.get('players') or []:
-                a=actual(date,gid,t.get('team'),p.get('Player'))
+                a,reason=resolve_actual(logs,date,gid,t.get('team'),p.get('Player'),p.get('AthleteId'))
                 if a is None:
-                    issues.append({'date':date,'game_id':gid,'player':p.get('Player'),'reason':'missing_or_ambiguous_final_player'});continue
+                    item={'date':date,'game_id':gid,'team':t.get('team'),'player':p.get('Player'),'reason':reason}
+                    (exclusions if reason in ('confirmed_did_not_play','not_listed_in_final_stats') else issues).append(item)
+                    continue
                 stats={}
                 for field,(pred,obs) in FIELDS.items():
                     x=num(p.get(pred));y=num(a.get(obs))
@@ -208,14 +206,14 @@ def grade(records, logs, today):
     for (date,gid),(_,r) in sorted(latest_odds.items()):
         for q in valid_quotes(date,gid,r,issues):
             line=num(q.get('line')); price=num(q.get('american_odds')); side=q.get('side'); obs=MARKETS[q['market']]
-            a=actual(date,gid,q.get('team'),q.get('player'))
+            a,reason=resolve_actual(logs,date,gid,q.get('team'),q.get('player'),q.get('athlete_id'))
             value=num(a.get(obs)) if a else None
             if value is None:result='ungraded';pnl=None
             elif value==line:result='push';pnl=0
             else:
                 result='win' if (value>line)==(side=='over') else 'loss'
                 pnl=(price/100 if price>0 else 100/abs(price)) if result=='win' else -1
-            quotes.append({**q,'date':date,'captured_at_utc':r['captured_at_utc'],'pricing_version':r.get('pricing_version'),'actual':value,'result':result,'profit_units':round(pnl,6) if pnl is not None else None})
+            quotes.append({**q,'date':date,'captured_at_utc':r['captured_at_utc'],'pricing_version':r.get('pricing_version'),'actual':value,'result':result,'settlement_reason':reason if result=='ungraded' else 'matched','profit_units':round(pnl,6) if pnl is not None else None})
     pos=[q for q in quotes if q['expected_roi_percent']>0]
     def groups(key):
         out=defaultdict(list)
@@ -225,7 +223,7 @@ def grade(records, logs, today):
     for field in FIELDS:
         errors=[p['stats'][field]['error'] for p in projections if field in p['stats']]
         metrics[field]={'n':len(errors),'mae':round(statistics.mean(map(abs,errors)),3) if errors else None,'bias':round(statistics.mean(errors),3) if errors else None}
-    return {'generated_at_utc':dt.datetime.now(dt.timezone.utc).isoformat(),'method':'Latest actually captured pre-tipoff projection per game; latest odds-backed capture per game. Each distinct sportsbook/market/player/line/side priced quote is graded independently; positive expected ROI only in summaries. Flat 1-unit hypothetical stake; correlated quotes are not independent bets. No backfill or post-tipoff repricing.','status':'PARTIAL' if issues or any(q['result']=='ungraded' for q in pos) else 'OK','games':len(latest),'players_graded':len(projections),'projection_metrics':metrics,'quotes_priced':len(quotes),'positive_roi':summary(pos),'by_tier':groups(lambda q:tier(q['expected_roi_percent'])),'by_bookmaker':groups(lambda q:q['bookmaker']),'by_market':groups(lambda q:q['market']),'by_model_version':groups(lambda q:q.get('model_version') or 'unknown'),'by_date':groups(lambda q:q['date']),'issues':issues,'projection_rows':projections,'rows':quotes}
+    return {'generated_at_utc':dt.datetime.now(dt.timezone.utc).isoformat(),'method':'Latest actually captured pre-tipoff projection per game; latest odds-backed capture per game. Each distinct sportsbook/market/player/line/side priced quote is graded independently; positive expected ROI only in summaries. Flat 1-unit hypothetical stake; correlated quotes are not independent bets. No backfill or post-tipoff repricing.','status':'PARTIAL' if issues or any(q['result']=='ungraded' for q in pos) else 'OK','games':len(latest),'players_graded':len(projections),'projection_metrics':metrics,'quotes_priced':len(quotes),'positive_roi':summary(pos),'by_tier':groups(lambda q:tier(q['expected_roi_percent'])),'by_bookmaker':groups(lambda q:q['bookmaker']),'by_market':groups(lambda q:q['market']),'by_model_version':groups(lambda q:q.get('model_version') or 'unknown'),'by_date':groups(lambda q:q['date']),'issues':issues,'participation_exclusions':exclusions,'projection_rows':projections,'rows':quotes}
 
 # A model's primary research record must not count the same player's stat
 # multiple times. Choose entirely from archived pregame inputs, never results.

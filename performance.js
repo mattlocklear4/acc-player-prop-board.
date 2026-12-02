@@ -136,7 +136,8 @@ function exactPanel(d){
 }
 function latestPanel(d){
  if(!d)return panel('Latest pregame projection accuracy',note('Exact pregame projection report not yet available.'));
- let html=note((d.players_graded??0)+' player-game projections graded · '+(d.games??0)+' archived games · '+(d.issues||[]).length+' unresolved issues.');
+ let html=note((d.players_graded??0)+' player-game projections graded · '+(d.games??0)+' archived games · '+(d.issues||[]).length+' unresolved identity / coverage issues.');
+ if(d.participation_exclusions){const confirmed=d.participation_exclusions.filter(x=>x.reason==='confirmed_did_not_play').length,absent=d.participation_exclusions.filter(x=>x.reason==='not_listed_in_final_stats').length;html+=note(confirmed+' confirmed DNP · '+absent+' not listed in collected final stats (participation unverified). Excluded from accuracy; never imputed zero.');const latest=[...d.participation_exclusions].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,80);if(latest.length)html+='<details><summary>Recent participation exclusions</summary>'+table(['Date','Team','Player','Reason'],latest.map(x=>[x.date,x.team,x.player,x.reason.replaceAll('_',' ')]))+'</details>';}
  html+=metrics(d.projection_metrics);
  const versionMap=new Map();
  for(const r of d.projection_rows||[]){const key=r.model_version||'unknown';if(!versionMap.has(key))versionMap.set(key,[]);versionMap.get(key).push(r);}
