@@ -423,7 +423,7 @@ def line_drop_report(records, logs, today, observations, closing=None):
             seen.add(token)
             raw_key=(date,gid,norm(q['player']),q['market'])
             raw_stamp=raw_first.get(raw_key)
-            q['opening_quote']=raw_stamp is not None and odds==raw_stamp
+            q['opening_quote']=raw_stamp is not None and odds==raw_stamp and cap-odds<=dt.timedelta(minutes=30)
             if q['opening_quote']:opening_priced.add(k)
             timeline[same_book(q)].append(q)
             rows.append(q)
@@ -485,7 +485,7 @@ def line_drop_report(records, logs, today, observations, closing=None):
                 'by_market':group(rs,lambda q:q['market'],metrics),'by_edge':group(rs,lambda q:unique_tier(q['expected_roi_percent']),metrics),
                 'by_book':group(rs,lambda q:q['bookmaker'],metrics)}
     opening_ids={identity(q) for q in opening_rows}
-    return {'method':'ET. First returned game/book props from successful raw snapshots (including empty observations); not verified sportsbook release. Unbounded drops may have existed earlier. Strict opening = first raw player/market capture across books with contemporaneous V12 pricing; later positive edges are separate. One selection per player/game/market, flat 1u, DNP/missing results excluded. CLV uses exact matching first-positive entry and fresh same-book observation; price CLV is raw implied pp at unchanged line. Lifespan is time to first observed nonpositive reprice, not exact disappearance; unobserved/stale outcomes are not imputed.',
+    return {'method':'ET. First returned game/book props from successful raw snapshots (including empty observations); not verified sportsbook release. Unbounded drops may have existed earlier. Strict opening = first raw player/market capture across books with V12 pricing archived within 30 minutes of the raw observation; later positive edges are separate. One selection per player/game/market, flat 1u, DNP/missing results excluded. CLV uses exact matching first-positive entry and fresh same-book observation; price CLV is raw implied pp at unchanged line. Lifespan is time to first observed nonpositive reprice, not exact disappearance; unobserved/stale outcomes are not imputed.',
             'forward_start':'2026-12-02','raw_markets_seen':len(raw_first),'opening_markets_priced':len(opening_priced),
             'book_drops':group(drops,lambda q:q['book'],book_metrics),
             'drop_hours':group(drops,lambda q:q['hour'],book_metrics),
