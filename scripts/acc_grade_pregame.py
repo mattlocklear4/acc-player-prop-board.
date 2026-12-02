@@ -345,13 +345,188 @@ def entry_research_report(records, logs, today):
     return {'method':'First qualifying positive-ROI archived snapshot per Eastern date, game, team, player and market, independently for each strategy. Within that snapshot choose highest qualifying expected ROI; consensus requires V4/V11/V12 all positive on the exact same book, side, line and price. No post-tipoff repricing. These retrospective strategy definitions were chosen on December 2; earlier dates are exploratory, not an out-of-sample test. Forward results begin December 2. Cohorts overlap; do not sum them.',
             'forward_start':'2026-12-02','strategies':out}
 
+
+def line_drop_report(records, logs, today, observations, closing=None):
+    """First observed raw market, first contemporaneously priced signal, and timing.
+    Historical capture gaps are never treated as proof of true sportsbook opening.
+    """
+    from math import isfinite
+    tz=ZoneInfo('America/New_York')
+    version='v12-active-minutes'
+    raw_markets={'player_points':'Points','player_rebounds':'Rebounds',
+                 'player_assists':'Assists','player_threes':'Threes'}
+    aliases=load_aliases()
+    def mean(xs):
+        return round(statistics.mean(xs),2) if xs else None
+    def hour(t):
+        return t.astimezone(tz).strftime('%H:00')
+    def identity(q):
+        return (q['date'],q['game_id'],norm(q['team']),norm(q['player']),q['market'])
+    def same_book(q):
+        return (*identity(q),q['bookmaker'],q['side'])
+    def exact(q):
+        return (*same_book(q),q['line'],q['american_odds'])
+    def group(rows,key,fn):
+        g=defaultdict(list)
+        for x in rows:g[key(x)].append(x)
+        return {k:fn(v) for k,v in sorted(g.items())}
+    # Raw observations include both positive and empty successful responses.
+    # A failed query is not a negative observation.
+    games={}; captures=[]
+    for raw in records:
+        r=canonical_record(raw,aliases)
+        date=r.get('date_eastern','');g=r.get('game') or {};gid=g.get('game_id')
+        cap=timestamp(r.get('captured_at_utc'));proj=timestamp(r.get('projection_utc'))
+        odds=timestamp(r.get('odds_snapshot_utc'));tip=timestamp(g.get('tipoff_utc'))
+        if not date or date>today or not gid or not tip:continue
+        games[(date,gid)]=tip
+        if all((cap,proj,odds)) and proj<=cap<tip and odds<=cap:
+            captures.append((cap,odds,date,gid,r))
+    captures.sort(key=lambda x:x[:4])
+    raw_first={}; book_first={}; prior={}; drops=[]
+    for date,o,stamp in sorted(observations,key=lambda x:(x[2],x[0])):
+        gid=o.get('schedule_game_id')
+        tip=timestamp(o.get('tipoff_utc')) or games.get((date,gid))
+        if not gid or not stamp or date>today or (tip and stamp>=tip):continue
+        if o.get('status') not in ('ODDS_RETRIEVED','NO_REQUESTED_BOOK_PROPS_RETURNED'):continue
+        if o.get('identity_verified') is False:continue
+        props=[p for p in o.get('props') or [] if p.get('bookmaker') and p.get('player') and p.get('market') in raw_markets]
+        books={p['bookmaker'] for p in props}
+        for b in sorted(books):
+            k=(date,gid,b)
+            if k not in book_first:
+                previous=prior.get((date,gid))
+                row={'date':date,'game_id':gid,'game':str(o.get('away_team',''))+' @ '+str(o.get('home_team','')),
+                     'book':b,'first_utc':stamp.isoformat(),'hour':hour(stamp),
+                     'previous_empty_for_book_utc':previous.isoformat() if previous and previous<stamp else None,
+                     'window_minutes':round((stamp-previous).total_seconds()/60,1) if previous and previous<stamp else None,
+                     'minutes_before_tip':round((tip-stamp).total_seconds()/60,1) if tip else None}
+                book_first[k]=row;drops.append(row)
+        for p in props:
+            k=(date,gid,norm(p['player']),raw_markets[p['market']])
+            raw_first.setdefault(k,stamp)
+        prior[(date,gid)]=stamp
+    # Earliest priced version of each quote for each odds observation; never
+    # substitute a later forecast for a forecast that was available at entry.
+    seen=set(); first={}; opening={}; timeline=defaultdict(list); opening_priced=set(); opening_locked=set()
+    for cap,odds,date,gid,r in captures:
+        pool=(r.get('experimental_quotes') or {}).get(version) or []
+        rows=[]
+        for q in valid_quotes(date,gid,{**r,'quotes':pool},[]):
+            if not all(isfinite(q[k]) for k in ('line','american_odds','expected_roi_percent','win_probability')):continue
+            q={**q,'date':date,'captured_at_utc':cap.isoformat(),'entry_hour':hour(cap),
+               'minutes_before_tip':round((games[(date,gid)]-cap).total_seconds()/60,1)}
+            k=identity(q); observation=(*same_book(q),odds)
+            # Keep all distinct lines within the first capture of this side.
+            token=(*observation,q['line'],q['american_odds'])
+            if token in seen:continue
+            seen.add(token)
+            raw_key=(date,gid,norm(q['player']),q['market'])
+            raw_stamp=raw_first.get(raw_key)
+            q['opening_quote']=raw_stamp is not None and odds==raw_stamp
+            if q['opening_quote']:opening_priced.add(k)
+            timeline[same_book(q)].append(q)
+            rows.append(q)
+        for q in unique_rows(rows):
+            first.setdefault(identity(q),q)
+        fresh_open=[q for q in rows if q['opening_quote'] and identity(q) not in opening_locked]
+        for q in unique_rows(fresh_open):opening.setdefault(identity(q),q)
+        opening_locked.update(identity(q) for q in fresh_open)
+    def settle(q):
+        a,_=resolve_actual(logs,q['date'],q['game_id'],q['team'],q['player'],q.get('athlete_id')) if q['date']<today else (None,None)
+        actual=num(a.get(MARKETS[q['market']])) if a else None
+        if actual is None:result='ungraded';pnl=None
+        elif actual==q['line']:result='push';pnl=0
+        else:
+            result='win' if (actual>q['line'])==(q['side']=='over') else 'loss'
+            price=q['american_odds'];pnl=(price/100 if price>0 else 100/abs(price)) if result=='win' else -1
+        return {**q,'result':result,'profit_units':round(pnl,6) if pnl is not None else None}
+    # Strict opening cohort is first raw market observation across books;
+    # only a contemporaneous V12 quote can enter it.
+    opening_rows=[settle(q) for q in opening.values()]
+    first_rows=[settle(q) for q in first.values()]
+    close_index={}
+    for q in (closing or {}).get('rows',[]):
+        if q.get('model')==version and q.get('status')=='matched':
+            close_index[(q['date'],q['game_id'],norm(q['team']),norm(q['player']),q['market'],q['bookmaker'],q['side'])]=q
+    for q in first_rows:
+        entry=timestamp(q['captured_at_utc'])
+        later=[x for x in timeline[same_book(q)] if timestamp(x['odds_snapshot_utc'])>timestamp(q['odds_snapshot_utc'])]
+        vanished=next((x for x in later if x['expected_roi_percent']<=0),None)
+        q['observed_nonpositive_minutes']=round((timestamp(vanished['captured_at_utc'])-entry).total_seconds()/60,1) if vanished else None
+        cl=close_index.get(same_book(q))
+        if cl and cl['entry_line']==q['line'] and cl['entry_odds']==q['american_odds'] and timestamp(cl['entry_capture_utc'])==entry:
+            q['clv_direction']=cl['direction'];q['price_clv_pp']=cl.get('price_clv_pp')
+    def metrics(rows):
+        m=summary(rows);m['mean_expected_roi_percent']=mean([q['expected_roi_percent'] for q in rows])
+        m['mean_minutes_before_tip']=mean([q['minutes_before_tip'] for q in rows])
+        cl=[q for q in rows if q.get('clv_direction')]
+        m.update(clv_matched=len(cl),favorable=sum(q['clv_direction'] in ('positive','line_favorable') for q in cl),
+                 unfavorable=sum(q['clv_direction'] in ('negative','line_unfavorable') for q in cl),
+                 unchanged=sum(q['clv_direction']=='unchanged' for q in cl),
+                 mean_price_clv_pp=mean([q['price_clv_pp'] for q in cl if q.get('price_clv_pp') is not None]),
+                 observed_nonpositive=len([q for q in rows if q.get('observed_nonpositive_minutes') is not None]),
+                 mean_minutes_to_nonpositive=mean([q['observed_nonpositive_minutes'] for q in rows if q.get('observed_nonpositive_minutes') is not None]))
+        return m
+    # Copy exact CLV/lifespan from identical first-positive entries only.
+    entry_map={exact(q):q for q in first_rows}
+    for q in opening_rows:
+        old=entry_map.get(exact(q))
+        if old and old['captured_at_utc']==q['captured_at_utc']:
+            for k in ('clv_direction','price_clv_pp','observed_nonpositive_minutes'):
+                if k in old:q[k]=old[k]
+    def book_metrics(rows):
+        bounded=[r for r in rows if r['window_minutes'] is not None]
+        return {'drops':len(rows),'bounded':len(bounded),'median_hour_et':round(statistics.median([timestamp(r['first_utc']).astimezone(tz).hour+timestamp(r['first_utc']).astimezone(tz).minute/60 for r in rows]),2),
+                'mean_minutes_before_tip':mean([r['minutes_before_tip'] for r in rows if r['minutes_before_tip'] is not None]),
+                'mean_window_minutes':mean([r['window_minutes'] for r in bounded])}
+    def cohort(rs):
+        return {'overall':metrics(rs),'by_hour':group(rs,lambda q:q['entry_hour'],metrics),
+                'by_market':group(rs,lambda q:q['market'],metrics),'by_edge':group(rs,lambda q:unique_tier(q['expected_roi_percent']),metrics),
+                'by_book':group(rs,lambda q:q['bookmaker'],metrics)}
+    opening_ids={identity(q) for q in opening_rows}
+    return {'method':'ET. First returned game/book props from successful raw snapshots (including empty observations); not verified sportsbook release. Unbounded drops may have existed earlier. Strict opening = first raw player/market capture across books with contemporaneous V12 pricing; later positive edges are separate. One selection per player/game/market, flat 1u, DNP/missing results excluded. CLV uses exact matching first-positive entry and fresh same-book observation; price CLV is raw implied pp at unchanged line. Lifespan is time to first observed nonpositive reprice, not exact disappearance; unobserved/stale outcomes are not imputed.',
+            'forward_start':'2026-12-02','raw_markets_seen':len(raw_first),'opening_markets_priced':len(opening_priced),
+            'book_drops':group(drops,lambda q:q['book'],book_metrics),
+            'drop_hours':group(drops,lambda q:q['hour'],book_metrics),
+            'recent_drops':sorted(drops,key=lambda q:q['first_utc'],reverse=True)[:100],
+            'opening':cohort(opening_rows),'first_positive':cohort(first_rows),
+            'later_positive':cohort([q for q in first_rows if identity(q) not in opening_ids and identity(q) in opening_priced]),
+            'unclassified_positive':cohort([q for q in first_rows if identity(q) not in opening_priced]),
+            'forward_opening':cohort([q for q in opening_rows if q['date']>='2026-12-02']),
+            'forward_first_positive':cohort([q for q in first_rows if q['date']>='2026-12-02']),
+            'today_opening':cohort([q for q in opening_rows if q['date']==today]),
+            'today_first_positive':cohort([q for q in first_rows if q['date']==today])}
+
+def load_line_drop_observations():
+    root=ROOT/'data/odds_snapshots'
+    out=[]
+    for p in sorted(root.glob('????-??-??.json')):
+        d=json.loads(p.read_text())
+        for o in d.get('events') or []:
+            stamp=timestamp(o.get('generated_at_utc') or d.get('generated_at_utc'))
+            if stamp:out.append((p.stem,o,stamp))
+    for p in sorted((root/'intraday').glob('????-??-??.json')):
+        d=json.loads(p.read_text())
+        for o in d.get('observations') or []:
+            stamp=timestamp(o.get('generated_at_utc'))
+            if stamp:out.append((p.stem,o,stamp))
+    return out
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--pending-only',action='store_true')
     args=parser.parse_args()
     records=[json.loads(p.read_text()) for p in sorted(ARCHIVES.glob('*/*.json'))]
     today=dt.datetime.now(ZoneInfo('America/New_York')).date().isoformat()
+    logs=defaultdict(list)
+    if LOGS.exists():
+        with LOGS.open(newline='',encoding='utf-8') as f:
+            for r in csv.DictReader(f):logs[r['game_id']].append(r)
+    closing=closing_line_report(records,today)
     pending=pending_report(records,today)
+    pending['line_drop_research']=line_drop_report(records,logs,today,load_line_drop_observations(),closing)
     # A no-change 15-minute poll must not trigger a new deployment solely
     # because the report generation timestamp advanced.
     previous={}
@@ -363,14 +538,10 @@ def main():
         PENDING.write_text(json.dumps(pending,indent=2)+'\n')
     print(json.dumps({k:pending[k] for k in ('date_eastern','games','player_projections','quotes_priced','positive_selections','mean_expected_roi_percent')}))
     if args.pending_only:return
-    logs=defaultdict(list)
-    if LOGS.exists():
-        with LOGS.open(newline='',encoding='utf-8') as f:
-            for r in csv.DictReader(f):logs[r['game_id']].append(r)
     result=grade(records,logs,today)
     from acc_model_comparison import compare
     result['experimental_comparison']=compare(records,logs,today)
-    result['closing_line_value']=closing_line_report(records,today)
+    result['closing_line_value']=closing
     result['unique_opportunities']=unique_opportunity_report(records,logs,today,result)
     result['entry_research']=entry_research_report(records,logs,today)
     OUT.write_text(json.dumps(result,indent=2)+'\n')
