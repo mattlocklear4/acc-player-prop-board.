@@ -1,79 +1,74 @@
 {
-  "generated_at_utc": "2026-12-01T09:00:55.094676+00:00",
-  "date_eastern": "2026-12-01",
-  "status": "warn",
-  "failures": 0,
-  "warnings": 3,
+  "generated_at_utc": "2026-12-02T14:51:17.578331+00:00",
+  "date_eastern": "2026-12-02",
+  "status": "fail",
+  "failures": 1,
+  "warnings": 2,
   "checks": [
     {
       "code": "espn",
       "level": "pass",
-      "detail": "ESPN collector OK 8.7h ago; 11205 player rows."
+      "detail": "ESPN collector OK 0.0h ago; 11428 player rows."
     },
     {
       "code": "supplemental_team_stats",
       "level": "warn",
-      "detail": "Team Stats tab data age=15.9 days; CBBD quota status=CBBD_MONTHLY_QUOTA_EXHAUSTED. Existing saved data retained."
+      "detail": "Team Stats tab data age=17.1 days; CBBD quota status=CBBD_MONTHLY_QUOTA_EXHAUSTED. Existing saved data retained."
     },
     {
       "code": "archives",
       "level": "pass",
-      "detail": "10 pregame archive dates checked; no post-tipoff timestamps or revisions detected."
+      "detail": "11 pregame archive dates checked; no post-tipoff timestamps or revisions detected."
     },
     {
       "code": "grading",
-      "level": "warn",
-      "detail": "345 players graded; 121 unresolved matching issues."
+      "level": "pass",
+      "detail": "467 players graded; 0 unresolved identity/coverage issues; 178 participation exclusions (not imputed as zero)."
     },
     {
       "code": "projections",
-      "level": "pass",
-      "detail": "12 scheduled games; 165 player projections."
+      "level": "warn",
+      "detail": "1 listed ACC teams lack player projections: California."
     },
     {
       "code": "roi",
       "level": "pass",
-      "detail": "686 actual saved quotes, 114 settled selections; ROI=14.68 (no inferred odds)."
-    },
-    {
-      "code": "today_odds_snapshot",
-      "level": "warn",
-      "detail": "No immutable sportsbook snapshot for today; check scheduled collection and quota gate."
+      "detail": "1228 actual saved quotes, 222 settled selections; ROI=4.87 (no inferred odds)."
     },
     {
       "code": "api_credits",
       "level": "pass",
-      "detail": "8 stored snapshots checked for declared historical caps and 50-credit reserve; no paid calls made by health check."
+      "detail": "10 stored snapshots checked for declared historical caps and 50-credit reserve; no paid calls made by health check."
     },
     {
       "code": "workflow_espn",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46544378518"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46907195098"
     },
     {
       "code": "workflow_grading",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46578521715"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46907243812"
     },
     {
       "code": "workflow_projections",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46582738164"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46907250004"
     },
     {
       "code": "workflow_odds",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46573875984"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46898695889"
     },
     {
       "code": "workflow_pages",
-      "level": "pass",
-      "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46582839708"
+      "level": "fail",
+      "detail": "Last completed pages run: cancelled.",
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46907383310"
     }
   ],
   "note": "Read-only diagnostic; workflow success alone does not prove ongoing unattended reliability."
