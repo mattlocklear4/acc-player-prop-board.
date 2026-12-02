@@ -10,6 +10,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/acc-espn-collector.yml'
+      - 'collector/collect_espn.py'
   schedule:
     - cron: '40 11 * * *'
 permissions:
@@ -32,7 +33,7 @@ jobs:
           BACKFILL_START: ${{ inputs.from_date }}
           EVENT_NAME: ${{ github.event_name }}
         run: |
-          if [ "$EVENT_NAME" = push ]; then BACKFILL_START=2026-11-01; fi
+          # Default four-day repair on code changes; explicit dispatch supports longer backfills.
           if [ -n "$BACKFILL_START" ]; then python collector/collect_espn.py --from-date "$BACKFILL_START"; else python collector/collect_espn.py; fi
       - name: Publish player logs and freshness status
         run: |

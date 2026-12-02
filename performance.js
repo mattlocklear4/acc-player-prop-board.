@@ -134,6 +134,20 @@ function exactPanel(d){
  html+=note((d.quotes_priced??0)+' priced sides · '+(m.selections??0)+' positive selections · '+((m.selections??0)-(m.settled??0))+' not settled. Report: '+(d.generated_at_utc||'unknown'));
  html+=note(d.method||'');return panel('All Sportsbook Edges · secondary quote-level record',html);
 }
+
+function entryResearchPanel(d){
+ const r=d?.entry_research;
+ if(!r)return panel('Entry-time strategy research',note('Awaiting the first rebuilt entry-time report.'));
+ const labels={all_v12:'All V12 positive edges',assists_only:'V12 assists',edge_10_to_20:'V12 10–20% projected ROI',three_model_consensus:'V4 + V11 + V12 agreement'};
+ const entries=Object.entries(r.strategies||{});
+ const fmt=(k,x)=>{const s=x.positive_roi||{};return [labels[k]||k,s.settled??0,s.settled?s.wins+'–'+s.losses+'–'+s.pushes:'—',percent(s.hit_rate_percent),percent(s.mean_win_probability_percent),percent(s.roi_percent),s.settled?pnl(s.profit_units):'—'];};
+ let body=note(r.method||'');
+ body+='<h4>All archived dates · exploratory</h4>'+table(['Strategy','Settled','W–L–P','Win %','Expected win %','ROI','Net units'],entries.map(([k,x])=>fmt(k,x)));
+ const forward=entries.map(([k,x])=>{let n=0,w=0,l=0,p=0,u=0;for(const [date,s] of Object.entries(x.by_date||{})){if(date<r.forward_start)continue;n+=s.settled;w+=s.wins;l+=s.losses;p+=s.pushes;u+=s.profit_units;}return [labels[k]||k,n,n?w+'–'+l+'–'+p:'—',n?percent(100*u/n):'—',n?pnl(u):'—'];});
+ body+='<h4>Forward test · since '+esc(r.forward_start)+'</h4>'+table(['Strategy','Settled','W–L–P','ROI','Net units'],forward);
+ for(const [k,x] of entries)body+='<details><summary>'+esc(labels[k]||k)+' · daily entry results</summary>'+groups('Game date',x.by_date)+'</details>';
+ return panel('Entry-time strategy research',body);
+}
 function latestPanel(d){
  if(!d)return panel('Latest pregame projection accuracy',note('Exact pregame projection report not yet available.'));
  let html=note((d.players_graded??0)+' player-game projections graded · '+(d.games??0)+' archived games · '+(d.issues||[]).length+' unresolved identity / coverage issues.');
@@ -172,7 +186,7 @@ async function load(){
  async function get(name){try{const r=await fetch('data/'+name+'.json?ts='+Date.now(),{cache:'no-store'});return r.ok?await r.json():null;}catch{return null;}}
  const [pending,exact,morning,health,legacy]=await Promise.all(['pregame_pending','pregame_edge_grading','daily_grading','pipeline_health','daily_odds_evaluation'].map(get));
  if(token!==sequence)return;
- el.innerHTML=uniquePanel(exact)+pendingPanel(pending)+commonCohortPanel(exact)+clvPanel(exact)+comparisonPanel(exact,pending)+exactPanel(exact)+latestPanel(exact)+morningPanel(morning)+healthPanel(health)+legacyPanel(legacy);
+ el.innerHTML=uniquePanel(exact)+entryResearchPanel(exact)+pendingPanel(pending)+commonCohortPanel(exact)+clvPanel(exact)+comparisonPanel(exact,pending)+exactPanel(exact)+latestPanel(exact)+morningPanel(morning)+healthPanel(health)+legacyPanel(legacy);
 }
 doc.querySelector('[data-tab="accuracy"]')?.addEventListener('click',load);
 doc.getElementById('refreshPerformance')?.addEventListener('click',load);

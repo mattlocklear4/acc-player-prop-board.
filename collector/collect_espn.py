@@ -19,6 +19,7 @@ sys.path.insert(0,str(ROOT/'scripts'))
 from acc_merge_game_logs import ACC_DISPLAY
 OUT=ROOT/'data/espn/acc_player_games_2027.csv'
 STATUS=ROOT/'data/espn/collector_status.json'
+PARTICIPATION=ROOT/'data/espn/participation.json'
 FIELDS=['source','season','game_id','game_date','team','team_id','opponent','home','athlete_id','player','starter','minutes','points','reb','assists','three_pm','fgm','fga','three_pa','ftm','fta','oreb','dreb','steals','blocks','turnovers','fouls']
 BASE='https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/'
 def get(path,params):
@@ -68,6 +69,21 @@ def parse_team(group,game_id,date,opponent,home):
                 continue
             result.append(row)
     return result
+def parse_participation(groups,game_id,date):
+    # Explicit provider evidence only. Missing entries never imply DNP.
+    found={}
+    for group in groups:
+        team=group.get('team') or {}
+        for stat_group in group.get('statistics') or []:
+            for item in stat_group.get('athletes') or []:
+                a=item.get('athlete') or {}
+                if not a.get('id') or not a.get('displayName'):continue
+                if item.get('didNotPlay') is not True:continue
+                row={'date':date,'team':team.get('displayName') or team.get('location') or '',
+                     'athlete_id':str(a['id']),'player':a['displayName'],'status':'did_not_play'}
+                found[(str(team.get('id')),str(a['id']))]=row
+    return list(found.values())
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--from-date',type=dt.date.fromisoformat,help='Backfill final ACC games from this date through yesterday')
@@ -76,6 +92,7 @@ def main():
     start=args.from_date or today-dt.timedelta(days=4)
     if start<dt.date(2026,11,1) or start>=today:parser.error('Invalid current-season backfill window')
     existing={}
+    participation=json.loads(PARTICIPATION.read_text()) if PARTICIPATION.exists() else {}
     if OUT.exists():
         with OUT.open(newline='',encoding='utf-8') as f:
             for r in csv.DictReader(f):
@@ -112,6 +129,7 @@ def main():
             if len(rows)<10:
                 problems.append({'game':eid,'reason':'incomplete_or_unparseable_players','parsed':len(rows)});continue
             finals+=1
+            participation['espn_'+eid]=parse_participation(groups,eid,str(day))
             for r in rows:
                 k=(r['game_id'],str(r['team_id']),str(r['athlete_id']))
                 if k not in existing:new+=1
@@ -125,6 +143,7 @@ def main():
             'source':'ESPN unofficial public scoreboard/summary','completed_games_parsed':finals,
             'new_player_rows':new,'total_player_rows':len(existing),'issues':problems,
             'status':'OK' if not problems else 'PARTIAL_REVIEW_REQUIRED'}
+    PARTICIPATION.write_text(json.dumps(participation,indent=2,sort_keys=True)+'\n')
     STATUS.write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps(report))
     if not existing and problems:raise RuntimeError('No usable ESPN results and provider errors; check logs')

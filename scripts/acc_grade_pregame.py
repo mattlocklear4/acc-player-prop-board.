@@ -293,6 +293,58 @@ def unique_opportunity_report(records, logs, today, base):
     return {'method': UNIQUE_METHOD, 'active_model': ACTIVE_VERSION,
             'through_date_exclusive': today, 'models': models}
 
+
+def entry_research_report(records, logs, today):
+    """First actual archived positive signal per player-market and strategy.
+    Each strategy is a separate hypothetical record; never add them together.
+    Selection uses only contemporaneous pregame inputs, never outcome or future quotes.
+    """
+    from acc_combined_model import ACTIVE_VERSION, VERSION as COMBINED_VERSION
+    from math import isfinite
+    aliases=load_aliases()
+    eligible=[]
+    for raw in records:
+        r=canonical_record(raw,aliases)
+        date=r.get('date_eastern','')
+        g=r.get('game') or {};gid=g.get('game_id')
+        cap=timestamp(r.get('captured_at_utc'));proj=timestamp(r.get('projection_utc'))
+        odds=timestamp(r.get('odds_snapshot_utc'));tip=timestamp(g.get('tipoff_utc'))
+        if date and date<today and gid and all((cap,proj,odds,tip)) and proj<=cap<tip and odds<=cap:
+            eligible.append((cap,proj,odds,date,gid,r))
+    eligible.sort(key=lambda item:item[:5])
+    strategies={k:{} for k in ('all_v12','assists_only','edge_10_to_20','three_model_consensus')}
+    def exact(q):
+        return (norm(q.get('team')),norm(q.get('player')),q.get('market'),q.get('bookmaker'),q.get('side'),q.get('line'),q.get('american_odds'))
+    for cap,proj,odds,date,gid,r in eligible:
+        exp=r.get('experimental_quotes') or {}
+        v12=list(valid_quotes(date,gid,{**r,'quotes':exp.get(ACTIVE_VERSION) or []},[]))
+        if not v12:continue
+        c4={exact(q) for q in valid_quotes(date,gid,r,[]) if q['expected_roi_percent']>0}
+        c11={exact(q) for q in valid_quotes(date,gid,{**r,'quotes':exp.get(COMBINED_VERSION) or []},[]) if q['expected_roi_percent']>0}
+        rows=[{**q,'date':date,'captured_at_utc':r['captured_at_utc']} for q in v12 if isfinite(q['expected_roi_percent']) and q['expected_roi_percent']>0]
+        filters={'all_v12':rows,'assists_only':[q for q in rows if q['market']=='Assists'],
+                 'edge_10_to_20':[q for q in rows if 10<=q['expected_roi_percent']<20],
+                 'three_model_consensus':[q for q in rows if exact(q) in c4 and exact(q) in c11]}
+        for strategy,qs in filters.items():
+            for q in unique_rows(qs):
+                key=(date,gid,norm(q.get('team')),norm(q.get('player')),q['market'])
+                strategies[strategy].setdefault(key,q)
+    def settle(q):
+        a,reason=resolve_actual(logs,q['date'],q['game_id'],q.get('team'),q.get('player'),q.get('athlete_id'))
+        value=num(a.get(MARKETS[q['market']])) if a else None
+        if value is None:result='ungraded';pnl=None
+        elif value==q['line']:result='push';pnl=0
+        else:
+            result='win' if (value>q['line'])==(q['side']=='over') else 'loss'
+            price=q['american_odds'];pnl=(price/100 if price>0 else 100/abs(price)) if result=='win' else -1
+        return {**q,'actual':value,'result':result,'profit_units':round(pnl,6) if pnl is not None else None}
+    out={}
+    for k,picks in strategies.items():
+        rows=[settle(q) for q in picks.values()]
+        out[k]=unique_model_summary(rows)
+    return {'method':'First qualifying positive-ROI archived snapshot per Eastern date, game, team, player and market, independently for each strategy. Within that snapshot choose highest qualifying expected ROI; consensus requires V4/V11/V12 all positive on the exact same book, side, line and price. No post-tipoff repricing. These retrospective strategy definitions were chosen on December 2; earlier dates are exploratory, not an out-of-sample test. Forward results begin December 2. Cohorts overlap; do not sum them.',
+            'forward_start':'2026-12-02','strategies':out}
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--pending-only',action='store_true')
@@ -320,6 +372,7 @@ def main():
     result['experimental_comparison']=compare(records,logs,today)
     result['closing_line_value']=closing_line_report(records,today)
     result['unique_opportunities']=unique_opportunity_report(records,logs,today,result)
+    result['entry_research']=entry_research_report(records,logs,today)
     OUT.write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps({'games':result['games'],'players_graded':result['players_graded'],'positive_roi':result['positive_roi']}))
 if __name__=='__main__':main()
