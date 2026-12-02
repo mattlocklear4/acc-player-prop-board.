@@ -189,3 +189,35 @@ class FirstEntryResearchTests(unittest.TestCase):
             self.assertEqual(report[name]['positive_roi']['wins'],1)
             self.assertEqual(report[name]['positive_roi']['settled'],1)
         self.assertEqual(report['three_model_consensus']['positive_roi']['losses'],1)
+
+
+class LineDropTimingTests(unittest.TestCase):
+    def test_opening_market_locked_even_when_negative_and_later_edge_separate(self):
+        from acc_grade_pregame import line_drop_report
+        from acc_grade_daily import timestamp
+        from acc_combined_model import ACTIVE_VERSION
+        date='2026-12-02';gid='espn_event_1';tip=date+'T23:00:00Z'
+        def observation(hour,props,status='ODDS_RETRIEVED'):
+            t=date+'T'+hour+':00Z'
+            return (date,dict(schedule_game_id=gid,home_team='Duke',away_team='Other',tipoff_utc=tip,status=status,props=props),timestamp(t))
+        def prop(player,book='fanduel'):
+            return dict(player=player,bookmaker=book,market='player_assists')
+        def record(hour,edge1,edge2,odds_hour=None):
+            t=date+'T'+hour+':00Z';o=date+'T'+(odds_hour or hour)+':00Z'
+            quotes=[dict(game_id=gid,team='Duke',player=player,market='Assists',bookmaker='fanduel',side='over',line=3.5,american_odds=-110,win_probability=.6,expected_roi_percent=edge,projection_utc=t,odds_snapshot_utc=o,quote_updated_utc=o) for player,edge in [('Opening Player',edge1),('Later Player',edge2)]]
+            return dict(date_eastern=date,captured_at_utc=t,projection_utc=t,odds_snapshot_utc=o,game=dict(game_id=gid,tipoff_utc=tip),experimental_quotes={ACTIVE_VERSION:quotes})
+        props=[prop('Opening Player'),prop('Later Player')]
+        obs=[observation('13:00',[],'NO_REQUESTED_BOOK_PROPS_RETURNED'),observation('13:30',[],'REQUEST_FAILED'),observation('14:00',props),observation('15:00',props+[prop('Opening Player','betonlineag')])]
+        early=record('14:00',12,-5);repeat=record('14:30',30,20,'14:00');late=record('15:00',-5,20)
+        logs={'espn_1':[dict(game_date=date,source='ESPN_UNOFFICIAL',team='Duke Blue Devils',player=p,assists='4') for p in ('Opening Player','Later Player')]}
+        r=line_drop_report([late,repeat,early,early],logs,'2026-12-03',obs)
+        self.assertEqual(r['opening']['overall']['selections'],1)
+        self.assertEqual(r['opening']['overall']['wins'],1)
+        self.assertEqual(r['opening']['overall']['mean_expected_roi_percent'],12)
+        self.assertEqual(r['first_positive']['overall']['selections'],2)
+        self.assertEqual(r['later_positive']['overall']['selections'],1)
+        self.assertEqual(r['opening']['overall']['mean_minutes_to_nonpositive'],60)
+        self.assertEqual(r['book_drops']['fanduel']['mean_window_minutes'],60)
+        self.assertEqual(r['book_drops']['betonlineag']['mean_window_minutes'],60)
+        self.assertIn('09:00',r['opening']['by_hour'])
+        self.assertEqual(line_drop_report([early],{},date,obs)['today_opening']['overall']['settled'],0)
