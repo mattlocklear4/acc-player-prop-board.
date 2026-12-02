@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T14:49:30.042963+00:00",
+  "generated_at_utc": "2026-12-02T14:50:16.437900+00:00",
   "method": "Latest actually captured pre-tipoff projection per game; latest odds-backed capture per game. Each distinct sportsbook/market/player/line/side priced quote is graded independently; positive expected ROI only in summaries. Flat 1-unit hypothetical stake; correlated quotes are not independent bets. No backfill or post-tipoff repricing.",
   "status": "PARTIAL",
   "games": 36,
@@ -758,546 +758,546 @@
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Amier Ali",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "BJ Fisher",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Dhiaukuei Manyiel Dut",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Dionycius Bakare",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Gabriel Sularski",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Jorell Clark",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Luke Butler",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Mantas Kocanas",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401916308",
       "team": "California",
       "player": "Nicolas Mitrovic",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
       "team": "Notre Dame",
       "player": "Brady Stevens",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
       "team": "Notre Dame",
       "player": "Braeden Shrewsberry",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
       "team": "Notre Dame",
       "player": "Gan-Erdene Solongo",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
       "team": "Notre Dame",
       "player": "Jake Burow",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
       "team": "Notre Dame",
       "player": "Luke Devine",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
       "team": "Notre Dame",
       "player": "Nick Shrewsberry",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401919851",
       "team": "Notre Dame",
       "player": "Tommy Ahneman",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401920310",
       "team": "Georgia Tech",
       "player": "Colby Garland",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401920536",
       "team": "Louisville",
       "player": "Isaac Ellis",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-28",
       "game_id": "espn_event_401920536",
       "team": "Louisville",
       "player": "Will Hanke",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-29",
       "game_id": "espn_event_401922254",
       "team": "Florida State",
       "player": "JD Jones",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-29",
       "game_id": "espn_event_401922254",
       "team": "Florida State",
       "player": "Jalen Crawford",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-11-29",
       "game_id": "espn_event_401922254",
       "team": "Florida State",
       "player": "Shon Abaev",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906775",
       "team": "Duke",
       "player": "Bryson Howard",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906775",
       "team": "Duke",
       "player": "Jacob Theodosiou",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906775",
       "team": "Duke",
       "player": "Maxime Meyer",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906775",
       "team": "Duke",
       "player": "Nick Arnold",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906785",
       "team": "Boston College",
       "player": "Aly Tounkara",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906785",
       "team": "Boston College",
       "player": "JB Frankel",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906785",
       "team": "Boston College",
       "player": "Jack Bailey",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906785",
       "team": "Boston College",
       "player": "Jordan Ghee",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906785",
       "team": "Boston College",
       "player": "Will Eggemeier",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906808",
       "team": "Syracuse",
       "player": "Ethan Butler",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906808",
       "team": "Syracuse",
       "player": "Gavin Doty",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906808",
       "team": "Syracuse",
       "player": "Iker Martinez",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906808",
       "team": "Syracuse",
       "player": "Tasman Goodrick",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906854",
       "team": "Florida State",
       "player": "Amare Robinson",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906854",
       "team": "Florida State",
       "player": "JD Jones",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906854",
       "team": "Florida State",
       "player": "Jalen Crawford",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906854",
       "team": "Florida State",
       "player": "Shon Abaev",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906870",
       "team": "Louisville",
       "player": "Boyuan Zhang",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906870",
       "team": "Louisville",
       "player": "Isaac Ellis",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401906870",
       "team": "Louisville",
       "player": "Will Hanke",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Armani Mighty",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Benjamin Mayhew",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Colin Hawkins",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Dominique Diomande",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Jermal Jones",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Kraig Gilbert",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Macari Moore",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909710",
       "team": "Pittsburgh",
       "player": "Timofei Rudovskii",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
       "team": "Wake Forest",
       "player": "Anson Beard Jr.",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
       "team": "Wake Forest",
       "player": "Justin Abson",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
       "team": "Wake Forest",
       "player": "Maddox Watson",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
       "team": "Wake Forest",
       "player": "Ring Nyeri",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
       "team": "Wake Forest",
       "player": "Vincent Chaudhri",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401909731",
       "team": "Wake Forest",
       "player": "Vincent Ricchiuti",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401912712",
       "team": "North Carolina",
       "player": "Angelo Brizzi",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401912712",
       "team": "North Carolina",
       "player": "Cade Bennerman",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401912712",
       "team": "North Carolina",
       "player": "Evan Smith",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401912712",
       "team": "North Carolina",
       "player": "John Holbrook",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401912712",
       "team": "North Carolina",
       "player": "Neo Avdalas",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918077",
       "team": "Clemson",
       "player": "Amare James",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918077",
       "team": "Clemson",
       "player": "Harris Reynolds",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918077",
       "team": "Clemson",
       "player": "Will Stevens",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918962",
       "team": "NC State",
       "player": "Comeh Emuobor",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918962",
       "team": "NC State",
       "player": "Kingston Whitty",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918962",
       "team": "NC State",
       "player": "Robert Jurkovic",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918962",
       "team": "NC State",
       "player": "Shah Hall",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918973",
       "team": "SMU",
       "player": "Gehrig Normand",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918973",
       "team": "SMU",
       "player": "Jermaine O'Neal Jr.",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918973",
       "team": "SMU",
       "player": "Niccolo Kalischer-Stork",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401918973",
       "team": "SMU",
       "player": "Nigel Walls",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
       "team": "Virginia Tech",
       "player": "Eltayeb Eltayeb",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
       "team": "Virginia Tech",
       "player": "Ethan Copeland",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
       "team": "Virginia Tech",
       "player": "James Caldarella",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
       "team": "Virginia Tech",
       "player": "Ned Hull",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
       "team": "Virginia Tech",
       "player": "Sin'Cere Jones",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     },
     {
       "date": "2026-12-01",
       "game_id": "espn_event_401920383",
       "team": "Virginia Tech",
       "player": "Solomon Davis",
-      "reason": "not_listed_in_final_stats"
+      "reason": "confirmed_did_not_play"
     }
   ],
   "projection_rows": [
@@ -69074,6 +69074,768 @@
             "mean_expected_roi_percent": 15.77,
             "hit_rate_percent": 49.18,
             "mean_win_probability_percent": 59.94
+          }
+        }
+      }
+    }
+  },
+  "entry_research": {
+    "method": "First qualifying positive-ROI archived snapshot per Eastern date, game, team, player and market, independently for each strategy. Within that snapshot choose highest qualifying expected ROI; consensus requires V4/V11/V12 all positive on the exact same book, side, line and price. No post-tipoff repricing. These retrospective strategy definitions were chosen on December 2; earlier dates are exploratory, not an out-of-sample test. Forward results begin December 2. Cohorts overlap; do not sum them.",
+    "forward_start": "2026-12-02",
+    "strategies": {
+      "all_v12": {
+        "positive_roi": {
+          "selections": 139,
+          "settled": 139,
+          "wins": 75,
+          "losses": 64,
+          "pushes": 0,
+          "profit_units": 5.0738,
+          "roi_percent": 3.65,
+          "mean_expected_roi_percent": 13.6,
+          "hit_rate_percent": 53.96,
+          "mean_win_probability_percent": 58.81
+        },
+        "all_quotes": {
+          "selections": 139,
+          "settled": 139,
+          "wins": 75,
+          "losses": 64,
+          "pushes": 0,
+          "profit_units": 5.0738,
+          "roi_percent": 3.65,
+          "mean_expected_roi_percent": 13.6
+        },
+        "duplicates_removed": 0,
+        "by_tier": {
+          "0\u20135%": {
+            "selections": 40,
+            "settled": 40,
+            "wins": 20,
+            "losses": 20,
+            "pushes": 0,
+            "profit_units": -2.601,
+            "roi_percent": -6.5,
+            "mean_expected_roi_percent": 2.66,
+            "hit_rate_percent": 50.0,
+            "mean_win_probability_percent": 53.92
+          },
+          "10\u201320%": {
+            "selections": 35,
+            "settled": 35,
+            "wins": 21,
+            "losses": 14,
+            "pushes": 0,
+            "profit_units": 3.5716,
+            "roi_percent": 10.2,
+            "mean_expected_roi_percent": 14.27,
+            "hit_rate_percent": 60.0,
+            "mean_win_probability_percent": 61.51
+          },
+          "20\u201330%": {
+            "selections": 22,
+            "settled": 22,
+            "wins": 12,
+            "losses": 10,
+            "pushes": 0,
+            "profit_units": 1.7772,
+            "roi_percent": 8.08,
+            "mean_expected_roi_percent": 24.75,
+            "hit_rate_percent": 54.55,
+            "mean_win_probability_percent": 62.49
+          },
+          "30\u201340%": {
+            "selections": 7,
+            "settled": 7,
+            "wins": 5,
+            "losses": 2,
+            "pushes": 0,
+            "profit_units": 3.3644,
+            "roi_percent": 48.06,
+            "mean_expected_roi_percent": 33.69,
+            "hit_rate_percent": 71.43,
+            "mean_win_probability_percent": 64.81
+          },
+          "40%+": {
+            "selections": 6,
+            "settled": 6,
+            "wins": 3,
+            "losses": 3,
+            "pushes": 0,
+            "profit_units": 0.0692,
+            "roi_percent": 1.15,
+            "mean_expected_roi_percent": 51.04,
+            "hit_rate_percent": 50.0,
+            "mean_win_probability_percent": 73.9
+          },
+          "5\u201310%": {
+            "selections": 29,
+            "settled": 29,
+            "wins": 14,
+            "losses": 15,
+            "pushes": 0,
+            "profit_units": -1.1075,
+            "roi_percent": -3.82,
+            "mean_expected_roi_percent": 6.82,
+            "hit_rate_percent": 48.28,
+            "mean_win_probability_percent": 54.94
+          }
+        },
+        "by_market": {
+          "Assists": {
+            "selections": 29,
+            "settled": 29,
+            "wins": 20,
+            "losses": 9,
+            "pushes": 0,
+            "profit_units": 8.9772,
+            "roi_percent": 30.96,
+            "mean_expected_roi_percent": 15.78,
+            "hit_rate_percent": 68.97,
+            "mean_win_probability_percent": 59.77
+          },
+          "Points": {
+            "selections": 46,
+            "settled": 46,
+            "wins": 25,
+            "losses": 21,
+            "pushes": 0,
+            "profit_units": 0.8309,
+            "roi_percent": 1.81,
+            "mean_expected_roi_percent": 11.24,
+            "hit_rate_percent": 54.35,
+            "mean_win_probability_percent": 59.33
+          },
+          "Rebounds": {
+            "selections": 37,
+            "settled": 37,
+            "wins": 16,
+            "losses": 21,
+            "pushes": 0,
+            "profit_units": -6.2889,
+            "roi_percent": -17.0,
+            "mean_expected_roi_percent": 17.12,
+            "hit_rate_percent": 43.24,
+            "mean_win_probability_percent": 60.29
+          },
+          "Threes": {
+            "selections": 27,
+            "settled": 27,
+            "wins": 14,
+            "losses": 13,
+            "pushes": 0,
+            "profit_units": 1.5547,
+            "roi_percent": 5.76,
+            "mean_expected_roi_percent": 10.45,
+            "hit_rate_percent": 51.85,
+            "mean_win_probability_percent": 54.87
+          }
+        },
+        "by_side": {
+          "over": {
+            "selections": 71,
+            "settled": 71,
+            "wins": 36,
+            "losses": 35,
+            "pushes": 0,
+            "profit_units": -0.1605,
+            "roi_percent": -0.23,
+            "mean_expected_roi_percent": 13.64,
+            "hit_rate_percent": 50.7,
+            "mean_win_probability_percent": 56.56
+          },
+          "under": {
+            "selections": 68,
+            "settled": 68,
+            "wins": 39,
+            "losses": 29,
+            "pushes": 0,
+            "profit_units": 5.2344,
+            "roi_percent": 7.7,
+            "mean_expected_roi_percent": 13.55,
+            "hit_rate_percent": 57.35,
+            "mean_win_probability_percent": 61.16
+          }
+        },
+        "by_date": {
+          "2026-11-27": {
+            "selections": 41,
+            "settled": 41,
+            "wins": 21,
+            "losses": 20,
+            "pushes": 0,
+            "profit_units": -3.3287,
+            "roi_percent": -8.12,
+            "mean_expected_roi_percent": 16.45,
+            "hit_rate_percent": 51.22,
+            "mean_win_probability_percent": 61.94
+          },
+          "2026-11-28": {
+            "selections": 30,
+            "settled": 30,
+            "wins": 18,
+            "losses": 12,
+            "pushes": 0,
+            "profit_units": 6.3426,
+            "roi_percent": 21.14,
+            "mean_expected_roi_percent": 15.36,
+            "hit_rate_percent": 60.0,
+            "mean_win_probability_percent": 57.82
+          },
+          "2026-12-01": {
+            "selections": 68,
+            "settled": 68,
+            "wins": 36,
+            "losses": 32,
+            "pushes": 0,
+            "profit_units": 2.06,
+            "roi_percent": 3.03,
+            "mean_expected_roi_percent": 11.11,
+            "hit_rate_percent": 52.94,
+            "mean_win_probability_percent": 57.36
+          }
+        }
+      },
+      "assists_only": {
+        "positive_roi": {
+          "selections": 29,
+          "settled": 29,
+          "wins": 20,
+          "losses": 9,
+          "pushes": 0,
+          "profit_units": 8.9772,
+          "roi_percent": 30.96,
+          "mean_expected_roi_percent": 15.78,
+          "hit_rate_percent": 68.97,
+          "mean_win_probability_percent": 59.77
+        },
+        "all_quotes": {
+          "selections": 29,
+          "settled": 29,
+          "wins": 20,
+          "losses": 9,
+          "pushes": 0,
+          "profit_units": 8.9772,
+          "roi_percent": 30.96,
+          "mean_expected_roi_percent": 15.78
+        },
+        "duplicates_removed": 0,
+        "by_tier": {
+          "0\u20135%": {
+            "selections": 9,
+            "settled": 9,
+            "wins": 6,
+            "losses": 3,
+            "pushes": 0,
+            "profit_units": 2.0703,
+            "roi_percent": 23.0,
+            "mean_expected_roi_percent": 2.5,
+            "hit_rate_percent": 66.67,
+            "mean_win_probability_percent": 56.73
+          },
+          "10\u201320%": {
+            "selections": 6,
+            "settled": 6,
+            "wins": 4,
+            "losses": 2,
+            "pushes": 0,
+            "profit_units": 0.7903,
+            "roi_percent": 13.17,
+            "mean_expected_roi_percent": 14.24,
+            "hit_rate_percent": 66.67,
+            "mean_win_probability_percent": 61.17
+          },
+          "20\u201330%": {
+            "selections": 7,
+            "settled": 7,
+            "wins": 4,
+            "losses": 3,
+            "pushes": 0,
+            "profit_units": 0.8302,
+            "roi_percent": 11.86,
+            "mean_expected_roi_percent": 23.57,
+            "hit_rate_percent": 57.14,
+            "mean_win_probability_percent": 61.31
+          },
+          "30\u201340%": {
+            "selections": 2,
+            "settled": 2,
+            "wins": 1,
+            "losses": 1,
+            "pushes": 0,
+            "profit_units": -0.1597,
+            "roi_percent": -7.98,
+            "mean_expected_roi_percent": 32.96,
+            "hit_rate_percent": 50.0,
+            "mean_win_probability_percent": 63.12
+          },
+          "40%+": {
+            "selections": 2,
+            "settled": 2,
+            "wins": 2,
+            "losses": 0,
+            "pushes": 0,
+            "profit_units": 2.3,
+            "roi_percent": 115.0,
+            "mean_expected_roi_percent": 49.79,
+            "hit_rate_percent": 100.0,
+            "mean_win_probability_percent": 70.3
+          },
+          "5\u201310%": {
+            "selections": 3,
+            "settled": 3,
+            "wins": 3,
+            "losses": 0,
+            "pushes": 0,
+            "profit_units": 3.146,
+            "roi_percent": 104.87,
+            "mean_expected_roi_percent": 6.43,
+            "hit_rate_percent": 100.0,
+            "mean_win_probability_percent": 53.27
+          }
+        },
+        "by_market": {
+          "Assists": {
+            "selections": 29,
+            "settled": 29,
+            "wins": 20,
+            "losses": 9,
+            "pushes": 0,
+            "profit_units": 8.9772,
+            "roi_percent": 30.96,
+            "mean_expected_roi_percent": 15.78,
+            "hit_rate_percent": 68.97,
+            "mean_win_probability_percent": 59.77
+          }
+        },
+        "by_side": {
+          "over": {
+            "selections": 21,
+            "settled": 21,
+            "wins": 14,
+            "losses": 7,
+            "pushes": 0,
+            "profit_units": 6.3044,
+            "roi_percent": 30.02,
+            "mean_expected_roi_percent": 14.5,
+            "hit_rate_percent": 66.67,
+            "mean_win_probability_percent": 57.36
+          },
+          "under": {
+            "selections": 8,
+            "settled": 8,
+            "wins": 6,
+            "losses": 2,
+            "pushes": 0,
+            "profit_units": 2.6728,
+            "roi_percent": 33.41,
+            "mean_expected_roi_percent": 19.14,
+            "hit_rate_percent": 75.0,
+            "mean_win_probability_percent": 66.11
+          }
+        },
+        "by_date": {
+          "2026-11-27": {
+            "selections": 10,
+            "settled": 10,
+            "wins": 7,
+            "losses": 3,
+            "pushes": 0,
+            "profit_units": 2.1554,
+            "roi_percent": 21.55,
+            "mean_expected_roi_percent": 15.5,
+            "hit_rate_percent": 70.0,
+            "mean_win_probability_percent": 63.04
+          },
+          "2026-11-28": {
+            "selections": 7,
+            "settled": 7,
+            "wins": 4,
+            "losses": 3,
+            "pushes": 0,
+            "profit_units": 1.392,
+            "roi_percent": 19.89,
+            "mean_expected_roi_percent": 19.58,
+            "hit_rate_percent": 57.14,
+            "mean_win_probability_percent": 55.59
+          },
+          "2026-12-01": {
+            "selections": 12,
+            "settled": 12,
+            "wins": 9,
+            "losses": 3,
+            "pushes": 0,
+            "profit_units": 5.4297,
+            "roi_percent": 45.25,
+            "mean_expected_roi_percent": 13.8,
+            "hit_rate_percent": 75.0,
+            "mean_win_probability_percent": 59.49
+          }
+        }
+      },
+      "edge_10_to_20": {
+        "positive_roi": {
+          "selections": 50,
+          "settled": 50,
+          "wins": 29,
+          "losses": 21,
+          "pushes": 0,
+          "profit_units": 4.1003,
+          "roi_percent": 8.2,
+          "mean_expected_roi_percent": 14.94,
+          "hit_rate_percent": 58.0,
+          "mean_win_probability_percent": 61.64
+        },
+        "all_quotes": {
+          "selections": 50,
+          "settled": 50,
+          "wins": 29,
+          "losses": 21,
+          "pushes": 0,
+          "profit_units": 4.1003,
+          "roi_percent": 8.2,
+          "mean_expected_roi_percent": 14.94
+        },
+        "duplicates_removed": 0,
+        "by_tier": {
+          "10\u201320%": {
+            "selections": 50,
+            "settled": 50,
+            "wins": 29,
+            "losses": 21,
+            "pushes": 0,
+            "profit_units": 4.1003,
+            "roi_percent": 8.2,
+            "mean_expected_roi_percent": 14.94,
+            "hit_rate_percent": 58.0,
+            "mean_win_probability_percent": 61.64
+          }
+        },
+        "by_market": {
+          "Assists": {
+            "selections": 9,
+            "settled": 9,
+            "wins": 7,
+            "losses": 2,
+            "pushes": 0,
+            "profit_units": 3.4397,
+            "roi_percent": 38.22,
+            "mean_expected_roi_percent": 14.29,
+            "hit_rate_percent": 77.78,
+            "mean_win_probability_percent": 61.49
+          },
+          "Points": {
+            "selections": 13,
+            "settled": 13,
+            "wins": 9,
+            "losses": 4,
+            "pushes": 0,
+            "profit_units": 3.5598,
+            "roi_percent": 27.38,
+            "mean_expected_roi_percent": 15.63,
+            "hit_rate_percent": 69.23,
+            "mean_win_probability_percent": 62.29
+          },
+          "Rebounds": {
+            "selections": 19,
+            "settled": 19,
+            "wins": 8,
+            "losses": 11,
+            "pushes": 0,
+            "profit_units": -3.6782,
+            "roi_percent": -19.36,
+            "mean_expected_roi_percent": 14.91,
+            "hit_rate_percent": 42.11,
+            "mean_win_probability_percent": 62.36
+          },
+          "Threes": {
+            "selections": 9,
+            "settled": 9,
+            "wins": 5,
+            "losses": 4,
+            "pushes": 0,
+            "profit_units": 0.7789,
+            "roi_percent": 8.65,
+            "mean_expected_roi_percent": 14.64,
+            "hit_rate_percent": 55.56,
+            "mean_win_probability_percent": 59.37
+          }
+        },
+        "by_side": {
+          "over": {
+            "selections": 24,
+            "settled": 24,
+            "wins": 11,
+            "losses": 13,
+            "pushes": 0,
+            "profit_units": -3.1559,
+            "roi_percent": -13.15,
+            "mean_expected_roi_percent": 15.61,
+            "hit_rate_percent": 45.83,
+            "mean_win_probability_percent": 60.6
+          },
+          "under": {
+            "selections": 26,
+            "settled": 26,
+            "wins": 18,
+            "losses": 8,
+            "pushes": 0,
+            "profit_units": 7.2562,
+            "roi_percent": 27.91,
+            "mean_expected_roi_percent": 14.32,
+            "hit_rate_percent": 69.23,
+            "mean_win_probability_percent": 62.61
+          }
+        },
+        "by_date": {
+          "2026-11-27": {
+            "selections": 11,
+            "settled": 11,
+            "wins": 5,
+            "losses": 6,
+            "pushes": 0,
+            "profit_units": -2.0277,
+            "roi_percent": -18.43,
+            "mean_expected_roi_percent": 14.52,
+            "hit_rate_percent": 45.45,
+            "mean_win_probability_percent": 62.04
+          },
+          "2026-11-28": {
+            "selections": 16,
+            "settled": 16,
+            "wins": 11,
+            "losses": 5,
+            "pushes": 0,
+            "profit_units": 5.3973,
+            "roi_percent": 33.73,
+            "mean_expected_roi_percent": 15.39,
+            "hit_rate_percent": 68.75,
+            "mean_win_probability_percent": 59.44
+          },
+          "2026-12-01": {
+            "selections": 23,
+            "settled": 23,
+            "wins": 13,
+            "losses": 10,
+            "pushes": 0,
+            "profit_units": 0.7306,
+            "roi_percent": 3.18,
+            "mean_expected_roi_percent": 14.83,
+            "hit_rate_percent": 56.52,
+            "mean_win_probability_percent": 62.99
+          }
+        }
+      },
+      "three_model_consensus": {
+        "positive_roi": {
+          "selections": 111,
+          "settled": 111,
+          "wins": 62,
+          "losses": 49,
+          "pushes": 0,
+          "profit_units": 6.1531,
+          "roi_percent": 5.54,
+          "mean_expected_roi_percent": 15.29,
+          "hit_rate_percent": 55.86,
+          "mean_win_probability_percent": 60.66
+        },
+        "all_quotes": {
+          "selections": 111,
+          "settled": 111,
+          "wins": 62,
+          "losses": 49,
+          "pushes": 0,
+          "profit_units": 6.1531,
+          "roi_percent": 5.54,
+          "mean_expected_roi_percent": 15.29
+        },
+        "duplicates_removed": 0,
+        "by_tier": {
+          "0\u20135%": {
+            "selections": 26,
+            "settled": 26,
+            "wins": 13,
+            "losses": 13,
+            "pushes": 0,
+            "profit_units": -2.2547,
+            "roi_percent": -8.67,
+            "mean_expected_roi_percent": 2.78,
+            "hit_rate_percent": 50.0,
+            "mean_win_probability_percent": 55.85
+          },
+          "10\u201320%": {
+            "selections": 31,
+            "settled": 31,
+            "wins": 21,
+            "losses": 10,
+            "pushes": 0,
+            "profit_units": 7.5716,
+            "roi_percent": 24.42,
+            "mean_expected_roi_percent": 14.41,
+            "hit_rate_percent": 67.74,
+            "mean_win_probability_percent": 62.57
+          },
+          "20\u201330%": {
+            "selections": 19,
+            "settled": 19,
+            "wins": 10,
+            "losses": 9,
+            "pushes": 0,
+            "profit_units": 1.0601,
+            "roi_percent": 5.58,
+            "mean_expected_roi_percent": 25.13,
+            "hit_rate_percent": 52.63,
+            "mean_win_probability_percent": 62.04
+          },
+          "30\u201340%": {
+            "selections": 7,
+            "settled": 7,
+            "wins": 5,
+            "losses": 2,
+            "pushes": 0,
+            "profit_units": 3.3644,
+            "roi_percent": 48.06,
+            "mean_expected_roi_percent": 34.35,
+            "hit_rate_percent": 71.43,
+            "mean_win_probability_percent": 62.89
+          },
+          "40%+": {
+            "selections": 6,
+            "settled": 6,
+            "wins": 3,
+            "losses": 3,
+            "pushes": 0,
+            "profit_units": 0.0692,
+            "roi_percent": 1.15,
+            "mean_expected_roi_percent": 51.04,
+            "hit_rate_percent": 50.0,
+            "mean_win_probability_percent": 73.9
+          },
+          "5\u201310%": {
+            "selections": 22,
+            "settled": 22,
+            "wins": 10,
+            "losses": 12,
+            "pushes": 0,
+            "profit_units": -3.6575,
+            "roi_percent": -16.63,
+            "mean_expected_roi_percent": 7.02,
+            "hit_rate_percent": 45.45,
+            "mean_win_probability_percent": 58.13
+          }
+        },
+        "by_market": {
+          "Assists": {
+            "selections": 23,
+            "settled": 23,
+            "wins": 16,
+            "losses": 7,
+            "pushes": 0,
+            "profit_units": 6.7291,
+            "roi_percent": 29.26,
+            "mean_expected_roi_percent": 19.59,
+            "hit_rate_percent": 69.57,
+            "mean_win_probability_percent": 62.26
+          },
+          "Points": {
+            "selections": 37,
+            "settled": 37,
+            "wins": 18,
+            "losses": 19,
+            "pushes": 0,
+            "profit_units": -3.8352,
+            "roi_percent": -10.37,
+            "mean_expected_roi_percent": 12.66,
+            "hit_rate_percent": 48.65,
+            "mean_win_probability_percent": 60.84
+          },
+          "Rebounds": {
+            "selections": 29,
+            "settled": 29,
+            "wins": 16,
+            "losses": 13,
+            "pushes": 0,
+            "profit_units": 1.6546,
+            "roi_percent": 5.71,
+            "mean_expected_roi_percent": 17.84,
+            "hit_rate_percent": 55.17,
+            "mean_win_probability_percent": 61.1
+          },
+          "Threes": {
+            "selections": 22,
+            "settled": 22,
+            "wins": 12,
+            "losses": 10,
+            "pushes": 0,
+            "profit_units": 1.6047,
+            "roi_percent": 7.29,
+            "mean_expected_roi_percent": 11.88,
+            "hit_rate_percent": 54.55,
+            "mean_win_probability_percent": 58.09
+          }
+        },
+        "by_side": {
+          "over": {
+            "selections": 47,
+            "settled": 47,
+            "wins": 26,
+            "losses": 21,
+            "pushes": 0,
+            "profit_units": 3.1679,
+            "roi_percent": 6.74,
+            "mean_expected_roi_percent": 16.71,
+            "hit_rate_percent": 55.32,
+            "mean_win_probability_percent": 58.83
+          },
+          "under": {
+            "selections": 64,
+            "settled": 64,
+            "wins": 36,
+            "losses": 28,
+            "pushes": 0,
+            "profit_units": 2.9853,
+            "roi_percent": 4.66,
+            "mean_expected_roi_percent": 14.25,
+            "hit_rate_percent": 56.25,
+            "mean_win_probability_percent": 62.0
+          }
+        },
+        "by_date": {
+          "2026-11-27": {
+            "selections": 32,
+            "settled": 32,
+            "wins": 17,
+            "losses": 15,
+            "pushes": 0,
+            "profit_units": -1.158,
+            "roi_percent": -3.62,
+            "mean_expected_roi_percent": 18.51,
+            "hit_rate_percent": 53.12,
+            "mean_win_probability_percent": 63.64
+          },
+          "2026-11-28": {
+            "selections": 21,
+            "settled": 21,
+            "wins": 14,
+            "losses": 7,
+            "pushes": 0,
+            "profit_units": 6.5416,
+            "roi_percent": 31.15,
+            "mean_expected_roi_percent": 18.73,
+            "hit_rate_percent": 66.67,
+            "mean_win_probability_percent": 60.39
+          },
+          "2026-12-01": {
+            "selections": 58,
+            "settled": 58,
+            "wins": 31,
+            "losses": 27,
+            "pushes": 0,
+            "profit_units": 0.7696,
+            "roi_percent": 1.33,
+            "mean_expected_roi_percent": 12.27,
+            "hit_rate_percent": 53.45,
+            "mean_win_probability_percent": 59.11
           }
         }
       }
