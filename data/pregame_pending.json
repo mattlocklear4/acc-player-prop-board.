@@ -1,6 +1,6 @@
 {
   "date_eastern": "2026-12-02",
-  "generated_at_utc": "2026-12-02T17:37:31.851205+00:00",
+  "generated_at_utc": "2026-12-02T17:39:18.984422+00:00",
   "status": "OK",
   "latest_capture_utc": "2026-12-02T15:05:57.975000+00:00",
   "games": 5,
@@ -87,7 +87,7 @@
   },
   "method": "Latest valid archived pregame projection and latest odds-backed capture per game, same selection and validation as grading. Today is pending until the next-day grading run. Individual sportsbook quote sides are hypothetical opportunities, not placed bets.",
   "line_drop_research": {
-    "method": "ET. First returned game/book props from successful raw snapshots (including empty observations); not verified sportsbook release. Unbounded drops may have existed earlier. Strict opening = first raw player/market capture across books with contemporaneous V12 pricing; later positive edges are separate. One selection per player/game/market, flat 1u, DNP/missing results excluded. CLV uses exact matching first-positive entry and fresh same-book observation; price CLV is raw implied pp at unchanged line. Lifespan is time to first observed nonpositive reprice, not exact disappearance; unobserved/stale outcomes are not imputed.",
+    "method": "ET. First returned game/book props from successful raw snapshots (including empty observations); not verified sportsbook release. Unbounded drops may have existed earlier. Strict opening = first raw player/market capture across books with V12 pricing archived within 30 minutes of the raw observation; later positive edges are separate. One selection per player/game/market, flat 1u, DNP/missing results excluded. CLV uses exact matching first-positive entry and fresh same-book observation; price CLV is raw implied pp at unchanged line. Lifespan is time to first observed nonpositive reprice, not exact disappearance; unobserved/stale outcomes are not imputed.",
     "forward_start": "2026-12-02",
     "raw_markets_seen": 747,
     "opening_markets_priced": 184,
