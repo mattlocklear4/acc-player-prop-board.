@@ -1,0 +1,101 @@
+{
+  "date_eastern": "2026-12-02",
+  "observations": [
+    {
+      "event_id": "313873fe11a1d53d5bd7012191be870b",
+      "schedule_game_id": "espn_event_401906763",
+      "home_team": "Miami Hurricanes",
+      "away_team": "Alabama Crimson Tide",
+      "tipoff_utc": "2026-12-03T02:15:00+00:00",
+      "schedule_home_team": "Miami Hurricanes",
+      "schedule_away_team": "Alabama Crimson Tide",
+      "identity_verified": true,
+      "phase": "opening",
+      "generated_at_utc": "2026-12-02T14:06:07.982081+00:00",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "props": [],
+      "quota": {
+        "charged": 0,
+        "remaining_before": 406,
+        "remaining_after": 406
+      },
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      }
+    },
+    {
+      "event_id": "20caafb28642d5facde418736bf29eee",
+      "schedule_game_id": "espn_event_401920811",
+      "home_team": "Texas A&M Aggies",
+      "away_team": "Stanford Cardinal",
+      "tipoff_utc": "2026-12-03T02:15:00+00:00",
+      "schedule_home_team": "Texas A&M Aggies",
+      "schedule_away_team": "Stanford Cardinal",
+      "identity_verified": true,
+      "phase": "opening",
+      "generated_at_utc": "2026-12-02T14:06:11.114430+00:00",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "props": [],
+      "quota": {
+        "charged": 0,
+        "remaining_before": 406,
+        "remaining_after": 406
+      },
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      }
+    },
+    {
+      "event_id": "c901d08d08f0da33f21fa3237f6dc2af",
+      "schedule_game_id": "espn_event_401906795",
+      "home_team": "Mississippi St Bulldogs",
+      "away_team": "Georgia Tech Yellow Jackets",
+      "tipoff_utc": "2026-12-03T02:15:00+00:00",
+      "schedule_home_team": "Mississippi State Bulldogs",
+      "schedule_away_team": "Georgia Tech Yellow Jackets",
+      "identity_verified": true,
+      "phase": "opening",
+      "generated_at_utc": "2026-12-02T14:06:14.207775+00:00",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "props": [],
+      "quota": {
+        "charged": 0,
+        "remaining_before": 406,
+        "remaining_after": 406
+      },
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      }
+    }
+  ]
+}
