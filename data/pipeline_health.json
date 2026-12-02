@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-02T14:51:17.578331+00:00",
+  "generated_at_utc": "2026-12-02T15:43:15.490638+00:00",
   "date_eastern": "2026-12-02",
-  "status": "fail",
-  "failures": 1,
+  "status": "warn",
+  "failures": 0,
   "warnings": 2,
   "checks": [
     {
       "code": "espn",
       "level": "pass",
-      "detail": "ESPN collector OK 0.0h ago; 11428 player rows."
+      "detail": "ESPN collector OK 0.9h ago; 11428 player rows."
     },
     {
       "code": "supplemental_team_stats",
@@ -56,19 +56,19 @@
       "code": "workflow_projections",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46907250004"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46910369196"
     },
     {
       "code": "workflow_odds",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46898695889"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46913480759"
     },
     {
       "code": "workflow_pages",
-      "level": "fail",
-      "detail": "Last completed pages run: cancelled.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46907383310"
+      "level": "pass",
+      "detail": "Last completed run succeeded.",
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/46910497204"
     }
   ],
   "note": "Read-only diagnostic; workflow success alone does not prove ongoing unattended reliability."
