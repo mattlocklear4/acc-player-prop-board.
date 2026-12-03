@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-02T14:50:20.225911+00:00",
+  "generated_at_utc": "2026-12-03T13:50:02.301599+00:00",
   "status": "PARTIAL",
   "method": "Flat $1 hypothetical stake per distinct sportsbook quote, direction from immutable archived projection vs line; ties skipped; pushes refunded. All qualifying quotes are included, not an executable betting strategy.",
   "snapshots": 10,
   "quotes_offered": 1228,
-  "selections": 222,
-  "settled": 222,
-  "wins": 130,
-  "losses": 92,
+  "selections": 227,
+  "settled": 227,
+  "wins": 132,
+  "losses": 95,
   "pushes": 0,
-  "profit_units": 10.8043,
-  "roi_percent": 4.87,
+  "profit_units": 9.2837,
+  "roi_percent": 4.09,
   "days": [
     {
       "date": "2026-11-21",
@@ -101,9 +101,10 @@
       "date": "2026-12-02",
       "events": 6,
       "quotes_offered": 18,
-      "hypothetical_selections": 0,
+      "hypothetical_selections": 5,
       "issues": {
-        "unmatched_player_or_market": 18
+        "not_selected_by_projection": 5,
+        "unmatched_player_or_market": 8
       }
     }
   ],
@@ -151,7 +152,7 @@
     {
       "date": "2026-12-02",
       "reason": "unmatched_player_or_market",
-      "count": 18
+      "count": 8
     }
   ],
   "rows": [
@@ -3706,6 +3707,86 @@
       "profit_units": 0.621118,
       "snapshot_utc": "2026-12-01T18:19:19.361899+00:00",
       "quote_updated_utc": "2026-12-01T18:18:07Z"
+    },
+    {
+      "date": "2026-12-02",
+      "game_id": "espn_event_401920430",
+      "player": "Chance Mallory",
+      "bookmaker": "fanduel",
+      "market": "Assists",
+      "side": "under",
+      "line": 5.5,
+      "american_odds": -164,
+      "projection": 5.054,
+      "actual": 2.0,
+      "result": "win",
+      "profit_units": 0.609756,
+      "snapshot_utc": "2026-12-02T13:04:38.012549+00:00",
+      "quote_updated_utc": "2026-12-02T13:03:54Z"
+    },
+    {
+      "date": "2026-12-02",
+      "game_id": "espn_event_401920430",
+      "player": "Thijs De Ridder",
+      "bookmaker": "fanduel",
+      "market": "Points",
+      "side": "under",
+      "line": 16.5,
+      "american_odds": -115,
+      "projection": 15.915,
+      "actual": 7.0,
+      "result": "win",
+      "profit_units": 0.869565,
+      "snapshot_utc": "2026-12-02T13:04:38.012549+00:00",
+      "quote_updated_utc": "2026-12-02T13:03:54Z"
+    },
+    {
+      "date": "2026-12-02",
+      "game_id": "espn_event_401920430",
+      "player": "Sam Lewis",
+      "bookmaker": "fanduel",
+      "market": "Points",
+      "side": "over",
+      "line": 15.5,
+      "american_odds": -125,
+      "projection": 16.256,
+      "actual": 8.0,
+      "result": "loss",
+      "profit_units": -1,
+      "snapshot_utc": "2026-12-02T13:04:38.012549+00:00",
+      "quote_updated_utc": "2026-12-02T13:03:54Z"
+    },
+    {
+      "date": "2026-12-02",
+      "game_id": "espn_event_401920430",
+      "player": "Chance Mallory",
+      "bookmaker": "fanduel",
+      "market": "Points",
+      "side": "under",
+      "line": 11.5,
+      "american_odds": -110,
+      "projection": 11.253,
+      "actual": 28.0,
+      "result": "loss",
+      "profit_units": -1,
+      "snapshot_utc": "2026-12-02T13:04:38.012549+00:00",
+      "quote_updated_utc": "2026-12-02T13:03:54Z"
+    },
+    {
+      "date": "2026-12-02",
+      "game_id": "espn_event_401920430",
+      "player": "Thijs De Ridder",
+      "bookmaker": "fanduel",
+      "market": "Rebounds",
+      "side": "under",
+      "line": 7.5,
+      "american_odds": -122,
+      "projection": 7.132,
+      "actual": 8.0,
+      "result": "loss",
+      "profit_units": -1,
+      "snapshot_utc": "2026-12-02T13:04:38.012549+00:00",
+      "quote_updated_utc": "2026-12-02T13:03:54Z"
     }
   ],
   "caution": "Historical research only. Quotes may not have been bettable or available to the user; no actual wagers, no fabricated odds, and missing matches excluded."
