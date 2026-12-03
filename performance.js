@@ -90,7 +90,7 @@ function commonCohortPanel(d){
 }
 function comparisonPanel(d,pending){
  const m=d?.experimental_comparison?.models||{},p=pending?.date_eastern===easternDate()?pending.experimental_models||{}:{};
- let html=note('Research-only shadow models. v4 remains the production projection and Sportsbook Edges model. Same archived inputs and outcomes; no extra API credits.');
+ let html=note('Research-only model diagnostics. V4 is the control; Sportsbook Edges defaults to V12. Same archived inputs and outcomes; no extra API credits.');
  if(Object.keys(p).length)html+='<h4>Today’s shadow projections awaiting grading</h4>'+table(['Model','Players saved','Priced sides','Positive ROI','Avg expected ROI','Shot fallbacks'],Object.entries(p).map(([k,v])=>[k,v.player_projections,v.quotes_priced,v.positive_selections,percent(v.mean_expected_roi_percent),v.shot_fallbacks]));
  if(!Object.values(m).some(v=>v.paired_players||v.paired_settled_quote_sides))html+=note('Awaiting first matched completed games for the experimental models.');
  for(const [version,v] of Object.entries(m)){
@@ -106,7 +106,7 @@ function comparisonPanel(d,pending){
 
 function uniquePanel(d){
  const u=d?.unique_opportunities;
- if(!u)return panel('Unique Betting Opportunities · primary record',note('Awaiting the rebuilt unique-opportunity grading report. Existing all-sportsbook records below are not deduplicated.'));
+ if(!u)return panel('Unique Betting Opportunities · latest-line comparison',note('Awaiting the rebuilt unique-opportunity grading report. Existing all-sportsbook records below are not deduplicated.'));
  const models=Object.entries(u.models||{}), active=u.active_model, m=u.models?.[active];
  const label=v=>v==='v4'?'V4 control':v;
  let body=note(u.method||'');
@@ -121,7 +121,7 @@ function uniquePanel(d){
  }else body+=note('The active model has no archived odds-backed observations yet; no zero record is inferred.');
  if(models.length)body+='<h4>Unique records by model · do not combine</h4>'+table(['Model','Unique settled','W–L–P','Hit rate','ROI','Net units','All-book settled','All-book ROI'],models.map(([v,x])=>{const s=x.positive_roi||{},a=x.all_quotes||{};return [label(v),s.settled??0,s.settled?s.wins+'–'+s.losses+'–'+s.pushes:'—',percent(s.hit_rate_percent),percent(s.roi_percent),s.settled?pnl(s.profit_units):'—',a.settled??0,percent(a.roi_percent)];}));
  for(const [v,x] of models){if(v===active)continue;body+='<details><summary>'+esc(label(v))+' · unique edge tiers</summary>'+groups('Expected ROI tier',x.by_tier)+'</details>';}
- return panel('Unique Betting Opportunities · primary record',body+note('Completed game dates before '+(u.through_date_exclusive||'—')+'. Hypothetical research only; model periods and coverage can differ.'));
+ return panel('Unique Betting Opportunities · latest-line comparison',body+note('Completed game dates before '+(u.through_date_exclusive||'—')+'. Hypothetical research only; model periods and coverage can differ.'));
 }
 function exactPanel(d){
  if(!d)return panel('Archived Sportsbook Edges',note('Exact-edge grading report is not available. Check the archive and grading workflows.'));
@@ -200,16 +200,95 @@ function legacyPanel(d){
  if(!d)return '';
  return '<details class="panel performance-history"><summary>Legacy sportsbook evaluation · projection vs line</summary>'+note('Separate historical method; not the positive-ROI edge strategy.')+note((d.settled??0)+' settled · '+(d.wins??0)+' wins / '+(d.losses??0)+' losses / '+(d.pushes??0)+' pushes · '+(d.settled?pnl(d.profit_units):'—')+' · ROI '+percent(d.roi_percent))+table(['Date','Games checked','Quotes','Unmatched player/market','Selections'],(d.days||[]).slice(-14).reverse().map(x=>[x.date,x.events,x.quotes_offered,x.issues?.unmatched_player_or_market??0,x.hypothetical_selections]))+note(d.caution||'')+'</details>';
 }
-if(typeof module!=='undefined'&&module.exports)module.exports={series,chart,pendingPanel,easternDate,uniquePanel,exactPanel,latestPanel,morningPanel,healthPanel,legacyPanel};
+
+const PRIMARY_STRATEGIES=[['all_v12','First Positive Edge — V12','First observed positive V12 signal; one selection per player/game/market.'],['three_model_consensus','Three-Model Consensus — V4 + V11 + V12','First observation where all three models agree on the exact book, side, line and price.']];
+const SECONDARY_STRATEGIES=[['assists_only','Assists only'],['edge_10_to_20','10–20% projected ROI']];
+function resultDates(report){
+ return [...new Set(Object.values(report?.strategies||{}).flatMap(s=>Object.keys(s.by_date||{})))].filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)).sort().reverse();
+}
+function periodDates(report,period){
+ const dates=resultDates(report);
+ if(period==='all')return dates;
+ if(period==='forward')return dates.filter(d=>report.forward_start&&d>=report.forward_start);
+ return dates.filter(d=>d===period);
+}
+function periodSummary(strategy,dates){
+ if(!strategy)return null;
+ const rows=dates.map(d=>strategy.by_date?.[d]).filter(Boolean);
+ const s={selections:0,settled:0,wins:0,losses:0,pushes:0,profit_units:0};
+ for(const r of rows)for(const k of Object.keys(s))if(numeric(r[k]))s[k]+=r[k];
+ s.roi_percent=s.settled?100*s.profit_units/s.settled:null;
+ s.hit_rate_percent=s.wins+s.losses?100*s.wins/(s.wins+s.losses):null;
+ return s;
+}
+const record=s=>s?.settled?s.wins+'–'+s.losses+(s.pushes?'–'+s.pushes:''):'—';
+const resultRow=(label,s)=>[label,s?.settled??'—',record(s),percent(s?.hit_rate_percent),s?.settled?pnl(s.profit_units):'—',percent(s?.roi_percent)];
+function resultSummary(d,period='forward'){
+ const r=d?.entry_research;
+ if(!r)return note('Entry-time grading has not been published yet. Missing results are not zero results.');
+ const dates=periodDates(r,period);
+ const isDate=/^\d{4}-\d{2}-\d{2}$/.test(period);
+ const label=period==='forward'?'December forward test · since '+(r.forward_start||'—'):period==='all'?'All archived dates · includes exploratory results':period;
+ let html='<h3>'+esc(label)+'</h3>';
+ if(!dates.length)html+=note('No graded entry-time records in this period yet.');
+ for(const [key,title,description] of PRIMARY_STRATEGIES){
+  const s=periodSummary(r.strategies?.[key],dates);
+  html+='<div class="panel"><h3>'+esc(title)+'</h3>'+note(description);
+  html+='<div class="perf-grid">'+kpi('Net profit',s?.settled?pnl(s.profit_units):'—',cls(s?.profit_units))+kpi('Realized ROI',percent(s?.roi_percent),cls(s?.roi_percent))+kpi('Record (W–L–P)',record(s))+kpi('Win rate',percent(s?.hit_rate_percent))+kpi('Settled',s?.settled??'—')+'</div>';
+  if(s&&s.selections>s.settled)html+=note((s.selections-s.settled)+' ungraded selections; excluded from realized ROI.');
+  if(!s?.settled)html+=note('No settled selections for this period; ROI is not yet available.');
+  html+='</div>';
+ }
+ const head=['Strategy','Settled','Record','Win %','Net profit','Realized ROI'];
+ if(!isDate&&dates.length){
+  const latest=dates[0];
+  html+='<h3>Latest graded date · '+esc(latest)+'</h3>'+table(head,[...PRIMARY_STRATEGIES,...SECONDARY_STRATEGIES].map(([key,title])=>resultRow(title,periodSummary(r.strategies?.[key],[latest]))));
+ }else{
+  html+='<h3>Other tracked strategies</h3>'+table(head,SECONDARY_STRATEGIES.map(([key,title])=>resultRow(title,periodSummary(r.strategies?.[key],dates))));
+ }
+ if(!isDate&&dates.length){
+  html+='<h3>Daily results · main strategies</h3>'+table(['Date (ET)','V12 record','V12 P/L','V12 ROI','Consensus record','Consensus P/L','Consensus ROI'],dates.map(date=>{
+   const a=r.strategies?.all_v12?.by_date?.[date],b=r.strategies?.three_model_consensus?.by_date?.[date];
+   return [date,record(a),a?.settled?pnl(a.profit_units):'—',percent(a?.roi_percent),record(b),b?.settled?pnl(b.profit_units):'—',percent(b?.roi_percent)];
+  }));
+  html+='<details><summary>Cumulative P/L charts and supporting strategies</summary><h4>First Positive Edge — V12</h4>'+chart(Object.fromEntries(dates.filter(date=>r.strategies?.all_v12?.by_date?.[date]).map(date=>[date,r.strategies.all_v12.by_date[date]])))+'<h4>Three-Model Consensus</h4>'+chart(Object.fromEntries(dates.filter(date=>r.strategies?.three_model_consensus?.by_date?.[date]).map(date=>[date,r.strategies.three_model_consensus.by_date[date]])))+table(head,SECONDARY_STRATEGIES.map(([key,title])=>resultRow(title,periodSummary(r.strategies?.[key],dates))))+'</details>';
+ }
+ return html+note('Flat one-unit research results at the locked entry price. Strategies overlap; do not add their profits. The consensus strategy may qualify later than the initial V12 signal.');
+}
+function mainResultsPanel(d,period='forward'){
+ const r=d?.entry_research,dates=resultDates(r);
+ const options=[['forward','December forward test (default)'],['all','All archived dates (exploratory + forward)'],...dates.map(date=>[date,date])];
+ const selected=options.some(([key])=>key===period)?period:'forward';
+ const updated=d?.generated_at_utc?new Date(d.generated_at_utc).toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'}):'not available';
+ return panel('Primary betting research results',note('Start here. These are the entry-time records, not results graded against later lines.')+'<div class="toolbar"><label for="perfResultPeriod">Results period<select id="perfResultPeriod">'+options.map(([key,label])=>'<option value="'+esc(key)+'"'+(key===selected?' selected':'')+'>'+esc(label)+'</option>').join('')+'</select></label></div>'+note('Last graded report: '+updated+' · Latest recorded game date: '+(dates[0]||'—'))+'<div id="perfMainSummary">'+resultSummary(d,selected)+'</div>');
+}
+function researchDetails(title,body){
+ return '<details class="panel performance-history"><summary>'+esc(title)+'</summary>'+body+'</details>';
+}
+function performanceLayout(exact,pending,morning,health,legacy,period='forward'){
+ return mainResultsPanel(exact,period)
+ +researchDetails('Today’s pending selections · not graded',pendingPanel(pending))
+ +researchDetails('Line drop timing & strict opening-line research',lineDropPanel(pending))
+ +researchDetails('Closing-line movement (CLV) & coverage',clvPanel(exact))
+ +researchDetails('Detailed first-entry strategy records · all dates',entryResearchPanel(exact))
+ +researchDetails('Latest-line results · comparison only',uniquePanel(exact)+exactPanel(exact))
+ +researchDetails('Projection accuracy & model diagnostics',commonCohortPanel(exact)+comparisonPanel(exact,pending)+latestPanel(exact)+morningPanel(morning))
+ +researchDetails('Pipeline health & automation',healthPanel(health))
+ +legacyPanel(legacy);
+}
+
+if(typeof module!=='undefined'&&module.exports)module.exports={series,chart,pendingPanel,easternDate,uniquePanel,exactPanel,latestPanel,morningPanel,healthPanel,legacyPanel,resultDates,periodDates,periodSummary,resultSummary,mainResultsPanel,performanceLayout};
 if(!root.document)return;
 const doc=root.document,el=doc.getElementById('performanceResults');if(!el)return;
-let sequence=0;
+let sequence=0,resultPeriod='forward';
 async function load(){
  const token=++sequence;
  async function get(name){try{const r=await fetch('data/'+name+'.json?ts='+Date.now(),{cache:'no-store'});return r.ok?await r.json():null;}catch{return null;}}
  const [pending,exact,morning,health,legacy]=await Promise.all(['pregame_pending','pregame_edge_grading','daily_grading','pipeline_health','daily_odds_evaluation'].map(get));
  if(token!==sequence)return;
- el.innerHTML=lineDropPanel(pending)+entryResearchPanel(exact)+uniquePanel(exact)+pendingPanel(pending)+commonCohortPanel(exact)+clvPanel(exact)+comparisonPanel(exact,pending)+exactPanel(exact)+latestPanel(exact)+morningPanel(morning)+healthPanel(health)+legacyPanel(legacy);
+ el.innerHTML=performanceLayout(exact,pending,morning,health,legacy,resultPeriod);
+ const picker=doc.getElementById('perfResultPeriod');
+ if(picker){resultPeriod=picker.value;picker.addEventListener('change',()=>{resultPeriod=picker.value;const target=doc.getElementById('perfMainSummary');if(target)target.innerHTML=resultSummary(exact,resultPeriod);});}
 }
 doc.querySelector('[data-tab="accuracy"]')?.addEventListener('click',load);
 doc.getElementById('refreshPerformance')?.addEventListener('click',load);
