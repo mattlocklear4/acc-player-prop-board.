@@ -1,20 +1,20 @@
 {
-  "checked_at_utc": "2026-12-02T09:07:34.678640+00:00",
+  "checked_at_utc": "2026-12-03T13:34:29.813794+00:00",
   "status": "OK",
   "data_updated": true,
   "datasets": {
     "players_2027": {
-      "last_successful_run_utc": "2026-12-02T09:07:26.369992+00:00",
+      "last_successful_run_utc": "2026-12-03T13:34:10.367517+00:00",
       "api_requests": 18,
-      "total_player_games": 1707,
+      "total_player_games": 1768,
       "team_counts": {
         "Boston College": {
           "games": 9,
           "players": 87
         },
         "California": {
-          "games": 8,
-          "players": 95
+          "games": 9,
+          "players": 104
         },
         "Clemson": {
           "games": 9,
@@ -29,16 +29,16 @@
           "players": 96
         },
         "Georgia Tech": {
-          "games": 8,
-          "players": 99
+          "games": 9,
+          "players": 110
         },
         "Louisville": {
           "games": 9,
           "players": 82
         },
         "Miami": {
-          "games": 9,
-          "players": 98
+          "games": 10,
+          "players": 109
         },
         "NC State": {
           "games": 9,
@@ -49,8 +49,8 @@
           "players": 87
         },
         "Notre Dame": {
-          "games": 9,
-          "players": 106
+          "games": 10,
+          "players": 115
         },
         "Pittsburgh": {
           "games": 9,
@@ -61,16 +61,16 @@
           "players": 103
         },
         "Stanford": {
-          "games": 9,
-          "players": 96
+          "games": 10,
+          "players": 107
         },
         "Syracuse": {
           "games": 8,
           "players": 82
         },
         "Virginia": {
-          "games": 9,
-          "players": 118
+          "games": 10,
+          "players": 128
         },
         "Virginia Tech": {
           "games": 9,
@@ -83,16 +83,16 @@
       }
     },
     "teams_2027": {
-      "last_successful_run_utc": "2026-12-02T09:07:28.470952+00:00",
+      "last_successful_run_utc": "2026-12-03T13:34:13.184610+00:00",
       "api_requests": 1,
       "team_count": 18,
       "national_team_count": 365
     },
     "substitutions_2027": {
       "season": 2027,
-      "last_successful_run_utc": "2026-12-02T09:07:33.834259+00:00",
+      "last_successful_run_utc": "2026-12-03T13:34:28.696081+00:00",
       "team_count": 18,
-      "stints": 5993,
+      "stints": 6210,
       "api_requests": 18
     }
   },
@@ -100,8 +100,8 @@
     "patronLevel": 3,
     "tierName": "Tier 3",
     "monthlyLimit": 75000,
-    "remainingCalls": 74651,
-    "usedCalls": 349,
+    "remainingCalls": 74340,
+    "usedCalls": 660,
     "resetAt": "2027-01-01T00:00:00.000Z",
     "sharedPool": true
   },
@@ -109,8 +109,8 @@
     "patronLevel": 3,
     "tierName": "Tier 3",
     "monthlyLimit": 75000,
-    "remainingCalls": 74614,
-    "usedCalls": 386,
+    "remainingCalls": 74303,
+    "usedCalls": 697,
     "resetAt": "2027-01-01T00:00:00.000Z",
     "sharedPool": true
   }
