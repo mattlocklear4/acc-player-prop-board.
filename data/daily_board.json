@@ -1,11 +1,11 @@
 {
   "date_eastern": "2026-12-03",
-  "generated_at_utc": "2026-12-03T13:50:25.116240+00:00",
+  "generated_at_utc": "2026-12-03T14:59:55.055887+00:00",
   "schedule_status": "FALLBACK_CBBD",
   "kenpom_source": {
     "source": "supabase_snapshot",
-    "snapshot_id": "ffbb77dd-4ef9-4b36-ad77-a6586bbd7364",
-    "imported_at": "2026-12-02T14:42:01.503076+00:00",
+    "snapshot_id": "064f6a28-68aa-406d-bb5c-dc54a5fe22f8",
+    "imported_at": "2026-12-03T14:15:50.259137+00:00",
     "source_as_of": null,
     "team_count": 365
   },
