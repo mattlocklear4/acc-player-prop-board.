@@ -8,6 +8,8 @@ on:
       - 'scripts/acc_grade_pregame.py'
       - 'tests/test_acc_pregame_grade.py'
       - 'performance.js'
+      - 'tests/test_performance.cjs'
+      - 'index.html'
       - 'pregame-edges.js'
       - 'scripts/acc_capture_pregame.cjs'
       - 'scripts/acc_intraday_odds.py'
@@ -35,4 +37,6 @@ jobs:
           node tests/test_acc_pregame_archive.cjs
           node tests/test_pregame_edges.cjs
       - name: Verify frontend syntax
-        run: node --check performance.js
+        run: |
+          node --check performance.js
+          node tests/test_performance.cjs
