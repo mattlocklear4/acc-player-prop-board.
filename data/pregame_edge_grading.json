@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-03T16:53:38.732622+00:00",
+  "generated_at_utc": "2026-12-04T19:53:39.218682+00:00",
   "method": "Latest actually captured pre-tipoff projection per game; latest odds-backed capture per game. Each distinct sportsbook/market/player/line/side priced quote is graded independently; positive expected ROI only in summaries. Flat 1-unit hypothetical stake; correlated quotes are not independent bets. No backfill or post-tipoff repricing.",
   "status": "PARTIAL",
   "games": 41,
@@ -80535,7 +80535,7 @@
   "unique_opportunities": {
     "method": "One positive-ROI selection per model, Eastern game date, canonical game, team, player and stat market. From the latest valid odds-backed pregame snapshot choose the highest archived expected ROI across all books, lines and sides; ties use deterministic book/side/line/odds order. Select before considering settlement; ungraded picks stay ungraded. Flat one-unit hypothetical stake. Different players and stats can still be correlated. Model records must not be summed.",
     "active_model": "v12-active-minutes",
-    "through_date_exclusive": "2026-12-03",
+    "through_date_exclusive": "2026-12-04",
     "models": {
       "v4": {
         "positive_roi": {

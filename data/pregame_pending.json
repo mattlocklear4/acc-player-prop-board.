@@ -1,8 +1,8 @@
 {
   "date_eastern": "2026-12-04",
-  "generated_at_utc": "2026-12-04T19:25:27.449730+00:00",
+  "generated_at_utc": "2026-12-04T19:53:36.624882+00:00",
   "status": "OK",
-  "latest_capture_utc": "2026-12-04T19:25:06.471000+00:00",
+  "latest_capture_utc": "2026-12-04T19:53:35.439000+00:00",
   "games": 1,
   "games_with_priced_quotes": 1,
   "player_projections": 14,
@@ -71,14 +71,14 @@
       "quotes_priced": 30,
       "positive_selections": 11,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 10.54
+      "mean_expected_roi_percent": 10.55
     },
     "v12-active-minutes": {
       "player_projections": 14,
       "quotes_priced": 30,
       "positive_selections": 11,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 10.54
+      "mean_expected_roi_percent": 10.55
     }
   },
   "method": "Latest valid archived pregame projection and latest odds-backed capture per game, same selection and validation as grading. Today is pending until the next-day grading run. Individual sportsbook quote sides are hypothetical opportunities, not placed bets.",
