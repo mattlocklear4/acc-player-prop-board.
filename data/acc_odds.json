@@ -1,6 +1,457 @@
 {
-  "collected_at": "2026-12-03T17:13:18.726389+00:00",
+  "collected_at": "2026-12-04T10:59:43.122760+00:00",
   "source": "The Odds API",
   "sport": "basketball_ncaab",
-  "games": []
+  "games": [
+    {
+      "id": "8ebfb5b1ec8cc4e7b30a7778870c59b9",
+      "commence_time": "2026-12-05T00:00:00Z",
+      "home_team": "Duke Blue Devils",
+      "away_team": "Harvard Crimson",
+      "acc_team": "Duke",
+      "bookmakers": [
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-04T10:57:52Z",
+              "outcomes": [
+                {
+                  "name": "Duke Blue Devils",
+                  "point": -33.0,
+                  "price": -105
+                },
+                {
+                  "name": "Harvard Crimson",
+                  "point": 33.0,
+                  "price": -115
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-04T10:57:52Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 140.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 140.5,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "lowvig",
+          "title": "LowVig.ag",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-04T10:59:36Z",
+              "outcomes": [
+                {
+                  "name": "Duke Blue Devils",
+                  "point": -33.0,
+                  "price": -101
+                },
+                {
+                  "name": "Harvard Crimson",
+                  "point": 33.0,
+                  "price": -111
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-04T10:59:36Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 140.5,
+                  "price": -108
+                },
+                {
+                  "name": "Under",
+                  "point": 140.5,
+                  "price": -108
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-04T10:59:04Z",
+              "outcomes": [
+                {
+                  "name": "Duke Blue Devils",
+                  "point": -32.5,
+                  "price": -110
+                },
+                {
+                  "name": "Harvard Crimson",
+                  "point": 32.5,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-04T10:59:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 141.5,
+                  "price": -115
+                },
+                {
+                  "name": "Under",
+                  "point": 141.5,
+                  "price": -105
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-04T10:59:41Z",
+              "outcomes": [
+                {
+                  "name": "Duke Blue Devils",
+                  "point": -32.5,
+                  "price": -115
+                },
+                {
+                  "name": "Harvard Crimson",
+                  "point": 32.5,
+                  "price": -105
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-04T10:59:41Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 140.5,
+                  "price": -116
+                },
+                {
+                  "name": "Under",
+                  "point": 140.5,
+                  "price": -104
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-04T10:59:36Z",
+              "outcomes": [
+                {
+                  "name": "Duke Blue Devils",
+                  "point": -32.5,
+                  "price": -115
+                },
+                {
+                  "name": "Harvard Crimson",
+                  "point": 32.5,
+                  "price": -105
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-04T10:59:36Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 141.5,
+                  "price": -105
+                },
+                {
+                  "name": "Under",
+                  "point": 141.5,
+                  "price": -115
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betrivers",
+          "title": "BetRivers",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-04T10:59:30Z",
+              "outcomes": [
+                {
+                  "name": "Duke Blue Devils",
+                  "point": -32.5,
+                  "price": -112
+                },
+                {
+                  "name": "Harvard Crimson",
+                  "point": 32.5,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-04T10:59:30Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 141.5,
+                  "price": -114
+                },
+                {
+                  "name": "Under",
+                  "point": 141.5,
+                  "price": -108
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betus",
+          "title": "BetUS",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-04T10:59:03Z",
+              "outcomes": [
+                {
+                  "name": "Duke Blue Devils",
+                  "point": -33.0,
+                  "price": -105
+                },
+                {
+                  "name": "Harvard Crimson",
+                  "point": 33.0,
+                  "price": -115
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-04T10:59:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 140.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 140.5,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-04T10:58:19Z",
+              "outcomes": [
+                {
+                  "name": "Duke Blue Devils",
+                  "point": -32.5,
+                  "price": -110
+                },
+                {
+                  "name": "Harvard Crimson",
+                  "point": 32.5,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-04T10:58:19Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 141.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 141.5,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "7761c18707dc6cc4962a54436157af8c",
+      "commence_time": "2026-12-05T17:00:00Z",
+      "home_team": "Michigan Wolverines",
+      "away_team": "Louisville Cardinals",
+      "acc_team": "Louisville",
+      "bookmakers": [
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-04T10:59:41Z",
+              "outcomes": [
+                {
+                  "name": "Louisville Cardinals",
+                  "point": -3.5,
+                  "price": -116
+                },
+                {
+                  "name": "Michigan Wolverines",
+                  "point": 3.5,
+                  "price": -104
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-04T10:59:41Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 164.5,
+                  "price": -113
+                },
+                {
+                  "name": "Under",
+                  "point": 164.5,
+                  "price": -107
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betrivers",
+          "title": "BetRivers",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-04T10:59:30Z",
+              "outcomes": [
+                {
+                  "name": "Louisville Cardinals",
+                  "point": -3.5,
+                  "price": -122
+                },
+                {
+                  "name": "Michigan Wolverines",
+                  "point": 3.5,
+                  "price": -103
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-04T10:59:30Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 165.5,
+                  "price": -106
+                },
+                {
+                  "name": "Under",
+                  "point": 165.5,
+                  "price": -117
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-04T10:59:04Z",
+              "outcomes": [
+                {
+                  "name": "Louisville Cardinals",
+                  "point": -3.5,
+                  "price": -118
+                },
+                {
+                  "name": "Michigan Wolverines",
+                  "point": 3.5,
+                  "price": -104
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-04T10:59:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 164.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 164.5,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-04T10:58:19Z",
+              "outcomes": [
+                {
+                  "name": "Louisville Cardinals",
+                  "point": -3.5,
+                  "price": -115
+                },
+                {
+                  "name": "Michigan Wolverines",
+                  "point": 3.5,
+                  "price": -105
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-04T10:58:19Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 164.5,
+                  "price": -115
+                },
+                {
+                  "name": "Under",
+                  "point": 164.5,
+                  "price": -105
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
 }
