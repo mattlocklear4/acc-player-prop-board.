@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-03T13:34:29.813794+00:00",
+  "checked_at_utc": "2026-12-04T19:46:23.968568+00:00",
   "status": "OK",
   "data_updated": true,
   "datasets": {
     "players_2027": {
-      "last_successful_run_utc": "2026-12-03T13:34:10.367517+00:00",
+      "last_successful_run_utc": "2026-12-04T19:46:06.655166+00:00",
       "api_requests": 18,
       "total_player_games": 1768,
       "team_counts": {
@@ -83,14 +83,14 @@
       }
     },
     "teams_2027": {
-      "last_successful_run_utc": "2026-12-03T13:34:13.184610+00:00",
+      "last_successful_run_utc": "2026-12-04T19:46:10.550512+00:00",
       "api_requests": 1,
       "team_count": 18,
       "national_team_count": 365
     },
     "substitutions_2027": {
       "season": 2027,
-      "last_successful_run_utc": "2026-12-03T13:34:28.696081+00:00",
+      "last_successful_run_utc": "2026-12-04T19:46:22.709352+00:00",
       "team_count": 18,
       "stints": 6210,
       "api_requests": 18
@@ -100,8 +100,8 @@
     "patronLevel": 3,
     "tierName": "Tier 3",
     "monthlyLimit": 75000,
-    "remainingCalls": 74340,
-    "usedCalls": 660,
+    "remainingCalls": 73914,
+    "usedCalls": 1086,
     "resetAt": "2027-01-01T00:00:00.000Z",
     "sharedPool": true
   },
@@ -109,8 +109,8 @@
     "patronLevel": 3,
     "tierName": "Tier 3",
     "monthlyLimit": 75000,
-    "remainingCalls": 74303,
-    "usedCalls": 697,
+    "remainingCalls": 73878,
+    "usedCalls": 1122,
     "resetAt": "2027-01-01T00:00:00.000Z",
     "sharedPool": true
   }
