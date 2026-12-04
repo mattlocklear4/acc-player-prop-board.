@@ -618,6 +618,315 @@
           "williamhill_us"
         ]
       }
+    },
+    {
+      "event_id": "8ebfb5b1ec8cc4e7b30a7778870c59b9",
+      "schedule_game_id": "espn_event_401909569",
+      "home_team": "Duke Blue Devils",
+      "away_team": "Harvard Crimson",
+      "tipoff_utc": "2026-12-05T00:00:00+00:00",
+      "schedule_home_team": "Duke Blue Devils",
+      "schedule_away_team": "Harvard Crimson",
+      "identity_verified": true,
+      "phase": "refresh",
+      "generated_at_utc": "2026-12-04T21:24:00.795579+00:00",
+      "status": "ODDS_RETRIEVED",
+      "props": [
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Cayden Boozer",
+          "side": "Over",
+          "line": 4.5,
+          "odds": -108,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Cayden Boozer",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -120,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Patrick Ngongba II",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -127,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Patrick Ngongba II",
+          "side": "Under",
+          "line": 2.5,
+          "odds": -102,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Dame Sarr",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -119,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Dame Sarr",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -109,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Patrick Ngongba II",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -112,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Patrick Ngongba II",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -115,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Cayden Boozer",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -112,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Cayden Boozer",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -115,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Joaquim Boumtje Boumtje",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -112,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Joaquim Boumtje Boumtje",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -115,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "John Blackwell",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -133,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "John Blackwell",
+          "side": "Under",
+          "line": 11.5,
+          "odds": 103,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Dame Sarr",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -101,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Dame Sarr",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -128,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Dame Sarr",
+          "side": "Over",
+          "line": 3.5,
+          "odds": -132,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Dame Sarr",
+          "side": "Under",
+          "line": 3.5,
+          "odds": 102,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Cayden Boozer",
+          "side": "Over",
+          "line": 3.5,
+          "odds": -133,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Cayden Boozer",
+          "side": "Under",
+          "line": 3.5,
+          "odds": 103,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Patrick Ngongba II",
+          "side": "Over",
+          "line": 6.5,
+          "odds": -145,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Patrick Ngongba II",
+          "side": "Under",
+          "line": 6.5,
+          "odds": 111,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Joaquim Boumtje Boumtje",
+          "side": "Over",
+          "line": 5.5,
+          "odds": -101,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Joaquim Boumtje Boumtje",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -128,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "John Blackwell",
+          "side": "Over",
+          "line": 3.5,
+          "odds": 128,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "John Blackwell",
+          "side": "Under",
+          "line": 3.5,
+          "odds": -167,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "John Blackwell",
+          "side": "Over",
+          "line": 2.5,
+          "odds": 109,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "John Blackwell",
+          "side": "Under",
+          "line": 2.5,
+          "odds": -141,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Dame Sarr",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 161,
+          "last_update": "2026-12-04T21:23:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Dame Sarr",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -213,
+          "last_update": "2026-12-04T21:23:49Z"
+        }
+      ],
+      "quota": {
+        "charged": 4,
+        "remaining_before": 360,
+        "remaining_after": 356
+      },
+      "coverage": {
+        "quotes": 30,
+        "unique_players": 5,
+        "quotes_by_bookmaker": {
+          "betonlineag": 30
+        },
+        "quotes_by_market": {
+          "player_assists": 6,
+          "player_points": 10,
+          "player_rebounds": 10,
+          "player_threes": 4
+        },
+        "requested_books_with_no_returned_quotes": [
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      }
     }
   ]
 }
