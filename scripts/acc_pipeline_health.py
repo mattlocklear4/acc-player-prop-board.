@@ -169,10 +169,19 @@ def audit(root=ROOT, now=None, workflow_runs=None, check_git=False):
         if yesterday.isoformat() in archived_dates and yesterday.isoformat() not in odds_dates:
             add('odds_coverage', 'warn', f'No odds evaluation coverage row for {yesterday}.')
 
+    from acc_intraday_odds import initial_collection_due
     snapshot_paths = sorted((root / 'data/odds_snapshots').glob('*.json'))
     if board and board.get('date_eastern') == today.isoformat() and board.get('games'):
         if not (root / f'data/odds_snapshots/{today}.json').exists():
-            add('today_odds_snapshot', 'warn', 'No immutable sportsbook snapshot for today; check scheduled collection and quota gate.')
+            due = initial_collection_due(board, now - dt.timedelta(minutes=30))
+            add('today_odds_snapshot', 'fail' if due else 'warn', 'No immutable sportsbook snapshot for today; collection overdue by at least 30 minutes.' if due else 'No immutable sportsbook snapshot yet; initial collection may not be due.')
+        else:
+            snapshot = load(f'data/odds_snapshots/{today}.json')
+            if snapshot is not None:
+                events = snapshot.get('events') or []
+                valid = [e for e in events if e.get('status') in ('ODDS_RETRIEVED', 'NO_REQUESTED_BOOK_PROPS_RETURNED')]
+                add('today_odds_snapshot', 'pass' if valid else 'warn',
+                    f'{len(valid)} successful event observations; {sum(len(e.get("props") or []) for e in valid)} saved prop quotes. Zero props after a successful provider response is distinct from no collection.')
     quota_violations = []
     for path in snapshot_paths:
         try:
