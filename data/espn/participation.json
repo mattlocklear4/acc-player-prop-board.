@@ -573,6 +573,78 @@
       "team": "Louisville Cardinals"
     }
   ],
+  "espn_401909569": [
+    {
+      "athlete_id": "5459514",
+      "date": "2026-12-04",
+      "player": "Kabir Narasimhan",
+      "status": "did_not_play",
+      "team": "Harvard Crimson"
+    },
+    {
+      "athlete_id": "5313719",
+      "date": "2026-12-04",
+      "player": "Avner Dror",
+      "status": "did_not_play",
+      "team": "Harvard Crimson"
+    },
+    {
+      "athlete_id": "5248296",
+      "date": "2026-12-04",
+      "player": "Alex Touomou",
+      "status": "did_not_play",
+      "team": "Harvard Crimson"
+    },
+    {
+      "athlete_id": "5459513",
+      "date": "2026-12-04",
+      "player": "Preston Merrick",
+      "status": "did_not_play",
+      "team": "Harvard Crimson"
+    },
+    {
+      "athlete_id": "5313717",
+      "date": "2026-12-04",
+      "player": "Joseph Quartey",
+      "status": "did_not_play",
+      "team": "Harvard Crimson"
+    },
+    {
+      "athlete_id": "5313716",
+      "date": "2026-12-04",
+      "player": "Frankie Mannino",
+      "status": "did_not_play",
+      "team": "Harvard Crimson"
+    },
+    {
+      "athlete_id": "5241727",
+      "date": "2026-12-04",
+      "player": "Austin Hunt",
+      "status": "did_not_play",
+      "team": "Harvard Crimson"
+    },
+    {
+      "athlete_id": "5175956",
+      "date": "2026-12-04",
+      "player": "Payton Pitts",
+      "status": "did_not_play",
+      "team": "Harvard Crimson"
+    },
+    {
+      "athlete_id": "5454779",
+      "date": "2026-12-04",
+      "player": "Nick Arnold",
+      "status": "did_not_play",
+      "team": "Duke Blue Devils"
+    },
+    {
+      "athlete_id": "5341547",
+      "date": "2026-12-04",
+      "player": "Brock Davis",
+      "status": "did_not_play",
+      "team": "Duke Blue Devils"
+    }
+  ],
   "espn_401909710": [
     {
       "athlete_id": "5322518",
