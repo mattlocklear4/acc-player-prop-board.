@@ -40,6 +40,10 @@ OPPONENT_ALIASES = {
     'lsutigers':'lsu',
     'louisianastate':'lsu',
     'louisianastatetigers':'lsu',
+    'tcu':'tcu',
+    'tcuhornedfrogs':'tcu',
+    'texaschristian':'tcu',
+    'texaschristianhornedfrogs':'tcu',
 }
 
 def resolve_opponent(name, kp):
