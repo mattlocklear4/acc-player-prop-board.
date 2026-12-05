@@ -1,5 +1,5 @@
 {
   "date_eastern": "2026-12-05",
-  "request_id": "2026-12-05T18:52:38Z-watchdog-full-slate",
-  "reason": "Overdue full-slate research collection: five upcoming eligible games have observations older than 45 minutes; last stored observations 12:28 PM ET. Latest observed collector completed with collection skipped. Use existing quota and pretip safeguards."
+  "request_id": "2026-12-05-backup-cron-repair-verification",
+  "reason": "Verify collector after enabling intraday backup cron; run only normally eligible upcoming games, preserving existing per-game age, quota reserve, identity, and pre-tip guards."
 }
