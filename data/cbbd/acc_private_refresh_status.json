@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-04T19:46:23.968568+00:00",
+  "checked_at_utc": "2026-12-05T19:22:12.789424+00:00",
   "status": "OK",
   "data_updated": true,
   "datasets": {
     "players_2027": {
-      "last_successful_run_utc": "2026-12-04T19:46:06.655166+00:00",
+      "last_successful_run_utc": "2026-12-05T19:21:56.185388+00:00",
       "api_requests": 18,
-      "total_player_games": 1768,
+      "total_player_games": 1801,
       "team_counts": {
         "Boston College": {
           "games": 9,
@@ -21,20 +21,20 @@
           "players": 78
         },
         "Duke": {
-          "games": 8,
-          "players": 87
+          "games": 9,
+          "players": 100
         },
         "Florida State": {
-          "games": 9,
-          "players": 96
+          "games": 10,
+          "players": 106
         },
         "Georgia Tech": {
           "games": 9,
           "players": 110
         },
         "Louisville": {
-          "games": 9,
-          "players": 82
+          "games": 10,
+          "players": 92
         },
         "Miami": {
           "games": 10,
@@ -83,16 +83,16 @@
       }
     },
     "teams_2027": {
-      "last_successful_run_utc": "2026-12-04T19:46:10.550512+00:00",
+      "last_successful_run_utc": "2026-12-05T19:21:59.093147+00:00",
       "api_requests": 1,
       "team_count": 18,
       "national_team_count": 365
     },
     "substitutions_2027": {
       "season": 2027,
-      "last_successful_run_utc": "2026-12-04T19:46:22.709352+00:00",
+      "last_successful_run_utc": "2026-12-05T19:22:11.718514+00:00",
       "team_count": 18,
-      "stints": 6210,
+      "stints": 6341,
       "api_requests": 18
     }
   },
@@ -100,8 +100,8 @@
     "patronLevel": 3,
     "tierName": "Tier 3",
     "monthlyLimit": 75000,
-    "remainingCalls": 73914,
-    "usedCalls": 1086,
+    "remainingCalls": 73569,
+    "usedCalls": 1431,
     "resetAt": "2027-01-01T00:00:00.000Z",
     "sharedPool": true
   },
@@ -109,8 +109,8 @@
     "patronLevel": 3,
     "tierName": "Tier 3",
     "monthlyLimit": 75000,
-    "remainingCalls": 73878,
-    "usedCalls": 1122,
+    "remainingCalls": 73532,
+    "usedCalls": 1468,
     "resetAt": "2027-01-01T00:00:00.000Z",
     "sharedPool": true
   }
