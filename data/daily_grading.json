@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-04T22:05:12.787897+00:00",
+  "generated_at_utc": "2026-12-05T19:29:40.283224+00:00",
   "status": "OK",
-  "players_graded": 518,
-  "projected_players": 720,
+  "players_graded": 531,
+  "projected_players": 734,
   "days": [
     {
       "date": "2026-11-21",
@@ -113,33 +113,43 @@
       "issues": 0,
       "participation_exclusions": 24,
       "snapshot_utc": "2026-12-02T09:08:01.947740+00:00"
+    },
+    {
+      "date": "2026-12-04",
+      "games": 1,
+      "games_with_final_logs": 1,
+      "players_graded": 13,
+      "projected_players": 14,
+      "issues": 0,
+      "participation_exclusions": 1,
+      "snapshot_utc": "2026-12-04T08:59:42.520279+00:00"
     }
   ],
   "metrics": {
     "Minutes": {
-      "n": 518,
-      "mae": 5.406,
-      "bias": -1.537
+      "n": 531,
+      "mae": 5.353,
+      "bias": -1.501
     },
     "Points": {
-      "n": 517,
-      "mae": 4.033,
-      "bias": -0.0
+      "n": 530,
+      "mae": 3.992,
+      "bias": 0.008
     },
     "Rebounds": {
-      "n": 517,
-      "mae": 1.787,
-      "bias": 0.071
+      "n": 530,
+      "mae": 1.786,
+      "bias": 0.044
     },
     "Assists": {
-      "n": 517,
-      "mae": 1.023,
-      "bias": -0.009
+      "n": 530,
+      "mae": 1.013,
+      "bias": -0.011
     },
     "Threes": {
-      "n": 517,
-      "mae": 0.678,
-      "bias": -0.072
+      "n": 530,
+      "mae": 0.674,
+      "bias": -0.069
     }
   },
   "issues": [],
@@ -1556,6 +1566,13 @@
       "game_id": "espn_event_401906795",
       "team": "Georgia Tech",
       "player": "Moustapha Diop",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "espn_event_401909569",
+      "team": "Duke",
+      "player": "Nick Arnold",
       "reason": "confirmed_did_not_play"
     }
   ],
@@ -19667,6 +19684,461 @@
           "projection": 1.204,
           "actual": 3.0,
           "error": -1.796
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "espn_event_401909569",
+      "team": "Duke",
+      "player": "Bryson Howard",
+      "snapshot_utc": "2026-12-04T08:59:42.520279+00:00",
+      "tipoff_utc": "2026-12-05T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 9.0,
+          "actual": 14.0,
+          "error": -5.0
+        },
+        "Points": {
+          "projection": 3.671,
+          "actual": 9.0,
+          "error": -5.329
+        },
+        "Rebounds": {
+          "projection": 1.129,
+          "actual": 2.0,
+          "error": -0.871
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.451,
+          "actual": 0.0,
+          "error": 0.451
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "espn_event_401909569",
+      "team": "Duke",
+      "player": "Caleb Foster",
+      "snapshot_utc": "2026-12-04T08:59:42.520279+00:00",
+      "tipoff_utc": "2026-12-05T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 18.9,
+          "actual": 17.0,
+          "error": 1.9
+        },
+        "Points": {
+          "projection": 6.962,
+          "actual": 10.0,
+          "error": -3.038
+        },
+        "Rebounds": {
+          "projection": 3.113,
+          "actual": 1.0,
+          "error": 2.113
+        },
+        "Assists": {
+          "projection": 1.806,
+          "actual": 1.0,
+          "error": 0.806
+        },
+        "Threes": {
+          "projection": 1.448,
+          "actual": 2.0,
+          "error": -0.552
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "espn_event_401909569",
+      "team": "Duke",
+      "player": "Cameron Williams",
+      "snapshot_utc": "2026-12-04T08:59:42.520279+00:00",
+      "tipoff_utc": "2026-12-05T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 7.2,
+          "actual": 16.0,
+          "error": -8.8
+        },
+        "Points": {
+          "projection": 3.018,
+          "actual": 4.0,
+          "error": -0.982
+        },
+        "Rebounds": {
+          "projection": 1.241,
+          "actual": 8.0,
+          "error": -6.759
+        },
+        "Assists": {
+          "projection": 0.275,
+          "actual": 2.0,
+          "error": -1.725
+        },
+        "Threes": {
+          "projection": 0.408,
+          "actual": 0.0,
+          "error": 0.408
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "espn_event_401909569",
+      "team": "Duke",
+      "player": "Cayden Boozer",
+      "snapshot_utc": "2026-12-04T08:59:42.520279+00:00",
+      "tipoff_utc": "2026-12-05T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 21.8,
+          "actual": 21.0,
+          "error": 0.8
+        },
+        "Points": {
+          "projection": 8.761,
+          "actual": 4.0,
+          "error": 4.761
+        },
+        "Rebounds": {
+          "projection": 3.951,
+          "actual": 5.0,
+          "error": -1.049
+        },
+        "Assists": {
+          "projection": 4.024,
+          "actual": 5.0,
+          "error": -0.976
+        },
+        "Threes": {
+          "projection": 0.363,
+          "actual": 0.0,
+          "error": 0.363
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "espn_event_401909569",
+      "team": "Duke",
+      "player": "Dame Sarr",
+      "snapshot_utc": "2026-12-04T08:59:42.520279+00:00",
+      "tipoff_utc": "2026-12-05T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 27.0,
+          "actual": 25.0,
+          "error": 2.0
+        },
+        "Points": {
+          "projection": 9.771,
+          "actual": 11.0,
+          "error": -1.229
+        },
+        "Rebounds": {
+          "projection": 3.5,
+          "actual": 3.0,
+          "error": 0.5
+        },
+        "Assists": {
+          "projection": 2.214,
+          "actual": 3.0,
+          "error": -0.786
+        },
+        "Threes": {
+          "projection": 0.84,
+          "actual": 3.0,
+          "error": -2.16
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "espn_event_401909569",
+      "team": "Duke",
+      "player": "Deron Rippey Jr.",
+      "snapshot_utc": "2026-12-04T08:59:42.520279+00:00",
+      "tipoff_utc": "2026-12-05T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 8.3,
+          "actual": 11.0,
+          "error": -2.7
+        },
+        "Points": {
+          "projection": 1.107,
+          "actual": 0.0,
+          "error": 1.107
+        },
+        "Rebounds": {
+          "projection": 0.493,
+          "actual": 0.0,
+          "error": 0.493
+        },
+        "Assists": {
+          "projection": 1.197,
+          "actual": 1.0,
+          "error": 0.197
+        },
+        "Threes": {
+          "projection": 0.128,
+          "actual": 0.0,
+          "error": 0.128
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "espn_event_401909569",
+      "team": "Duke",
+      "player": "Drew Scharnowski",
+      "snapshot_utc": "2026-12-04T08:59:42.520279+00:00",
+      "tipoff_utc": "2026-12-05T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 6.0,
+          "actual": 11.0,
+          "error": -5.0
+        },
+        "Points": {
+          "projection": 2.585,
+          "actual": 3.0,
+          "error": -0.415
+        },
+        "Rebounds": {
+          "projection": 1.613,
+          "actual": 3.0,
+          "error": -1.387
+        },
+        "Assists": {
+          "projection": 0.486,
+          "actual": 1.0,
+          "error": -0.514
+        },
+        "Threes": {
+          "projection": 0.123,
+          "actual": 0.0,
+          "error": 0.123
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "espn_event_401909569",
+      "team": "Duke",
+      "player": "Jacob Theodosiou",
+      "snapshot_utc": "2026-12-04T08:59:42.520279+00:00",
+      "tipoff_utc": "2026-12-05T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 1.9,
+          "actual": 2.0,
+          "error": -0.1
+        },
+        "Points": {
+          "projection": 0.944,
+          "actual": 0.0,
+          "error": 0.944
+        },
+        "Rebounds": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "espn_event_401909569",
+      "team": "Duke",
+      "player": "Joaquim Boumtje Boumtje",
+      "snapshot_utc": "2026-12-04T08:59:42.520279+00:00",
+      "tipoff_utc": "2026-12-05T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 21.7,
+          "actual": 17.0,
+          "error": 4.7
+        },
+        "Points": {
+          "projection": 10.475,
+          "actual": 8.0,
+          "error": 2.475
+        },
+        "Rebounds": {
+          "projection": 4.825,
+          "actual": 6.0,
+          "error": -1.175
+        },
+        "Assists": {
+          "projection": 0.221,
+          "actual": 1.0,
+          "error": -0.779
+        },
+        "Threes": {
+          "projection": 0.833,
+          "actual": 1.0,
+          "error": -0.167
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "espn_event_401909569",
+      "team": "Duke",
+      "player": "John Blackwell",
+      "snapshot_utc": "2026-12-04T08:59:42.520279+00:00",
+      "tipoff_utc": "2026-12-05T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 28.9,
+          "actual": 25.0,
+          "error": 3.9
+        },
+        "Points": {
+          "projection": 11.331,
+          "actual": 5.0,
+          "error": 6.331
+        },
+        "Rebounds": {
+          "projection": 3.193,
+          "actual": 5.0,
+          "error": -1.807
+        },
+        "Assists": {
+          "projection": 0.84,
+          "actual": 0.0,
+          "error": 0.84
+        },
+        "Threes": {
+          "projection": 2.174,
+          "actual": 1.0,
+          "error": 1.174
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "espn_event_401909569",
+      "team": "Duke",
+      "player": "Maxime Meyer",
+      "snapshot_utc": "2026-12-04T08:59:42.520279+00:00",
+      "tipoff_utc": "2026-12-05T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 4.3,
+          "actual": 4.0,
+          "error": 0.3
+        },
+        "Points": {
+          "projection": 1.832,
+          "actual": 0.0,
+          "error": 1.832
+        },
+        "Rebounds": {
+          "projection": 2.103,
+          "actual": 4.0,
+          "error": -1.897
+        },
+        "Assists": {
+          "projection": 0.607,
+          "actual": 0.0,
+          "error": 0.607
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "espn_event_401909569",
+      "team": "Duke",
+      "player": "Patrick Ngongba II",
+      "snapshot_utc": "2026-12-04T08:59:42.520279+00:00",
+      "tipoff_utc": "2026-12-05T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 28.0,
+          "actual": 23.0,
+          "error": 5.0
+        },
+        "Points": {
+          "projection": 15.696,
+          "actual": 18.0,
+          "error": -2.304
+        },
+        "Rebounds": {
+          "projection": 7.376,
+          "actual": 6.0,
+          "error": 1.376
+        },
+        "Assists": {
+          "projection": 3.119,
+          "actual": 3.0,
+          "error": 0.119
+        },
+        "Threes": {
+          "projection": 0.461,
+          "actual": 0.0,
+          "error": 0.461
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "espn_event_401909569",
+      "team": "Duke",
+      "player": "Sebastian Wilkins",
+      "snapshot_utc": "2026-12-04T08:59:42.520279+00:00",
+      "tipoff_utc": "2026-12-05T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 16.1,
+          "actual": 14.0,
+          "error": 2.1
+        },
+        "Points": {
+          "projection": 6.269,
+          "actual": 6.0,
+          "error": 0.269
+        },
+        "Rebounds": {
+          "projection": 2.89,
+          "actual": 5.0,
+          "error": -2.11
+        },
+        "Assists": {
+          "projection": 0.717,
+          "actual": 0.0,
+          "error": 0.717
+        },
+        "Threes": {
+          "projection": 0.338,
+          "actual": 0.0,
+          "error": 0.338
         }
       }
     }
