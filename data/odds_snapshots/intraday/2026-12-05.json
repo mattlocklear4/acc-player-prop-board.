@@ -4784,6 +4784,38 @@
           "williamhill_us"
         ]
       }
+    },
+    {
+      "event_id": "0b37f5c72f01ea93f3ad47c7354515c8",
+      "schedule_game_id": "espn_event_401909557",
+      "home_team": "Boston College Eagles",
+      "away_team": "UMass Lowell River Hawks",
+      "tipoff_utc": "2026-12-06T00:00:00+00:00",
+      "schedule_home_team": "Boston College Eagles",
+      "schedule_away_team": "UMass Lowell River Hawks",
+      "identity_verified": true,
+      "phase": "opening",
+      "generated_at_utc": "2026-12-05T23:27:03.502871+00:00",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "props": [],
+      "quota": {
+        "charged": 0,
+        "remaining_before": 288,
+        "remaining_after": 288
+      },
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      }
     }
   ]
 }
