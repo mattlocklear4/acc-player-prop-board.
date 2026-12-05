@@ -33,6 +33,15 @@ class OpponentTests(unittest.TestCase):
         self.assertEqual(resolve_opponent('UAlbany',kp),'Albany')
         self.assertIsNone(resolve_opponent('Other Huskies',kp))
 
+    def test_tcu_exact_school_aliases(self):
+        for label in ('TCU','Texas Christian'):
+            kp={canon(x):{'Team':x} for x in (label,'Texas','Texas State','Texas Tech')}
+            for name in ('TCU Horned Frogs','TCU','Texas Christian','Texas Christian Horned Frogs'):
+                self.assertEqual(resolve_opponent(name,kp),label)
+            self.assertIsNone(resolve_opponent('Unknown Horned Frogs',kp))
+        kp={canon(x):{'Team':x} for x in ('TCU','Texas Christian')}
+        self.assertIsNone(resolve_opponent('TCU Horned Frogs',kp))
+
     def test_ucf_lsu_short_names_and_expanded_kenpom_labels(self):
         for ucf,lsu in (('UCF','LSU'),('Central Florida','Louisiana State')):
             kp={canon(x):{'Team':x} for x in (ucf,lsu,'Florida','Florida State','Louisiana','Louisiana Tech','Louisville')}
