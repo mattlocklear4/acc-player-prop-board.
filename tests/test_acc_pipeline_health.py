@@ -40,6 +40,13 @@ class HealthTests(unittest.TestCase):
         self.assertEqual(self.checks()['grading']['level'], 'warn')
         self.assertEqual(self.checks()['roi']['level'], 'warn')
 
+    def test_overdue_missing_odds_snapshot_fails_even_if_workflow_succeeded(self):
+        self.put('data/daily_board.json', {'date_eastern': '2026-11-23', 'games': [{'tipoff_utc':'2026-11-23T23:00:00Z','teams':[{'team':'Duke','players':[{'Player':'Example'}]}]}]})
+        self.assertEqual(self.checks()['today_odds_snapshot']['level'], 'fail')
+        self.assertEqual(self.checks()['workflow_odds']['level'], 'pass')
+        self.put('data/odds_snapshots/2026-11-23.json', {'daily_credit_cap':None,'monthly_reserve_credits':50,'events':[{'status':'NO_REQUESTED_BOOK_PROPS_RETURNED','props':[]}]})
+        self.assertEqual(self.checks()['today_odds_snapshot']['level'], 'pass')
+
     def test_archive_post_tipoff_is_failure(self):
         path = 'data/archives/daily/2026-11-22.json'
         data = json.loads((self.root / path).read_text())
