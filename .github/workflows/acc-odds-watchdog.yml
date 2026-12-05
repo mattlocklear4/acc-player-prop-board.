@@ -1,0 +1,46 @@
+name: ACC odds publication watchdog
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/acc_odds_watchdog.py'
+      - 'tests/test_acc_odds_watchdog.py'
+      - '.github/workflows/acc-odds-watchdog.yml'
+  workflow_run:
+    workflows: ['ACC daily pregame projections', 'ACC Schedule Dry Run (v2.3)', 'ACC Vegas odds snapshots']
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: '12,42 * * * *'
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: acc-odds-watchdog
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Test watchdog without paid calls
+        run: python -m unittest discover -s tests -p 'test_acc_odds_watchdog.py' -v
+      - name: Check actual published odds and dispatch normal collector if overdue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          reason=$(python scripts/acc_odds_watchdog.py)
+          echo "$reason"
+          echo "$reason" >> "$GITHUB_STEP_SUMMARY"
+          if [ "$reason" = "No recovery due" ]; then exit 0; fi
+          active=$(gh run list --workflow acc-daily-odds.yml --limit 20 --json status --jq '[.[] | select(.status != "completed")] | length')
+          if [ "$active" -gt 0 ]; then
+            echo "Odds collector already active; no duplicate dispatch."
+            exit 0
+          fi
+          gh workflow run acc-daily-odds.yml --ref main
+          echo "Recovery dispatched through normal collector; provider reserve and per-game refresh checks remain in effect." >> "$GITHUB_STEP_SUMMARY"
