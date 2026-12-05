@@ -12,6 +12,7 @@ on:
     branches: [main]
   schedule:
     - cron: '7,37 * * * *'
+    # Second independent schedule also checks intraday eligibility; per-game age guards prevent duplicate paid calls.
     - cron: '18,48 * * * *'
 permissions:
   contents: write
@@ -33,7 +34,6 @@ jobs:
         env:
           MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
           REQUEST_PUSH: ${{ github.event_name == 'push' }}
-          REPAIR_CRON: ${{ github.event_name == 'schedule' && github.event.schedule == '18,48 * * * *' }}
         run: |
           python - <<'PY' >> "$GITHUB_OUTPUT"
           import datetime,os,json,pathlib,sys
@@ -57,7 +57,6 @@ jobs:
               valid_request=request.get('date_eastern')==today
           allowed=upcoming and (exists or manual or valid_request or initial_collection_due(board,n))
           if requested and not valid_request:allowed=False
-          if os.environ.get('REPAIR_CRON','').lower()=='true' and exists:allowed=False
           print('run='+str(allowed).lower())
           print('date='+today)
           PY
