@@ -141,6 +141,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run deploy-pages.yml --ref main
+      - name: Explicitly dispatch odds publication watchdog after successful projection check
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run acc-odds-watchdog.yml --ref main
       - uses: actions/upload-artifact@v4
         if: always() && steps.freshness.outputs.refresh == 'true'
         with:
