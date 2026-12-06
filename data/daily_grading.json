@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-05T21:57:43.506513+00:00",
-  "status": "OK",
+  "generated_at_utc": "2026-12-06T14:18:53.305254+00:00",
+  "status": "PARTIAL",
   "players_graded": 531,
-  "projected_players": 734,
+  "projected_players": 830,
   "days": [
     {
       "date": "2026-11-21",
@@ -123,6 +123,16 @@
       "issues": 0,
       "participation_exclusions": 1,
       "snapshot_utc": "2026-12-04T08:59:42.520279+00:00"
+    },
+    {
+      "date": "2026-12-05",
+      "games": 8,
+      "games_with_final_logs": 0,
+      "players_graded": 0,
+      "projected_players": 96,
+      "issues": 8,
+      "participation_exclusions": 0,
+      "snapshot_utc": "2026-12-05T08:32:26.382500+00:00"
     }
   ],
   "metrics": {
@@ -152,7 +162,48 @@
       "bias": -0.069
     }
   },
-  "issues": [],
+  "issues": [
+    {
+      "date": "2026-12-05",
+      "game_id": "espn_event_401918951",
+      "reason": "final_boxscore_not_collected"
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": "espn_event_401909700",
+      "reason": "final_boxscore_not_collected"
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": "espn_event_401919051",
+      "reason": "final_boxscore_not_collected"
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": "espn_event_401909711",
+      "reason": "final_boxscore_not_collected"
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": "espn_event_401920384",
+      "reason": "final_boxscore_not_collected"
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": "espn_event_401921724",
+      "reason": "final_boxscore_not_collected"
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": "espn_event_401909508",
+      "reason": "final_boxscore_not_collected"
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": "espn_event_401909557",
+      "reason": "final_boxscore_not_collected"
+    }
+  ],
   "participation_exclusions": [
     {
       "date": "2026-11-21",
