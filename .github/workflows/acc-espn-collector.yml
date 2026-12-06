@@ -12,7 +12,11 @@ on:
       - '.github/workflows/acc-espn-collector.yml'
       - 'collector/collect_espn.py'
   schedule:
-    - cron: '40 11 * * *'
+    # Early collection with two recovery windows; UTC times give ample lead in EST and EDT.
+    # 03:40/04:40/05:10 EST or 04:40/05:40/06:10 EDT.
+    - cron: '40 8 * * *'
+    - cron: '40 9 * * *'
+    - cron: '10 10 * * *'
 permissions:
   contents: write
   actions: write
