@@ -1,0 +1,653 @@
+{
+  "mode": "READ_ONLY",
+  "generated_at_utc": "2026-12-06T13:39:25.170100+00:00",
+  "bookmakers": [
+    "draftkings",
+    "fanduel",
+    "williamhill_us",
+    "fanatics",
+    "betonlineag"
+  ],
+  "markets": [
+    "player_points",
+    "player_rebounds",
+    "player_assists",
+    "player_threes"
+  ],
+  "paid_requests_enabled": true,
+  "events": [
+    {
+      "event_id": "9143ed0ed24c2e0267b660cffb46333c",
+      "schedule_game_id": "espn_event_401918078",
+      "home_team": "Clemson Tigers",
+      "away_team": "Le Moyne Dolphins",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      },
+      "props": []
+    },
+    {
+      "event_id": "c9ee589895d08ed3607c5f9efb6e44d2",
+      "schedule_game_id": "espn_event_401909732",
+      "home_team": "Massachusetts Minutemen",
+      "away_team": "Wake Forest Demon Deacons",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      },
+      "props": []
+    },
+    {
+      "event_id": "2e8375cf2c85b7f2efdc2ff607e47875",
+      "schedule_game_id": "espn_event_401902284",
+      "home_team": "North Carolina Tar Heels",
+      "away_team": "Butler Bulldogs",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      },
+      "props": []
+    },
+    {
+      "event_id": "c3e5dd0cd57f3fd07478a16f1115cc45",
+      "schedule_game_id": "espn_event_401920311",
+      "home_team": "Georgia Tech Yellow Jackets",
+      "away_team": "Murray St Racers",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      },
+      "props": []
+    },
+    {
+      "event_id": "d285f78d0152efe50fcb254597d94ed0",
+      "schedule_game_id": "espn_event_401917561",
+      "home_team": "Stanford Cardinal",
+      "away_team": "Pacific Tigers",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      },
+      "props": []
+    },
+    {
+      "event_id": "5397f77906b07dc8d4f9f6ff01330db8",
+      "schedule_game_id": "espn_event_401906855",
+      "home_team": "Tennessee Volunteers",
+      "away_team": "NC State Wolfpack",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      },
+      "props": []
+    },
+    {
+      "event_id": "4b623e9b4f63cef0f5a8d05d8656e5ef",
+      "schedule_game_id": "espn_event_401918059",
+      "home_team": "California Golden Bears",
+      "away_team": "Vanderbilt Commodores",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      },
+      "props": []
+    }
+  ],
+  "warnings": [],
+  "quota": {
+    "estimated_max_credits": 28,
+    "requests_sent": 7,
+    "credits_spent_reported": 0,
+    "credits_spent_conservative": 0,
+    "remaining": 288
+  },
+  "discovered_ncaab_events": 34,
+  "discovery_diagnostic": {
+    "api_event_sample": [
+      {
+        "home_team": "Florida Gators",
+        "away_team": "Vermont Catamounts",
+        "commence_time": "2026-12-06T17:00:00Z"
+      },
+      {
+        "home_team": "Ohio State Buckeyes",
+        "away_team": "Maryland Terrapins",
+        "commence_time": "2026-12-06T17:00:00Z"
+      },
+      {
+        "home_team": "South Carolina Gamecocks",
+        "away_team": "Tenn-Martin Skyhawks",
+        "commence_time": "2026-12-06T17:00:00Z"
+      },
+      {
+        "home_team": "UCF Knights",
+        "away_team": "American Eagles",
+        "commence_time": "2026-12-06T18:00:00Z"
+      },
+      {
+        "home_team": "Canisius Golden Griffins",
+        "away_team": "Mt. St. Mary's Mountaineers",
+        "commence_time": "2026-12-06T18:00:00Z"
+      },
+      {
+        "home_team": "Clemson Tigers",
+        "away_team": "Le Moyne Dolphins",
+        "commence_time": "2026-12-06T18:00:00Z"
+      },
+      {
+        "home_team": "Merrimack Warriors",
+        "away_team": "Fairfield Stags",
+        "commence_time": "2026-12-06T18:00:00Z"
+      },
+      {
+        "home_team": "Indiana St Sycamores",
+        "away_team": "Southern Indiana Screaming Eagles",
+        "commence_time": "2026-12-06T18:00:00Z"
+      },
+      {
+        "home_team": "Iona Gaels",
+        "away_team": "Marist Red Foxes",
+        "commence_time": "2026-12-06T18:00:00Z"
+      },
+      {
+        "home_team": "Massachusetts Minutemen",
+        "away_team": "Wake Forest Demon Deacons",
+        "commence_time": "2026-12-06T18:00:00Z"
+      },
+      {
+        "home_team": "Northeastern Huskies",
+        "away_team": "Princeton Tigers",
+        "commence_time": "2026-12-06T18:00:00Z"
+      },
+      {
+        "home_team": "Air Force Falcons",
+        "away_team": "Navy Midshipmen",
+        "commence_time": "2026-12-06T19:00:00Z"
+      },
+      {
+        "home_team": "Charleston Cougars",
+        "away_team": "Davidson Wildcats",
+        "commence_time": "2026-12-06T19:00:00Z"
+      },
+      {
+        "home_team": "Charlotte 49ers",
+        "away_team": "North Alabama Lions",
+        "commence_time": "2026-12-06T19:00:00Z"
+      },
+      {
+        "home_team": "Tulane Green Wave",
+        "away_team": "Louisiana Ragin' Cajuns",
+        "commence_time": "2026-12-06T19:00:00Z"
+      },
+      {
+        "home_team": "Niagara Purple Eagles",
+        "away_team": "Rider Broncs",
+        "commence_time": "2026-12-06T19:00:00Z"
+      },
+      {
+        "home_team": "Quinnipiac Bobcats",
+        "away_team": "Siena Saints",
+        "commence_time": "2026-12-06T19:00:00Z"
+      },
+      {
+        "home_team": "Saint Peter's Peacocks",
+        "away_team": "Sacred Heart Pioneers",
+        "commence_time": "2026-12-06T19:00:00Z"
+      },
+      {
+        "home_team": "Saint Louis Billikens",
+        "away_team": "SE Missouri St Redhawks",
+        "commence_time": "2026-12-06T19:00:00Z"
+      },
+      {
+        "home_team": "Arkansas St Red Wolves",
+        "away_team": "Arkansas-Little Rock Trojans",
+        "commence_time": "2026-12-06T20:00:00Z"
+      },
+      {
+        "home_team": "North Carolina Tar Heels",
+        "away_team": "Butler Bulldogs",
+        "commence_time": "2026-12-06T20:00:00Z"
+      },
+      {
+        "home_team": "Central Connecticut St Blue Devils",
+        "away_team": "Brown Bears",
+        "commence_time": "2026-12-06T20:30:00Z"
+      },
+      {
+        "home_team": "Texas A&M Aggies",
+        "away_team": "Arkansas-Pine Bluff Golden Lions",
+        "commence_time": "2026-12-06T21:00:00Z"
+      },
+      {
+        "home_team": "Auburn Tigers",
+        "away_team": "Eastern Kentucky Colonels",
+        "commence_time": "2026-12-06T21:00:00Z"
+      },
+      {
+        "home_team": "Georgia Tech Yellow Jackets",
+        "away_team": "Murray St Racers",
+        "commence_time": "2026-12-06T21:00:00Z"
+      },
+      {
+        "home_team": "Jacksonville St Gamecocks",
+        "away_team": "Louisiana Tech Bulldogs",
+        "commence_time": "2026-12-06T21:00:00Z"
+      },
+      {
+        "home_team": "James Madison Dukes",
+        "away_team": "Longwood Lancers",
+        "commence_time": "2026-12-06T21:00:00Z"
+      },
+      {
+        "home_team": "North Texas Mean Green",
+        "away_team": "Miss Valley St Delta Devils",
+        "commence_time": "2026-12-06T21:00:00Z"
+      },
+      {
+        "home_team": "Washington St Cougars",
+        "away_team": "North Dakota St Bison",
+        "commence_time": "2026-12-06T21:00:00Z"
+      },
+      {
+        "home_team": "Stanford Cardinal",
+        "away_team": "Pacific Tigers",
+        "commence_time": "2026-12-06T21:00:00Z"
+      },
+      {
+        "home_team": "Missouri Tigers",
+        "away_team": "Kansas Jayhawks",
+        "commence_time": "2026-12-06T22:00:00Z"
+      },
+      {
+        "home_team": "Missouri St Bears",
+        "away_team": "Tulsa Golden Hurricane",
+        "commence_time": "2026-12-07T00:00:00Z"
+      },
+      {
+        "home_team": "Tennessee Volunteers",
+        "away_team": "NC State Wolfpack",
+        "commence_time": "2026-12-07T00:00:00Z"
+      },
+      {
+        "home_team": "California Golden Bears",
+        "away_team": "Vanderbilt Commodores",
+        "commence_time": "2026-12-07T01:00:00Z"
+      }
+    ],
+    "schedule_comparisons": [
+      {
+        "schedule_home": "Clemson Tigers",
+        "schedule_away": "Le Moyne Dolphins",
+        "schedule_tipoff_utc": "2026-12-06T18:00:00+00:00",
+        "top_candidates": [
+          {
+            "home_team": "Clemson Tigers",
+            "away_team": "Le Moyne Dolphins",
+            "commence_time": "2026-12-06T18:00:00Z",
+            "name_similarity": 1.0,
+            "tipoff_difference_minutes": 0
+          },
+          {
+            "home_team": "Northeastern Huskies",
+            "away_team": "Princeton Tigers",
+            "commence_time": "2026-12-06T18:00:00Z",
+            "name_similarity": 0.475,
+            "tipoff_difference_minutes": 0
+          },
+          {
+            "home_team": "Florida Gators",
+            "away_team": "Vermont Catamounts",
+            "commence_time": "2026-12-06T17:00:00Z",
+            "name_similarity": 0.45,
+            "tipoff_difference_minutes": -60
+          },
+          {
+            "home_team": "Charlotte 49ers",
+            "away_team": "North Alabama Lions",
+            "commence_time": "2026-12-06T19:00:00Z",
+            "name_similarity": 0.447,
+            "tipoff_difference_minutes": 60
+          },
+          {
+            "home_team": "Auburn Tigers",
+            "away_team": "Eastern Kentucky Colonels",
+            "commence_time": "2026-12-06T21:00:00Z",
+            "name_similarity": 0.438,
+            "tipoff_difference_minutes": 180
+          }
+        ]
+      },
+      {
+        "schedule_home": "Massachusetts Minutemen",
+        "schedule_away": "Wake Forest Demon Deacons",
+        "schedule_tipoff_utc": "2026-12-06T18:00:00+00:00",
+        "top_candidates": [
+          {
+            "home_team": "Massachusetts Minutemen",
+            "away_team": "Wake Forest Demon Deacons",
+            "commence_time": "2026-12-06T18:00:00Z",
+            "name_similarity": 1.0,
+            "tipoff_difference_minutes": 0
+          },
+          {
+            "home_team": "Air Force Falcons",
+            "away_team": "Navy Midshipmen",
+            "commence_time": "2026-12-06T19:00:00Z",
+            "name_similarity": 0.437,
+            "tipoff_difference_minutes": 60
+          },
+          {
+            "home_team": "Georgia Tech Yellow Jackets",
+            "away_team": "Murray St Racers",
+            "commence_time": "2026-12-06T21:00:00Z",
+            "name_similarity": 0.39,
+            "tipoff_difference_minutes": 180
+          },
+          {
+            "home_team": "Charleston Cougars",
+            "away_team": "Davidson Wildcats",
+            "commence_time": "2026-12-06T19:00:00Z",
+            "name_similarity": 0.388,
+            "tipoff_difference_minutes": 60
+          },
+          {
+            "home_team": "Northeastern Huskies",
+            "away_team": "Princeton Tigers",
+            "commence_time": "2026-12-06T18:00:00Z",
+            "name_similarity": 0.36,
+            "tipoff_difference_minutes": 0
+          }
+        ]
+      },
+      {
+        "schedule_home": "North Carolina Tar Heels",
+        "schedule_away": "Butler Bulldogs",
+        "schedule_tipoff_utc": "2026-12-06T20:00:00+00:00",
+        "top_candidates": [
+          {
+            "home_team": "North Carolina Tar Heels",
+            "away_team": "Butler Bulldogs",
+            "commence_time": "2026-12-06T20:00:00Z",
+            "name_similarity": 1.0,
+            "tipoff_difference_minutes": 0
+          },
+          {
+            "home_team": "South Carolina Gamecocks",
+            "away_team": "Tenn-Martin Skyhawks",
+            "commence_time": "2026-12-06T17:00:00Z",
+            "name_similarity": 0.451,
+            "tipoff_difference_minutes": -180
+          },
+          {
+            "home_team": "Niagara Purple Eagles",
+            "away_team": "Rider Broncs",
+            "commence_time": "2026-12-06T19:00:00Z",
+            "name_similarity": 0.425,
+            "tipoff_difference_minutes": -60
+          },
+          {
+            "home_team": "California Golden Bears",
+            "away_team": "Vanderbilt Commodores",
+            "commence_time": "2026-12-07T01:00:00Z",
+            "name_similarity": 0.42,
+            "tipoff_difference_minutes": 300
+          },
+          {
+            "home_team": "Stanford Cardinal",
+            "away_team": "Pacific Tigers",
+            "commence_time": "2026-12-06T21:00:00Z",
+            "name_similarity": 0.418,
+            "tipoff_difference_minutes": 60
+          }
+        ]
+      },
+      {
+        "schedule_home": "Georgia Tech Yellow Jackets",
+        "schedule_away": "Murray State Racers",
+        "schedule_tipoff_utc": "2026-12-06T21:00:00+00:00",
+        "top_candidates": [
+          {
+            "home_team": "Georgia Tech Yellow Jackets",
+            "away_team": "Murray St Racers",
+            "commence_time": "2026-12-06T21:00:00Z",
+            "name_similarity": 1.0,
+            "tipoff_difference_minutes": 0
+          },
+          {
+            "home_team": "Iona Gaels",
+            "away_team": "Marist Red Foxes",
+            "commence_time": "2026-12-06T18:00:00Z",
+            "name_similarity": 0.402,
+            "tipoff_difference_minutes": -180
+          },
+          {
+            "home_team": "Auburn Tigers",
+            "away_team": "Eastern Kentucky Colonels",
+            "commence_time": "2026-12-06T21:00:00Z",
+            "name_similarity": 0.401,
+            "tipoff_difference_minutes": 0
+          },
+          {
+            "home_team": "Saint Louis Billikens",
+            "away_team": "SE Missouri St Redhawks",
+            "commence_time": "2026-12-06T19:00:00Z",
+            "name_similarity": 0.398,
+            "tipoff_difference_minutes": -120
+          },
+          {
+            "home_team": "Missouri Tigers",
+            "away_team": "Kansas Jayhawks",
+            "commence_time": "2026-12-06T22:00:00Z",
+            "name_similarity": 0.382,
+            "tipoff_difference_minutes": 60
+          }
+        ]
+      },
+      {
+        "schedule_home": "Stanford Cardinal",
+        "schedule_away": "Pacific Tigers",
+        "schedule_tipoff_utc": "2026-12-06T21:00:00+00:00",
+        "top_candidates": [
+          {
+            "home_team": "Stanford Cardinal",
+            "away_team": "Pacific Tigers",
+            "commence_time": "2026-12-06T21:00:00Z",
+            "name_similarity": 1.0,
+            "tipoff_difference_minutes": 0
+          },
+          {
+            "home_team": "Northeastern Huskies",
+            "away_team": "Princeton Tigers",
+            "commence_time": "2026-12-06T18:00:00Z",
+            "name_similarity": 0.493,
+            "tipoff_difference_minutes": -180
+          },
+          {
+            "home_team": "UCF Knights",
+            "away_team": "American Eagles",
+            "commence_time": "2026-12-06T18:00:00Z",
+            "name_similarity": 0.451,
+            "tipoff_difference_minutes": -180
+          },
+          {
+            "home_team": "Missouri Tigers",
+            "away_team": "Kansas Jayhawks",
+            "commence_time": "2026-12-06T22:00:00Z",
+            "name_similarity": 0.43,
+            "tipoff_difference_minutes": 60
+          },
+          {
+            "home_team": "North Carolina Tar Heels",
+            "away_team": "Butler Bulldogs",
+            "commence_time": "2026-12-06T20:00:00Z",
+            "name_similarity": 0.418,
+            "tipoff_difference_minutes": -60
+          }
+        ]
+      },
+      {
+        "schedule_home": "Tennessee Volunteers",
+        "schedule_away": "NC State Wolfpack",
+        "schedule_tipoff_utc": "2026-12-07T00:00:00+00:00",
+        "top_candidates": [
+          {
+            "home_team": "Tennessee Volunteers",
+            "away_team": "NC State Wolfpack",
+            "commence_time": "2026-12-07T00:00:00Z",
+            "name_similarity": 1.0,
+            "tipoff_difference_minutes": 0
+          },
+          {
+            "home_team": "Canisius Golden Griffins",
+            "away_team": "Mt. St. Mary's Mountaineers",
+            "commence_time": "2026-12-06T18:00:00Z",
+            "name_similarity": 0.422,
+            "tipoff_difference_minutes": -360
+          },
+          {
+            "home_team": "James Madison Dukes",
+            "away_team": "Longwood Lancers",
+            "commence_time": "2026-12-06T21:00:00Z",
+            "name_similarity": 0.417,
+            "tipoff_difference_minutes": -180
+          },
+          {
+            "home_team": "Saint Peter's Peacocks",
+            "away_team": "Sacred Heart Pioneers",
+            "commence_time": "2026-12-06T19:00:00Z",
+            "name_similarity": 0.404,
+            "tipoff_difference_minutes": -300
+          },
+          {
+            "home_team": "Arkansas St Red Wolves",
+            "away_team": "Arkansas-Little Rock Trojans",
+            "commence_time": "2026-12-06T20:00:00Z",
+            "name_similarity": 0.375,
+            "tipoff_difference_minutes": -240
+          }
+        ]
+      },
+      {
+        "schedule_home": "California Golden Bears",
+        "schedule_away": "Vanderbilt Commodores",
+        "schedule_tipoff_utc": "2026-12-07T01:00:00+00:00",
+        "top_candidates": [
+          {
+            "home_team": "California Golden Bears",
+            "away_team": "Vanderbilt Commodores",
+            "commence_time": "2026-12-07T01:00:00Z",
+            "name_similarity": 1.0,
+            "tipoff_difference_minutes": 0
+          },
+          {
+            "home_team": "Florida Gators",
+            "away_team": "Vermont Catamounts",
+            "commence_time": "2026-12-06T17:00:00Z",
+            "name_similarity": 0.454,
+            "tipoff_difference_minutes": -480
+          },
+          {
+            "home_team": "Auburn Tigers",
+            "away_team": "Eastern Kentucky Colonels",
+            "commence_time": "2026-12-06T21:00:00Z",
+            "name_similarity": 0.452,
+            "tipoff_difference_minutes": -240
+          },
+          {
+            "home_team": "Indiana St Sycamores",
+            "away_team": "Southern Indiana Screaming Eagles",
+            "commence_time": "2026-12-06T18:00:00Z",
+            "name_similarity": 0.42,
+            "tipoff_difference_minutes": -420
+          },
+          {
+            "home_team": "Canisius Golden Griffins",
+            "away_team": "Mt. St. Mary's Mountaineers",
+            "commence_time": "2026-12-06T18:00:00Z",
+            "name_similarity": 0.401,
+            "tipoff_difference_minutes": -420
+          }
+        ]
+      }
+    ]
+  },
+  "matched_events": 7,
+  "target_date_eastern": "2026-12-06",
+  "snapshot_date_eastern": "2026-12-06",
+  "daily_credit_cap": null,
+  "morning_credit_cap": null,
+  "monthly_reserve_credits": 50,
+  "note": "Initial immutable pregame snapshot; later intraday observations are archived separately."
+}
