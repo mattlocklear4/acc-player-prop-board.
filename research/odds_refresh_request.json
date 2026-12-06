@@ -1,5 +1,5 @@
 {
-  "date_eastern": "2026-12-05",
-  "request_id": "2026-12-05-backup-cron-repair-verification",
-  "reason": "Verify collector after enabling intraday backup cron; run only normally eligible upcoming games, preserving existing per-game age, quota reserve, identity, and pre-tip guards."
+  "date_eastern": "2026-12-06",
+  "request_id": "2026-12-06-midday-recovery",
+  "reason": "Recover missing intraday observations using normal eligible-game collector and existing reserve, age, identity and pre-tip guards."
 }
