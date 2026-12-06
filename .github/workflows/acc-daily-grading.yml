@@ -8,8 +8,10 @@ on:
       - 'scripts/acc_evaluate_odds.py'
       - '.github/workflows/acc-daily-grading.yml'
   schedule:
-    # Fallback after the ESPN morning collection; ESPN also dispatches grading.
-    - cron: '30 14 * * *'
+    # ESPN dispatches grading as soon as it publishes; these are staggered fallbacks.
+    # UTC: 04:15/05:25 EST or 05:15/06:25 EDT.
+    - cron: '15 9 * * *'
+    - cron: '25 10 * * *'
 permissions:
   contents: write
   actions: write
