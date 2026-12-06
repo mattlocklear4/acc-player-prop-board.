@@ -1,6 +1,6 @@
 {
   "date_eastern": "2026-12-06",
-  "generated_at_utc": "2026-12-06T22:14:15.226132+00:00",
+  "generated_at_utc": "2026-12-06T22:14:35.294052+00:00",
   "status": "OK",
   "latest_capture_utc": "2026-12-06T22:14:13.347000+00:00",
   "games": 7,
@@ -40,7 +40,7 @@
       "quotes_priced": 56,
       "positive_selections": 23,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 18.61
+      "mean_expected_roi_percent": 18.65
     },
     "v6-rotation-shot-volume": {
       "player_projections": 103,
@@ -54,7 +54,7 @@
       "quotes_priced": 56,
       "positive_selections": 21,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 18.41
+      "mean_expected_roi_percent": 18.38
     },
     "v9-intelligent-rotation": {
       "player_projections": 103,
@@ -75,14 +75,14 @@
       "quotes_priced": 56,
       "positive_selections": 23,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 15.64
+      "mean_expected_roi_percent": 15.62
     },
     "v12-active-minutes": {
       "player_projections": 88,
       "quotes_priced": 56,
       "positive_selections": 23,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 15.64
+      "mean_expected_roi_percent": 15.62
     }
   },
   "method": "Latest valid archived pregame projection and latest odds-backed capture per game, same selection and validation as grading. Today is pending until the next-day grading run. Individual sportsbook quote sides are hypothetical opportunities, not placed bets.",
