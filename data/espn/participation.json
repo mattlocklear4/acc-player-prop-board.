@@ -573,6 +573,101 @@
       "team": "Louisville Cardinals"
     }
   ],
+  "espn_401909508": [
+    {
+      "athlete_id": "5312289",
+      "date": "2026-12-05",
+      "player": "Jermaine O'Neal Jr.",
+      "status": "did_not_play",
+      "team": "SMU Mustangs"
+    },
+    {
+      "athlete_id": "5101828",
+      "date": "2026-12-05",
+      "player": "Nigel Walls",
+      "status": "did_not_play",
+      "team": "SMU Mustangs"
+    },
+    {
+      "athlete_id": "5238183",
+      "date": "2026-12-05",
+      "player": "Niccolo Kalischer-Stork",
+      "status": "did_not_play",
+      "team": "SMU Mustangs"
+    },
+    {
+      "athlete_id": "5086370",
+      "date": "2026-12-05",
+      "player": "Gehrig Normand",
+      "status": "did_not_play",
+      "team": "SMU Mustangs"
+    },
+    {
+      "athlete_id": "5312298",
+      "date": "2026-12-05",
+      "player": "Jonas Johnson",
+      "status": "did_not_play",
+      "team": "DePaul Blue Demons"
+    },
+    {
+      "athlete_id": "5311266",
+      "date": "2026-12-05",
+      "player": "Andrew Jensen",
+      "status": "did_not_play",
+      "team": "DePaul Blue Demons"
+    },
+    {
+      "athlete_id": "5315576",
+      "date": "2026-12-05",
+      "player": "Wilson Jacques",
+      "status": "did_not_play",
+      "team": "DePaul Blue Demons"
+    },
+    {
+      "athlete_id": "5311268",
+      "date": "2026-12-05",
+      "player": "Mason Lockett IV",
+      "status": "did_not_play",
+      "team": "DePaul Blue Demons"
+    },
+    {
+      "athlete_id": "5240518",
+      "date": "2026-12-05",
+      "player": "Nate Kasher",
+      "status": "did_not_play",
+      "team": "DePaul Blue Demons"
+    },
+    {
+      "athlete_id": "5238181",
+      "date": "2026-12-05",
+      "player": "Amsal Delalic",
+      "status": "did_not_play",
+      "team": "DePaul Blue Demons"
+    },
+    {
+      "athlete_id": "5210841",
+      "date": "2026-12-05",
+      "player": "Noah Smith",
+      "status": "did_not_play",
+      "team": "DePaul Blue Demons"
+    }
+  ],
+  "espn_401909557": [
+    {
+      "athlete_id": "5238156",
+      "date": "2026-12-05",
+      "player": "Will Eggemeier",
+      "status": "did_not_play",
+      "team": "Boston College Eagles"
+    },
+    {
+      "athlete_id": "5174589",
+      "date": "2026-12-05",
+      "player": "Jameson O'Toole",
+      "status": "did_not_play",
+      "team": "Boston College Eagles"
+    }
+  ],
   "espn_401909569": [
     {
       "athlete_id": "5459514",
@@ -643,6 +738,106 @@
       "player": "Brock Davis",
       "status": "did_not_play",
       "team": "Duke Blue Devils"
+    }
+  ],
+  "espn_401909700": [
+    {
+      "athlete_id": "5239134",
+      "date": "2026-12-05",
+      "player": "Cody Peck",
+      "status": "did_not_play",
+      "team": "Dayton Flyers"
+    },
+    {
+      "athlete_id": "5196941",
+      "date": "2026-12-05",
+      "player": "Damon Friery",
+      "status": "did_not_play",
+      "team": "Dayton Flyers"
+    },
+    {
+      "athlete_id": "5101681",
+      "date": "2026-12-05",
+      "player": "Malcolm Thomas",
+      "status": "did_not_play",
+      "team": "Dayton Flyers"
+    },
+    {
+      "athlete_id": "5325991",
+      "date": "2026-12-05",
+      "player": "Julian Washington",
+      "status": "did_not_play",
+      "team": "Dayton Flyers"
+    },
+    {
+      "athlete_id": "5174578",
+      "date": "2026-12-05",
+      "player": "Makai Grant",
+      "status": "did_not_play",
+      "team": "Dayton Flyers"
+    },
+    {
+      "athlete_id": "5174577",
+      "date": "2026-12-05",
+      "player": "Will Maxwell",
+      "status": "did_not_play",
+      "team": "Dayton Flyers"
+    },
+    {
+      "athlete_id": "5174575",
+      "date": "2026-12-05",
+      "player": "Evan Dickey",
+      "status": "did_not_play",
+      "team": "Dayton Flyers"
+    },
+    {
+      "athlete_id": "5101777",
+      "date": "2026-12-05",
+      "player": "Jaron McKie",
+      "status": "did_not_play",
+      "team": "Dayton Flyers"
+    },
+    {
+      "athlete_id": "5210845",
+      "date": "2026-12-05",
+      "player": "Collin Paul",
+      "status": "did_not_play",
+      "team": "Florida State Seminoles"
+    },
+    {
+      "athlete_id": "5101852",
+      "date": "2026-12-05",
+      "player": "Shon Abaev",
+      "status": "did_not_play",
+      "team": "Florida State Seminoles"
+    },
+    {
+      "athlete_id": "4873208",
+      "date": "2026-12-05",
+      "player": "AJ Swinton",
+      "status": "did_not_play",
+      "team": "Florida State Seminoles"
+    },
+    {
+      "athlete_id": "5347039",
+      "date": "2026-12-05",
+      "player": "Amare Robinson",
+      "status": "did_not_play",
+      "team": "Florida State Seminoles"
+    },
+    {
+      "athlete_id": "5347038",
+      "date": "2026-12-05",
+      "player": "JD Jones",
+      "status": "did_not_play",
+      "team": "Florida State Seminoles"
+    },
+    {
+      "athlete_id": "5238165",
+      "date": "2026-12-05",
+      "player": "Jalen Crawford",
+      "status": "did_not_play",
+      "team": "Florida State Seminoles"
     }
   ],
   "espn_401909710": [
@@ -757,6 +952,113 @@
       "player": "Cord Stansberry",
       "status": "did_not_play",
       "team": "Missouri Tigers"
+    }
+  ],
+  "espn_401909711": [
+    {
+      "athlete_id": "5460971",
+      "date": "2026-12-05",
+      "player": "Ethan Carter",
+      "status": "did_not_play",
+      "team": "Tarleton State Texans"
+    },
+    {
+      "athlete_id": "5250204",
+      "date": "2026-12-05",
+      "player": "Matyas Vrabel",
+      "status": "did_not_play",
+      "team": "Tarleton State Texans"
+    },
+    {
+      "athlete_id": "5174938",
+      "date": "2026-12-05",
+      "player": "Isaac Harrell",
+      "status": "did_not_play",
+      "team": "Tarleton State Texans"
+    },
+    {
+      "athlete_id": "5176786",
+      "date": "2026-12-05",
+      "player": "Joseph Martinez",
+      "status": "did_not_play",
+      "team": "Tarleton State Texans"
+    },
+    {
+      "athlete_id": "5176664",
+      "date": "2026-12-05",
+      "player": "Kade Douglas",
+      "status": "did_not_play",
+      "team": "Tarleton State Texans"
+    },
+    {
+      "athlete_id": "5174858",
+      "date": "2026-12-05",
+      "player": "Franck Emmou",
+      "status": "did_not_play",
+      "team": "Tarleton State Texans"
+    },
+    {
+      "athlete_id": "5107455",
+      "date": "2026-12-05",
+      "player": "Caleb Blackwell",
+      "status": "did_not_play",
+      "team": "Tarleton State Texans"
+    },
+    {
+      "athlete_id": "5322518",
+      "date": "2026-12-05",
+      "player": "Kraig Gilbert",
+      "status": "did_not_play",
+      "team": "Pittsburgh Panthers"
+    },
+    {
+      "athlete_id": "5313085",
+      "date": "2026-12-05",
+      "player": "Timofei Rudovskii",
+      "status": "did_not_play",
+      "team": "Pittsburgh Panthers"
+    },
+    {
+      "athlete_id": "5262996",
+      "date": "2026-12-05",
+      "player": "Dominique Diomande",
+      "status": "did_not_play",
+      "team": "Pittsburgh Panthers"
+    },
+    {
+      "athlete_id": "5174567",
+      "date": "2026-12-05",
+      "player": "Jajuan Nelson",
+      "status": "did_not_play",
+      "team": "Pittsburgh Panthers"
+    },
+    {
+      "athlete_id": "5174566",
+      "date": "2026-12-05",
+      "player": "Benjamin Mayhew",
+      "status": "did_not_play",
+      "team": "Pittsburgh Panthers"
+    },
+    {
+      "athlete_id": "5240419",
+      "date": "2026-12-05",
+      "player": "Colin Hawkins",
+      "status": "did_not_play",
+      "team": "Pittsburgh Panthers"
+    },
+    {
+      "athlete_id": "5196882",
+      "date": "2026-12-05",
+      "player": "Macari Moore",
+      "status": "did_not_play",
+      "team": "Pittsburgh Panthers"
+    },
+    {
+      "athlete_id": "5144501",
+      "date": "2026-12-05",
+      "player": "Jermal Jones",
+      "status": "did_not_play",
+      "team": "Pittsburgh Panthers"
     }
   ],
   "espn_401909731": [
@@ -1275,6 +1577,64 @@
       "team": "Clemson Tigers"
     }
   ],
+  "espn_401918951": [
+    {
+      "athlete_id": "5177227",
+      "date": "2026-12-05",
+      "player": "Gabe Dynes",
+      "status": "did_not_play",
+      "team": "Louisville Cardinals"
+    },
+    {
+      "athlete_id": "5311968",
+      "date": "2026-12-05",
+      "player": "Will Hanke",
+      "status": "did_not_play",
+      "team": "Louisville Cardinals"
+    },
+    {
+      "athlete_id": "5290628",
+      "date": "2026-12-05",
+      "player": "Isaac Ellis",
+      "status": "did_not_play",
+      "team": "Louisville Cardinals"
+    },
+    {
+      "athlete_id": "5210435",
+      "date": "2026-12-05",
+      "player": "Lincoln Cosby",
+      "status": "did_not_play",
+      "team": "Michigan Wolverines"
+    },
+    {
+      "athlete_id": "5174787",
+      "date": "2026-12-05",
+      "player": "Harrison Hochberg",
+      "status": "did_not_play",
+      "team": "Michigan Wolverines"
+    },
+    {
+      "athlete_id": "5310822",
+      "date": "2026-12-05",
+      "player": "Malachi Brown",
+      "status": "did_not_play",
+      "team": "Michigan Wolverines"
+    },
+    {
+      "athlete_id": "5239559",
+      "date": "2026-12-05",
+      "player": "Howard Eisley Jr.",
+      "status": "did_not_play",
+      "team": "Michigan Wolverines"
+    },
+    {
+      "athlete_id": "5142728",
+      "date": "2026-12-05",
+      "player": "Brandon McCoy Jr.",
+      "status": "did_not_play",
+      "team": "Michigan Wolverines"
+    }
+  ],
   "espn_401918961": [
     {
       "athlete_id": "5312151",
@@ -1463,6 +1823,99 @@
       "team": "SMU Mustangs"
     }
   ],
+  "espn_401919051": [
+    {
+      "athlete_id": "5457349",
+      "date": "2026-12-05",
+      "player": "Milos Sojic",
+      "status": "did_not_play",
+      "team": "TCU Horned Frogs"
+    },
+    {
+      "athlete_id": "5210848",
+      "date": "2026-12-05",
+      "player": "Sam Fleming",
+      "status": "did_not_play",
+      "team": "TCU Horned Frogs"
+    },
+    {
+      "athlete_id": "5061581",
+      "date": "2026-12-05",
+      "player": "Luke Bamgboye",
+      "status": "did_not_play",
+      "team": "TCU Horned Frogs"
+    },
+    {
+      "athlete_id": "5457350",
+      "date": "2026-12-05",
+      "player": "Jack Wegman",
+      "status": "did_not_play",
+      "team": "TCU Horned Frogs"
+    },
+    {
+      "athlete_id": "5457348",
+      "date": "2026-12-05",
+      "player": "Ricards Aizpurs",
+      "status": "did_not_play",
+      "team": "TCU Horned Frogs"
+    },
+    {
+      "athlete_id": "5240269",
+      "date": "2026-12-05",
+      "player": "Drew McElroy",
+      "status": "did_not_play",
+      "team": "TCU Horned Frogs"
+    },
+    {
+      "athlete_id": "5174296",
+      "date": "2026-12-05",
+      "player": "Gavin Murphy",
+      "status": "did_not_play",
+      "team": "TCU Horned Frogs"
+    },
+    {
+      "athlete_id": "5312260",
+      "date": "2026-12-05",
+      "player": "Luke Devine",
+      "status": "did_not_play",
+      "team": "Notre Dame Fighting Irish"
+    },
+    {
+      "athlete_id": "5312259",
+      "date": "2026-12-05",
+      "player": "Tommy Ahneman",
+      "status": "did_not_play",
+      "team": "Notre Dame Fighting Irish"
+    },
+    {
+      "athlete_id": "5454662",
+      "date": "2026-12-05",
+      "player": "Jake Burow",
+      "status": "did_not_play",
+      "team": "Notre Dame Fighting Irish"
+    },
+    {
+      "athlete_id": "5326290",
+      "date": "2026-12-05",
+      "player": "Nick Shrewsberry",
+      "status": "did_not_play",
+      "team": "Notre Dame Fighting Irish"
+    },
+    {
+      "athlete_id": "5311849",
+      "date": "2026-12-05",
+      "player": "Devin Brown",
+      "status": "did_not_play",
+      "team": "Notre Dame Fighting Irish"
+    },
+    {
+      "athlete_id": "5238175",
+      "date": "2026-12-05",
+      "player": "Brady Stevens",
+      "status": "did_not_play",
+      "team": "Notre Dame Fighting Irish"
+    }
+  ],
   "espn_401919851": [
     {
       "athlete_id": "5461364",
@@ -1649,6 +2102,85 @@
       "player": "Ned Hull",
       "status": "did_not_play",
       "team": "Virginia Tech Hokies"
+    }
+  ],
+  "espn_401920384": [
+    {
+      "athlete_id": "5311830",
+      "date": "2026-12-05",
+      "player": "Solomon Davis",
+      "status": "did_not_play",
+      "team": "Virginia Tech Hokies"
+    },
+    {
+      "athlete_id": "5458718",
+      "date": "2026-12-05",
+      "player": "James Caldarella",
+      "status": "did_not_play",
+      "team": "Virginia Tech Hokies"
+    },
+    {
+      "athlete_id": "5458717",
+      "date": "2026-12-05",
+      "player": "Eltayeb Eltayeb",
+      "status": "did_not_play",
+      "team": "Virginia Tech Hokies"
+    },
+    {
+      "athlete_id": "5314558",
+      "date": "2026-12-05",
+      "player": "Ethan Copeland",
+      "status": "did_not_play",
+      "team": "Virginia Tech Hokies"
+    },
+    {
+      "athlete_id": "5174940",
+      "date": "2026-12-05",
+      "player": "Ned Hull",
+      "status": "did_not_play",
+      "team": "Virginia Tech Hokies"
+    },
+    {
+      "athlete_id": "5457395",
+      "date": "2026-12-05",
+      "player": "Max Olejasz",
+      "status": "did_not_play",
+      "team": "West Virginia Mountaineers"
+    },
+    {
+      "athlete_id": "5222153",
+      "date": "2026-12-05",
+      "player": "Aliou Dioum",
+      "status": "did_not_play",
+      "team": "West Virginia Mountaineers"
+    },
+    {
+      "athlete_id": "5457394",
+      "date": "2026-12-05",
+      "player": "Jelani McKoy",
+      "status": "did_not_play",
+      "team": "West Virginia Mountaineers"
+    },
+    {
+      "athlete_id": "5457393",
+      "date": "2026-12-05",
+      "player": "Keonte Greybear",
+      "status": "did_not_play",
+      "team": "West Virginia Mountaineers"
+    },
+    {
+      "athlete_id": "5311940",
+      "date": "2026-12-05",
+      "player": "MJ Feenane",
+      "status": "did_not_play",
+      "team": "West Virginia Mountaineers"
+    },
+    {
+      "athlete_id": "5293246",
+      "date": "2026-12-05",
+      "player": "Amir Jenkins",
+      "status": "did_not_play",
+      "team": "West Virginia Mountaineers"
     }
   ],
   "espn_401920430": [
@@ -1937,6 +2469,36 @@
       "player": "Brady Stevens",
       "status": "did_not_play",
       "team": "Notre Dame Fighting Irish"
+    }
+  ],
+  "espn_401921724": [
+    {
+      "athlete_id": "5240020",
+      "date": "2026-12-05",
+      "player": "Ben Gladieux",
+      "status": "did_not_play",
+      "team": "Stetson Hatters"
+    },
+    {
+      "athlete_id": "5177676",
+      "date": "2026-12-05",
+      "player": "Isaac Jones",
+      "status": "did_not_play",
+      "team": "Stetson Hatters"
+    },
+    {
+      "athlete_id": "4869762",
+      "date": "2026-12-05",
+      "player": "Marcus Allen",
+      "status": "did_not_play",
+      "team": "Miami Hurricanes"
+    },
+    {
+      "athlete_id": "5214641",
+      "date": "2026-12-05",
+      "player": "L.J. Cason",
+      "status": "did_not_play",
+      "team": "Miami Hurricanes"
     }
   ],
   "espn_401922254": [
