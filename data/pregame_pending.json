@@ -1,18 +1,18 @@
 {
   "date_eastern": "2026-12-06",
-  "generated_at_utc": "2026-12-06T17:50:11.690253+00:00",
+  "generated_at_utc": "2026-12-06T20:22:49.528211+00:00",
   "status": "OK",
-  "latest_capture_utc": "2026-12-06T17:49:37.688000+00:00",
+  "latest_capture_utc": "2026-12-06T19:23:48.067000+00:00",
   "games": 7,
   "games_with_priced_quotes": 3,
   "player_projections": 103,
   "quotes_priced": 56,
   "positive_selections": 23,
-  "mean_expected_roi_percent": 23.62,
+  "mean_expected_roi_percent": 23.45,
   "by_tier": {
     "0\u20135%": {
-      "selections": 4,
-      "mean_expected_roi_percent": 3.39
+      "selections": 3,
+      "mean_expected_roi_percent": 3.01
     },
     "10\u201320%": {
       "selections": 4,
@@ -20,17 +20,17 @@
     },
     "20%+": {
       "selections": 14,
-      "mean_expected_roi_percent": 33.39
+      "mean_expected_roi_percent": 33.07
     },
     "5\u201310%": {
-      "selections": 1,
-      "mean_expected_roi_percent": 6.98
+      "selections": 2,
+      "mean_expected_roi_percent": 6.0
     }
   },
   "by_model_version": {
     "current-season-hybrid-v4-200min": {
       "selections": 23,
-      "mean_expected_roi_percent": 23.62
+      "mean_expected_roi_percent": 23.45
     }
   },
   "issues": [],
@@ -40,56 +40,56 @@
       "quotes_priced": 56,
       "positive_selections": 23,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 18.74
+      "mean_expected_roi_percent": 18.61
     },
     "v6-rotation-shot-volume": {
       "player_projections": 103,
       "quotes_priced": 56,
       "positive_selections": 17,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 21.73
+      "mean_expected_roi_percent": 21.52
     },
     "v8-opponent-specific": {
       "player_projections": 88,
       "quotes_priced": 56,
       "positive_selections": 21,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 18.44
+      "mean_expected_roi_percent": 18.41
     },
     "v9-intelligent-rotation": {
       "player_projections": 103,
       "quotes_priced": 56,
       "positive_selections": 17,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 21.73
+      "mean_expected_roi_percent": 21.52
     },
     "v10-player-distributions": {
       "player_projections": 103,
       "quotes_priced": 56,
-      "positive_selections": 19,
+      "positive_selections": 20,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 18.19
+      "mean_expected_roi_percent": 17.14
     },
     "v11-combined": {
       "player_projections": 88,
       "quotes_priced": 56,
-      "positive_selections": 22,
+      "positive_selections": 23,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 16.35
+      "mean_expected_roi_percent": 15.64
     },
     "v12-active-minutes": {
       "player_projections": 88,
       "quotes_priced": 56,
-      "positive_selections": 22,
+      "positive_selections": 23,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 16.35
+      "mean_expected_roi_percent": 15.64
     }
   },
   "method": "Latest valid archived pregame projection and latest odds-backed capture per game, same selection and validation as grading. Today is pending until the next-day grading run. Individual sportsbook quote sides are hypothetical opportunities, not placed bets.",
   "line_drop_research": {
     "method": "ET. First returned game/book props from successful raw snapshots (including empty observations); not verified sportsbook release. Unbounded drops may have existed earlier. Strict opening = first raw player/market capture across books with V12 pricing archived within 30 minutes of the raw observation; later positive edges are separate. One selection per player/game/market, flat 1u, DNP/missing results excluded. CLV uses exact matching first-positive entry and fresh same-book observation; price CLV is raw implied pp at unchanged line. Lifespan is time to first observed nonpositive reprice, not exact disappearance; unobserved/stale outcomes are not imputed.",
     "forward_start": "2026-12-02",
-    "raw_markets_seen": 1015,
+    "raw_markets_seen": 1016,
     "opening_markets_priced": 316,
     "book_drops": {
       "betonlineag": {
@@ -1298,15 +1298,15 @@
     },
     "first_positive": {
       "overall": {
-        "selections": 261,
+        "selections": 262,
         "settled": 243,
         "wins": 130,
         "losses": 113,
         "pushes": 0,
         "profit_units": 5.4291,
         "roi_percent": 2.23,
-        "mean_expected_roi_percent": 13.18,
-        "mean_minutes_before_tip": 321.39,
+        "mean_expected_roi_percent": 13.13,
+        "mean_minutes_before_tip": 321.44,
         "clv_matched": 45,
         "favorable": 16,
         "unfavorable": 5,
@@ -1389,15 +1389,15 @@
           "mean_minutes_to_nonpositive": 286.4
         },
         "14:00": {
-          "selections": 52,
+          "selections": 53,
           "settled": 52,
           "wins": 27,
           "losses": 25,
           "pushes": 0,
           "profit_units": -3.4806,
           "roi_percent": -6.69,
-          "mean_expected_roi_percent": 15.2,
-          "mean_minutes_before_tip": 296.58,
+          "mean_expected_roi_percent": 14.91,
+          "mean_minutes_before_tip": 297.33,
           "clv_matched": 9,
           "favorable": 2,
           "unfavorable": 1,
@@ -1481,15 +1481,15 @@
           "mean_minutes_to_nonpositive": 286.4
         },
         "Points": {
-          "selections": 84,
+          "selections": 85,
           "settled": 78,
           "wins": 45,
           "losses": 33,
           "pushes": 0,
           "profit_units": 6.6926,
           "roi_percent": 8.58,
-          "mean_expected_roi_percent": 11.44,
-          "mean_minutes_before_tip": 334.79,
+          "mean_expected_roi_percent": 11.3,
+          "mean_minutes_before_tip": 334.8,
           "clv_matched": 15,
           "favorable": 4,
           "unfavorable": 4,
@@ -1537,15 +1537,15 @@
       },
       "by_edge": {
         "0\u20135%": {
-          "selections": 68,
+          "selections": 69,
           "settled": 64,
           "wins": 34,
           "losses": 30,
           "pushes": 0,
           "profit_units": -0.6633,
           "roi_percent": -1.04,
-          "mean_expected_roi_percent": 2.6,
-          "mean_minutes_before_tip": 334.88,
+          "mean_expected_roi_percent": 2.56,
+          "mean_minutes_before_tip": 334.9,
           "clv_matched": 15,
           "favorable": 2,
           "unfavorable": 3,
@@ -1647,15 +1647,15 @@
       },
       "by_book": {
         "betonlineag": {
-          "selections": 246,
+          "selections": 247,
           "settled": 228,
           "wins": 123,
           "losses": 105,
           "pushes": 0,
           "profit_units": 7.0258,
           "roi_percent": 3.08,
-          "mean_expected_roi_percent": 13.55,
-          "mean_minutes_before_tip": 320.26,
+          "mean_expected_roi_percent": 13.49,
+          "mean_minutes_before_tip": 320.33,
           "clv_matched": 43,
           "favorable": 16,
           "unfavorable": 3,
@@ -1686,15 +1686,15 @@
     },
     "later_positive": {
       "overall": {
-        "selections": 10,
+        "selections": 11,
         "settled": 10,
         "wins": 6,
         "losses": 4,
         "pushes": 0,
         "profit_units": 1.4762,
         "roi_percent": 14.76,
-        "mean_expected_roi_percent": 3.25,
-        "mean_minutes_before_tip": 166.02,
+        "mean_expected_roi_percent": 2.96,
+        "mean_minutes_before_tip": 181.49,
         "clv_matched": 3,
         "favorable": 0,
         "unfavorable": 1,
@@ -1719,6 +1719,24 @@
           "unfavorable": 1,
           "unchanged": 2,
           "mean_price_clv_pp": -0.19,
+          "observed_nonpositive": 0,
+          "mean_minutes_to_nonpositive": null
+        },
+        "14:00": {
+          "selections": 1,
+          "settled": 0,
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "profit_units": 0,
+          "roi_percent": null,
+          "mean_expected_roi_percent": 0.04,
+          "mean_minutes_before_tip": 336.2,
+          "clv_matched": 0,
+          "favorable": 0,
+          "unfavorable": 0,
+          "unchanged": 0,
+          "mean_price_clv_pp": null,
           "observed_nonpositive": 0,
           "mean_minutes_to_nonpositive": null
         },
@@ -1779,15 +1797,15 @@
       },
       "by_market": {
         "Points": {
-          "selections": 5,
+          "selections": 6,
           "settled": 5,
           "wins": 3,
           "losses": 2,
           "pushes": 0,
           "profit_units": 0.4251,
           "roi_percent": 8.5,
-          "mean_expected_roi_percent": 3.1,
-          "mean_minutes_before_tip": 130.46,
+          "mean_expected_roi_percent": 2.59,
+          "mean_minutes_before_tip": 164.75,
           "clv_matched": 1,
           "favorable": 0,
           "unfavorable": 0,
@@ -1835,15 +1853,15 @@
       },
       "by_edge": {
         "0\u20135%": {
-          "selections": 7,
+          "selections": 8,
           "settled": 7,
           "wins": 4,
           "losses": 3,
           "pushes": 0,
           "profit_units": 0.4663,
           "roi_percent": 6.66,
-          "mean_expected_roi_percent": 2.17,
-          "mean_minutes_before_tip": 135.4,
+          "mean_expected_roi_percent": 1.91,
+          "mean_minutes_before_tip": 160.5,
           "clv_matched": 2,
           "favorable": 0,
           "unfavorable": 1,
@@ -1873,15 +1891,15 @@
       },
       "by_book": {
         "betonlineag": {
-          "selections": 6,
+          "selections": 7,
           "settled": 6,
           "wins": 4,
           "losses": 2,
           "pushes": 0,
           "profit_units": 1.7811,
           "roi_percent": 29.68,
-          "mean_expected_roi_percent": 4.04,
-          "mean_minutes_before_tip": 197.02,
+          "mean_expected_roi_percent": 3.47,
+          "mean_minutes_before_tip": 216.9,
           "clv_matched": 2,
           "favorable": 0,
           "unfavorable": 0,
@@ -2270,15 +2288,15 @@
     },
     "forward_first_positive": {
       "overall": {
-        "selections": 123,
+        "selections": 124,
         "settled": 105,
         "wins": 56,
         "losses": 49,
         "pushes": 0,
         "profit_units": 1.2028,
         "roi_percent": 1.15,
-        "mean_expected_roi_percent": 12.62,
-        "mean_minutes_before_tip": 298.39,
+        "mean_expected_roi_percent": 12.52,
+        "mean_minutes_before_tip": 298.69,
         "clv_matched": 11,
         "favorable": 4,
         "unfavorable": 1,
@@ -2361,15 +2379,15 @@
           "mean_minutes_to_nonpositive": null
         },
         "14:00": {
-          "selections": 11,
+          "selections": 12,
           "settled": 11,
           "wins": 6,
           "losses": 5,
           "pushes": 0,
           "profit_units": -0.1518,
           "roi_percent": -1.38,
-          "mean_expected_roi_percent": 10.54,
-          "mean_minutes_before_tip": 274.9,
+          "mean_expected_roi_percent": 9.67,
+          "mean_minutes_before_tip": 280.01,
           "clv_matched": 0,
           "favorable": 0,
           "unfavorable": 0,
@@ -2417,15 +2435,15 @@
           "mean_minutes_to_nonpositive": null
         },
         "Points": {
-          "selections": 39,
+          "selections": 40,
           "settled": 33,
           "wins": 21,
           "losses": 12,
           "pushes": 0,
           "profit_units": 6.7092,
           "roi_percent": 20.33,
-          "mean_expected_roi_percent": 11.48,
-          "mean_minutes_before_tip": 304.73,
+          "mean_expected_roi_percent": 11.19,
+          "mean_minutes_before_tip": 305.51,
           "clv_matched": 4,
           "favorable": 1,
           "unfavorable": 0,
@@ -2473,15 +2491,15 @@
       },
       "by_edge": {
         "0\u20135%": {
-          "selections": 29,
+          "selections": 30,
           "settled": 25,
           "wins": 15,
           "losses": 10,
           "pushes": 0,
           "profit_units": 2.7851,
           "roi_percent": 11.14,
-          "mean_expected_roi_percent": 2.56,
-          "mean_minutes_before_tip": 313.59,
+          "mean_expected_roi_percent": 2.47,
+          "mean_minutes_before_tip": 314.34,
           "clv_matched": 3,
           "favorable": 0,
           "unfavorable": 1,
@@ -2583,15 +2601,15 @@
       },
       "by_book": {
         "betonlineag": {
-          "selections": 116,
+          "selections": 117,
           "settled": 98,
           "wins": 52,
           "losses": 46,
           "pushes": 0,
           "profit_units": 0.7609,
           "roi_percent": 0.78,
-          "mean_expected_roi_percent": 13.06,
-          "mean_minutes_before_tip": 294.82,
+          "mean_expected_roi_percent": 12.95,
+          "mean_minutes_before_tip": 295.18,
           "clv_matched": 10,
           "favorable": 4,
           "unfavorable": 0,
@@ -2866,15 +2884,15 @@
     },
     "today_first_positive": {
       "overall": {
-        "selections": 18,
+        "selections": 19,
         "settled": 0,
         "wins": 0,
         "losses": 0,
         "pushes": 0,
         "profit_units": 0,
         "roi_percent": null,
-        "mean_expected_roi_percent": 16.8,
-        "mean_minutes_before_tip": 341.17,
+        "mean_expected_roi_percent": 15.92,
+        "mean_minutes_before_tip": 340.91,
         "clv_matched": 0,
         "favorable": 0,
         "unfavorable": 0,
@@ -2894,6 +2912,24 @@
           "roi_percent": null,
           "mean_expected_roi_percent": 16.8,
           "mean_minutes_before_tip": 341.17,
+          "clv_matched": 0,
+          "favorable": 0,
+          "unfavorable": 0,
+          "unchanged": 0,
+          "mean_price_clv_pp": null,
+          "observed_nonpositive": 0,
+          "mean_minutes_to_nonpositive": null
+        },
+        "14:00": {
+          "selections": 1,
+          "settled": 0,
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "profit_units": 0,
+          "roi_percent": null,
+          "mean_expected_roi_percent": 0.04,
+          "mean_minutes_before_tip": 336.2,
           "clv_matched": 0,
           "favorable": 0,
           "unfavorable": 0,
@@ -2923,15 +2959,15 @@
           "mean_minutes_to_nonpositive": null
         },
         "Points": {
-          "selections": 6,
+          "selections": 7,
           "settled": 0,
           "wins": 0,
           "losses": 0,
           "pushes": 0,
           "profit_units": 0,
           "roi_percent": null,
-          "mean_expected_roi_percent": 13.69,
-          "mean_minutes_before_tip": 304.5,
+          "mean_expected_roi_percent": 11.74,
+          "mean_minutes_before_tip": 309.03,
           "clv_matched": 0,
           "favorable": 0,
           "unfavorable": 0,
@@ -2979,15 +3015,15 @@
       },
       "by_edge": {
         "0\u20135%": {
-          "selections": 4,
+          "selections": 5,
           "settled": 0,
           "wins": 0,
           "losses": 0,
           "pushes": 0,
           "profit_units": 0,
           "roi_percent": null,
-          "mean_expected_roi_percent": 0.96,
-          "mean_minutes_before_tip": 444.5,
+          "mean_expected_roi_percent": 0.78,
+          "mean_minutes_before_tip": 422.84,
           "clv_matched": 0,
           "favorable": 0,
           "unfavorable": 0,
@@ -3089,15 +3125,15 @@
       },
       "by_book": {
         "betonlineag": {
-          "selections": 18,
+          "selections": 19,
           "settled": 0,
           "wins": 0,
           "losses": 0,
           "pushes": 0,
           "profit_units": 0,
           "roi_percent": null,
-          "mean_expected_roi_percent": 16.8,
-          "mean_minutes_before_tip": 341.17,
+          "mean_expected_roi_percent": 15.92,
+          "mean_minutes_before_tip": 340.91,
           "clv_matched": 0,
           "favorable": 0,
           "unfavorable": 0,
