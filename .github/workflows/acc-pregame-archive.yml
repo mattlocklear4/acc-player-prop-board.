@@ -17,7 +17,10 @@ on:
     types: [completed]
     branches: [main]
   schedule:
-    - cron: '45 14 * * *'
+    # Completed-day grading fallbacks after the daily grading windows.
+    # UTC: 04:30/05:40 EST or 05:30/06:40 EDT.
+    - cron: '30 9 * * *'
+    - cron: '40 10 * * *'
 permissions:
   contents: write
   actions: write
