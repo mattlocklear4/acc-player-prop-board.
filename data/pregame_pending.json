@@ -1,18 +1,68 @@
 {
   "date_eastern": "2026-12-06",
-  "generated_at_utc": "2026-12-06T08:47:15.127401+00:00",
-  "status": "NO_ARCHIVES",
-  "latest_capture_utc": null,
-  "games": 0,
+  "generated_at_utc": "2026-12-06T13:39:25.849409+00:00",
+  "status": "OK",
+  "latest_capture_utc": "2026-12-06T13:39:24+00:00",
+  "games": 7,
   "games_with_priced_quotes": 0,
-  "player_projections": 0,
+  "player_projections": 103,
   "quotes_priced": 0,
   "positive_selections": 0,
   "mean_expected_roi_percent": null,
   "by_tier": {},
   "by_model_version": {},
   "issues": [],
-  "experimental_models": {},
+  "experimental_models": {
+    "v5-rotation-participation": {
+      "player_projections": 103,
+      "quotes_priced": 0,
+      "positive_selections": 0,
+      "shot_fallbacks": 0,
+      "mean_expected_roi_percent": null
+    },
+    "v6-rotation-shot-volume": {
+      "player_projections": 103,
+      "quotes_priced": 0,
+      "positive_selections": 0,
+      "shot_fallbacks": 0,
+      "mean_expected_roi_percent": null
+    },
+    "v8-opponent-specific": {
+      "player_projections": 88,
+      "quotes_priced": 0,
+      "positive_selections": 0,
+      "shot_fallbacks": 0,
+      "mean_expected_roi_percent": null
+    },
+    "v9-intelligent-rotation": {
+      "player_projections": 103,
+      "quotes_priced": 0,
+      "positive_selections": 0,
+      "shot_fallbacks": 0,
+      "mean_expected_roi_percent": null
+    },
+    "v10-player-distributions": {
+      "player_projections": 103,
+      "quotes_priced": 0,
+      "positive_selections": 0,
+      "shot_fallbacks": 0,
+      "mean_expected_roi_percent": null
+    },
+    "v11-combined": {
+      "player_projections": 88,
+      "quotes_priced": 0,
+      "positive_selections": 0,
+      "shot_fallbacks": 0,
+      "mean_expected_roi_percent": null
+    },
+    "v12-active-minutes": {
+      "player_projections": 88,
+      "quotes_priced": 0,
+      "positive_selections": 0,
+      "shot_fallbacks": 0,
+      "mean_expected_roi_percent": null
+    }
+  },
   "method": "Latest valid archived pregame projection and latest odds-backed capture per game, same selection and validation as grading. Today is pending until the next-day grading run. Individual sportsbook quote sides are hypothetical opportunities, not placed bets.",
   "line_drop_research": {
     "method": "ET. First returned game/book props from successful raw snapshots (including empty observations); not verified sportsbook release. Unbounded drops may have existed earlier. Strict opening = first raw player/market capture across books with V12 pricing archived within 30 minutes of the raw observation; later positive edges are separate. One selection per player/game/market, flat 1u, DNP/missing results excluded. CLV uses exact matching first-positive entry and fresh same-book observation; price CLV is raw implied pp at unchanged line. Lifespan is time to first observed nonpositive reprice, not exact disappearance; unobserved/stale outcomes are not imputed.",
