@@ -1,5 +1,10 @@
 name: ACC ESPN daily boxscore fallback
 on:
+  # Independent morning recovery also runs after successful projection checks.
+  workflow_run:
+    workflows: ['ACC daily pregame projections']
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
     inputs:
       from_date:
@@ -32,7 +37,34 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check whether morning results and grading need recovery
+        id: recovery
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          UPSTREAM_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json,os,datetime as dt
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          now=dt.datetime.now(ZoneInfo('America/New_York'))
+          today=now.date().isoformat()
+          def read(p):
+              try: return json.loads(Path(p).read_text())
+              except (OSError,ValueError): return {}
+          def fresh(d,key):
+              try: return dt.datetime.fromisoformat(d[key].replace('Z','+00:00')).astimezone(now.tzinfo).date().isoformat()==today
+              except (KeyError,ValueError,TypeError): return False
+          espn=read('data/espn/collector_status.json')
+          daily=read('data/daily_grading.json')
+          exact=read('data/pregame_edge_grading.json')
+          fallback=os.environ['EVENT_NAME']=='workflow_run'
+          needed=not (fresh(espn,'checked_at_utc') and espn.get('status')=='OK' and fresh(daily,'generated_at_utc') and fresh(exact,'generated_at_utc'))
+          run=not fallback or (os.environ.get('UPSTREAM_CONCLUSION')=='success' and now.hour>=4 and needed)
+          print('run='+str(run).lower())
+          PY
       - name: Collect recent final ACC ESPN box scores
+        if: steps.recovery.outputs.run == 'true'
         env:
           BACKFILL_START: ${{ inputs.from_date }}
           EVENT_NAME: ${{ github.event_name }}
@@ -40,6 +72,7 @@ jobs:
           # Default four-day repair on code changes; explicit dispatch supports longer backfills.
           if [ -n "$BACKFILL_START" ]; then python collector/collect_espn.py --from-date "$BACKFILL_START"; else python collector/collect_espn.py; fi
       - name: Publish player logs and freshness status
+        if: steps.recovery.outputs.run == 'true'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -58,15 +91,17 @@ jobs:
             sleep 3
           done
       - name: Grade archived projections after ESPN finals are published
+        if: steps.recovery.outputs.run == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run acc-daily-grading.yml --ref main
       - name: Refresh daily projections after updated ESPN game logs
+        if: steps.recovery.outputs.run == 'true' && github.event_name != 'workflow_run'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run acc-daily-projections.yml --ref main
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.recovery.outputs.run == 'true'
         with:
           name: acc-espn-boxscores
           path: data/espn/
