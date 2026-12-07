@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-06T01:05:06.346267+00:00",
-  "date_eastern": "2026-12-05",
+  "generated_at_utc": "2026-12-07T01:22:07.686209+00:00",
+  "date_eastern": "2026-12-06",
   "status": "warn",
   "failures": 0,
   "warnings": 1,
@@ -8,72 +8,72 @@
     {
       "code": "espn",
       "level": "pass",
-      "detail": "ESPN collector OK 5.6h ago; 11578 player rows."
+      "detail": "ESPN collector OK 11.1h ago; 11745 player rows."
     },
     {
       "code": "supplemental_team_stats",
       "level": "warn",
-      "detail": "Team Stats tab data age=20.5 days; CBBD quota status=CBBD_MONTHLY_QUOTA_EXHAUSTED. Existing saved data retained."
+      "detail": "Team Stats tab data age=21.5 days; CBBD quota status=CBBD_MONTHLY_QUOTA_EXHAUSTED. Existing saved data retained."
     },
     {
       "code": "archives",
       "level": "pass",
-      "detail": "13 pregame archive dates checked; no post-tipoff timestamps or revisions detected."
+      "detail": "14 pregame archive dates checked; no post-tipoff timestamps or revisions detected."
     },
     {
       "code": "grading",
       "level": "pass",
-      "detail": "531 players graded; 0 unresolved identity/coverage issues; 203 participation exclusions (not imputed as zero)."
+      "detail": "604 players graded; 0 unresolved identity/coverage issues; 226 participation exclusions (not imputed as zero)."
     },
     {
       "code": "projections",
       "level": "pass",
-      "detail": "2 scheduled games; 29 player projections."
+      "detail": "2 scheduled games; 31 player projections."
     },
     {
       "code": "roi",
       "level": "pass",
-      "detail": "1464 actual saved quotes, 227 settled selections; ROI=4.09 (no inferred odds)."
+      "detail": "1464 actual saved quotes, 272 settled selections; ROI=0.54 (no inferred odds)."
     },
     {
       "code": "today_odds_snapshot",
       "level": "pass",
-      "detail": "8 successful event observations; 236 saved prop quotes. Zero props after a successful provider response is distinct from no collection."
+      "detail": "7 successful event observations; 0 saved prop quotes. Zero props after a successful provider response is distinct from no collection."
     },
     {
       "code": "api_credits",
       "level": "pass",
-      "detail": "12 stored snapshots checked for declared historical caps and 50-credit reserve; no paid calls made by health check."
+      "detail": "13 stored snapshots checked for declared historical caps and 50-credit reserve; no paid calls made by health check."
     },
     {
       "code": "workflow_espn",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/47559856046"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/47660087960"
     },
     {
       "code": "workflow_grading",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/47574089327"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/47660112909"
     },
     {
       "code": "workflow_projections",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/47585337952"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/47720639293"
     },
     {
       "code": "workflow_odds",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/47590924245"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/47722033965"
     },
     {
       "code": "workflow_pages",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/47582526534"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/47720320179"
     }
   ],
   "note": "Read-only diagnostic; workflow success alone does not prove ongoing unattended reliability."
