@@ -9147,6 +9147,549 @@
           "williamhill_us"
         ]
       }
+    },
+    {
+      "event_id": "4b623e9b4f63cef0f5a8d05d8656e5ef",
+      "schedule_game_id": "espn_event_401918059",
+      "home_team": "California Golden Bears",
+      "away_team": "Vanderbilt Commodores",
+      "tipoff_utc": "2026-12-07T01:00:00+00:00",
+      "schedule_home_team": "California Golden Bears",
+      "schedule_away_team": "Vanderbilt Commodores",
+      "identity_verified": true,
+      "phase": "close",
+      "generated_at_utc": "2026-12-07T00:07:11.981521+00:00",
+      "status": "ODDS_RETRIEVED",
+      "props": [
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Chandler Bing",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -185,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Chandler Bing",
+          "side": "Under",
+          "line": 1.5,
+          "odds": 140,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Ace Glass",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -169,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Ace Glass",
+          "side": "Under",
+          "line": 1.5,
+          "odds": 130,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Tyler Tanner",
+          "side": "Over",
+          "line": 3.5,
+          "odds": -149,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Tyler Tanner",
+          "side": "Under",
+          "line": 3.5,
+          "odds": 115,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Berke Buyuktuncel",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -101,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Berke Buyuktuncel",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -128,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Jordan Ross",
+          "side": "Over",
+          "line": 3.5,
+          "odds": 117,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Jordan Ross",
+          "side": "Under",
+          "line": 3.5,
+          "odds": -152,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Ace Glass",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -116,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Ace Glass",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -111,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Chandler Bing",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -106,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Chandler Bing",
+          "side": "Under",
+          "line": 11.5,
+          "odds": -122,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Berke Buyuktuncel",
+          "side": "Over",
+          "line": 8.5,
+          "odds": -108,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Berke Buyuktuncel",
+          "side": "Under",
+          "line": 8.5,
+          "odds": -120,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Tyler Tanner",
+          "side": "Over",
+          "line": 18.5,
+          "odds": -108,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Tyler Tanner",
+          "side": "Under",
+          "line": 18.5,
+          "odds": -120,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Sebastian Williams-Adams",
+          "side": "Over",
+          "line": 7.5,
+          "odds": -108,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Sebastian Williams-Adams",
+          "side": "Under",
+          "line": 7.5,
+          "odds": -120,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Jordan Ross",
+          "side": "Over",
+          "line": 7.5,
+          "odds": -130,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Jordan Ross",
+          "side": "Under",
+          "line": 7.5,
+          "odds": 100,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Jake Wilkins",
+          "side": "Over",
+          "line": 9.5,
+          "odds": -120,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Jake Wilkins",
+          "side": "Under",
+          "line": 9.5,
+          "odds": -108,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Chandler Bing",
+          "side": "Over",
+          "line": 4.5,
+          "odds": 118,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Chandler Bing",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -154,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Ace Glass",
+          "side": "Over",
+          "line": 3.5,
+          "odds": 134,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Ace Glass",
+          "side": "Under",
+          "line": 3.5,
+          "odds": -175,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Tyler Tanner",
+          "side": "Over",
+          "line": 4.5,
+          "odds": -114,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Tyler Tanner",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -114,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Berke Buyuktuncel",
+          "side": "Over",
+          "line": 6.5,
+          "odds": -118,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Berke Buyuktuncel",
+          "side": "Under",
+          "line": 6.5,
+          "odds": -110,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Sebastian Williams-Adams",
+          "side": "Over",
+          "line": 4.5,
+          "odds": -123,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Sebastian Williams-Adams",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -104,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Jake Wilkins",
+          "side": "Over",
+          "line": 4.5,
+          "odds": -120,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Jake Wilkins",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -108,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Jordan Ross",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -139,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Jordan Ross",
+          "side": "Under",
+          "line": 2.5,
+          "odds": 107,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Chandler Bing",
+          "side": "Over",
+          "line": 0.5,
+          "odds": -167,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Chandler Bing",
+          "side": "Under",
+          "line": 0.5,
+          "odds": 127,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Ace Glass",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -105,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Ace Glass",
+          "side": "Under",
+          "line": 2.5,
+          "odds": -123,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Tyler Tanner",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 112,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Tyler Tanner",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -145,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Jake Wilkins",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 128,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Jake Wilkins",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -167,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Jordan Ross",
+          "side": "Over",
+          "line": 0.5,
+          "odds": 112,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Jordan Ross",
+          "side": "Under",
+          "line": 0.5,
+          "odds": -145,
+          "last_update": "2026-12-07T00:06:35Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Ace Glass",
+          "side": "Over",
+          "line": 14.5,
+          "odds": 102,
+          "last_update": "2026-12-07T00:06:14Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Ace Glass",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -130,
+          "last_update": "2026-12-07T00:06:14Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Chandler Bing",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -106,
+          "last_update": "2026-12-07T00:06:14Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Chandler Bing",
+          "side": "Under",
+          "line": 11.5,
+          "odds": -120,
+          "last_update": "2026-12-07T00:06:14Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Tyler Tanner",
+          "side": "Over",
+          "line": 19.5,
+          "odds": 102,
+          "last_update": "2026-12-07T00:06:14Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Tyler Tanner",
+          "side": "Under",
+          "line": 19.5,
+          "odds": -130,
+          "last_update": "2026-12-07T00:06:14Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Michael Cooper",
+          "side": "Over",
+          "line": 17.5,
+          "odds": -120,
+          "last_update": "2026-12-07T00:06:14Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Michael Cooper",
+          "side": "Under",
+          "line": 17.5,
+          "odds": -106,
+          "last_update": "2026-12-07T00:06:14Z"
+        }
+      ],
+      "quota": {
+        "charged": 4,
+        "remaining_before": 218,
+        "remaining_after": 214
+      },
+      "coverage": {
+        "quotes": 56,
+        "unique_players": 8,
+        "quotes_by_bookmaker": {
+          "betonlineag": 48,
+          "fanduel": 8
+        },
+        "quotes_by_market": {
+          "player_assists": 10,
+          "player_points": 22,
+          "player_rebounds": 14,
+          "player_threes": 10
+        },
+        "requested_books_with_no_returned_quotes": [
+          "draftkings",
+          "fanatics",
+          "williamhill_us"
+        ]
+      }
     }
   ]
 }
