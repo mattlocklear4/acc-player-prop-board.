@@ -115,6 +115,32 @@ function addConsensus(rows,modelRows){
 function consensusEligible(r,side,mode='three'){
   return mode==='all'||(r.consensus?.[side]?.complete===true&&r.consensus[side].count===3);
 }
+// Historical comparison follows the selected quote side, not a fixed over.
+function profileSide(g,r,requested){
+  if(requested==='over'||requested==='under')return requested;
+  if(g?.best?.side==='over'||g?.best?.side==='under')return g.best.side;
+  if(r?.bestSide==='over'||r?.bestSide==='under')return r.bestSide;
+  return 'over';
+}
+function historicalOutcome(value,line,side){
+  const v=number(value),l=number(line);
+  if(v===null||l===null)return null;
+  if(v===l)return 'push';
+  return (side==='under'?v<l:v>l)?'hit':'miss';
+}
+function historicalHitRates(logs,key,line,side){
+  const counts={n:0,over:0,under:0,push:0,hits:0};
+  for(const x of logs){
+    const outcome=historicalOutcome(x[key],line,side);
+    if(outcome===null)continue;
+    counts.n++;
+    if(outcome==='push')counts.push++;
+    else if(number(x[key])>number(line))counts.over++;
+    else counts.under++;
+    if(outcome==='hit')counts.hits++;
+  }
+  return counts;
+}
 function groupRows(rows,eligible=()=>true){
   const groups=new Map();
   for(const r of rows){
@@ -166,7 +192,7 @@ const MODEL_VIEWS=['v12','v11','v10','control','adjusted'];
 function normalizeProjectionView(value){return MODEL_VIEWS.includes(value)?value:'v12';}
 function readProjectionView(storage){try{return normalizeProjectionView(storage?.getItem(MODEL_PREF));}catch(_e){return 'v12';}}
 function writeProjectionView(storage,value){const view=normalizeProjectionView(value);try{storage?.setItem(MODEL_PREF,view);}catch(_e){}return view;}
-const api={readProjectionView,writeProjectionView,normalizeProjectionView,latestSnapshots,quoteFresh,quotePregame,quoteEligible,evaluate,probabilities,negativeBinomialCdf,experimentalBoard,groupRows,projectionValue,projectionProfileContext,addConsensus,consensusEligible};
+const api={readProjectionView,writeProjectionView,normalizeProjectionView,latestSnapshots,quoteFresh,quotePregame,quoteEligible,evaluate,probabilities,negativeBinomialCdf,experimentalBoard,groupRows,projectionValue,projectionProfileContext,addConsensus,consensusEligible,profileSide,historicalOutcome,historicalHitRates};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 root.ACCPregameEdges=api;
 if(!root.document)return;
@@ -300,7 +326,8 @@ profileStyle.textContent=`
 #edgePlayerProfile .edge-profile-bar{min-width:34px;max-width:72px;flex:1;text-align:center;font-size:11px;color:#a9bed8}
 #edgePlayerProfile .edge-profile-bar>div{height:100px;display:flex;align-items:flex-end;position:relative}
 #edgePlayerProfile .edge-profile-bar i{width:100%;display:block;background:#4c85be;border-radius:3px 3px 0 0}
-#edgePlayerProfile .edge-profile-bar .edge-profile-over{background:#62ad9b}
+#edgePlayerProfile .edge-profile-bar .edge-profile-hit-bar{background:#62ad9b}
+#edgePlayerProfile .edge-profile-bar .edge-profile-push-bar{background:#a3a9b4}
 #edgePlayerProfile .edge-profile-bar .edge-profile-threshold{position:absolute;left:0;right:0;border-top:1px dashed #e4e9f2;z-index:1}
 #edgePlayerProfile .edge-profile-bar strong{display:block;color:#e8effb;margin-bottom:3px}
 #edgePlayerProfile .edge-profile-bar small{display:block;padding:5px 0}
@@ -314,7 +341,7 @@ const fieldTitle={points:'Points',reb:'Rebounds',assists:'Assists',three_pm:'Mad
 const meanLog=(logs,k)=>{const a=logs.map(x=>number(x[k])).filter(x=>x!==null);return a.length?a.reduce((a,b)=>a+b,0)/a.length:null};
 const plain=x=>number(x)===null?'—':String(number(x));
 const shooting=(x,m,a)=>number(x[m])===null||number(x[a])===null?'—':plain(x[m])+'–'+plain(x[a]);
-function renderProfile(g,p,choice=0){
+function renderProfile(g,p,choice=0,requestedSide){
   const body=$('edgeProfileBody');
   if(!p){body.innerHTML='<p class="note">The exact player projection could not be matched. No game log shown.</p>';return;}
   const logs=Array.isArray(p.CurrentSeasonLog)?p.CurrentSeasonLog.slice().sort((a,b)=>String(b.date).localeCompare(String(a.date))):null;
@@ -323,6 +350,7 @@ function renderProfile(g,p,choice=0){
   const k=marketField[g.market];
   const alternatives=Object.values(g.books||{}).flat().sort((a,b)=>a.book.localeCompare(b.book)||a.line-b.line);
   const r=alternatives[choice]||alternatives[0];
+  const side=profileSide(g,r,requestedSide),sideLabel=side==='under'?'Under':'Over';
   let html='<p class="note">'+esc(p.ModelVersion||'')+' · '+esc(p.CurrentGP)+' games used · CBBD '+esc(p.CBBDGP??'—')+' / ESPN '+esc(p.ESPNGP??'—')+' · Last game '+esc(p.LatestGameDate??'—')+'</p>';
   if(p.MinutesNormalizationStatus==='normalized')html+='<p class="note">Rotation normalization: '+esc(fmt(number(p.RawMinutes)))+' → '+esc(fmt(number(p.Minutes)))+' MIN · Team before adjustment '+esc(fmt(number(p.RawTeamMinutes)))+' → 200.0 MIN</p>';
   if(p.DataCoverageWarning)html+='<p class="note edge-profile-warn">'+esc(p.DataCoverageWarning)+'</p>';
@@ -365,13 +393,14 @@ function renderProfile(g,p,choice=0){
   }
   if(r&&k){
     const usable=logs.filter(x=>number(x[k])!==null);
-    const counts=a=>({n:a.length,over:a.filter(x=>number(x[k])>r.line).length,under:a.filter(x=>number(x[k])<r.line).length,push:a.filter(x=>number(x[k])===r.line).length});
-    const summary=a=>{const c=counts(a);return c.n?c.over+'/'+c.n+' over · '+c.under+'/'+c.n+' under'+(c.push?' · '+c.push+' push':''):'No results'};
-    html+='<div class="edge-profile-line"><label>Compare with saved '+esc(fieldTitle[k])+' line<select id="edgeProfileLine">'+alternatives.map((q,i)=>'<option value="'+i+'" '+(q===r?'selected':'')+'>'+esc((names[q.book]||q.book)+' '+q.line+' · O '+odds(q.over)+' / U '+odds(q.under))+'</option>').join('')+'</select></label><p class="note">Historical comparison only — not the modeled probability.</p></div>';
-    const all=counts(usable),last=counts(logs.slice(0,5).filter(x=>number(x[k])!==null));
-    html+='<div class="edge-profile-hit"><div><small>Season</small><b>'+esc(all.n?(100*all.over/all.n).toFixed(0)+'% over':'—')+'</b><small>'+esc(summary(usable))+'</small></div><div><small>Last 5 games</small><b>'+esc(last.n?(100*last.over/last.n).toFixed(0)+'% over':'—')+'</b><small>'+esc(summary(logs.slice(0,5).filter(x=>number(x[k])!==null)))+'</small></div><div><small>Current model</small><b>'+esc(fmt(g.projection))+'</b><small>Fair O '+esc(odds(r.fairOver))+' · Fair U '+esc(odds(r.fairUnder))+'</small></div></div>';
+    const counts=a=>historicalHitRates(a,k,r.line,side);
+    const summary=a=>{const c=counts(a);return c.n?c.hits+'/'+c.n+' '+side+' · '+(c.n-c.hits-c.push)+' misses'+(c.push?' · '+c.push+' push':''):'No results'};
+    html+='<div class="edge-profile-line"><label>Compare with saved '+esc(fieldTitle[k])+' line<select id="edgeProfileLine">'+alternatives.map((q,i)=>'<option value="'+i+'" '+(q===r?'selected':'')+'>'+esc((names[q.book]||q.book)+' '+q.line+' · O '+odds(q.over)+' / U '+odds(q.under))+'</option>').join('')+'</select></label><label>Evaluate side<select id="edgeProfileSide"><option value="over" '+(side==='over'?'selected':'')+'>Over</option><option value="under" '+(side==='under'?'selected':'')+'>Under</option></select></label><p class="note">Historical comparison only — not the modeled probability.</p></div>';
+    const all=counts(usable),last=counts(logs.slice(0,5));
+    const hitLabel=c=>c.n?(100*c.hits/c.n).toFixed(0)+'% '+side:'—';
+    html+='<div class="edge-profile-hit"><div><small>Season · '+sideLabel+'</small><b>'+esc(hitLabel(all))+'</b><small>'+esc(summary(usable))+'</small></div><div><small>Last 5 games · '+sideLabel+'</small><b>'+esc(hitLabel(last))+'</b><small>'+esc(summary(logs.slice(0,5)))+'</small></div><div><small>Current model</small><b>'+esc(fmt(g.projection))+'</b><small>Fair O '+esc(odds(r.fairOver))+' · Fair U '+esc(odds(r.fairUnder))+'</small></div></div>';
     const max=Math.max(1,r.line,...usable.map(x=>number(x[k])))*1.12;
-    html+='<h3>'+esc(fieldTitle[k])+' by game · line '+esc(r.line)+'</h3><div class="edge-profile-chart" role="img" aria-label="'+esc('Game-by-game '+fieldTitle[k]+', dashed line '+r.line)+'">'+usable.slice().reverse().map(x=>{const v=number(x[k]);return '<div class="edge-profile-bar" title="'+esc(x.date+' '+x.opponent+': '+v)+'"><strong>'+esc(v)+'</strong><div><i class="'+(v>r.line?'edge-profile-over':'')+'" style="height:'+(100*v/max)+'%"></i><span class="edge-profile-threshold" style="bottom:'+(100*r.line/max)+'%"></span></div><small>'+esc(String(x.date).slice(5))+'</small></div>'}).join('')+'</div><p class="note">Dashed line: selected sportsbook threshold. Bars are chronological; teal indicates a result above that line.</p>';
+    html+='<h3>'+esc(fieldTitle[k])+' by game · '+sideLabel+' '+esc(r.line)+'</h3><div class="edge-profile-chart" role="img" aria-label="'+esc('Game-by-game '+fieldTitle[k]+', '+sideLabel+' '+r.line+', green bars are hits')+'">'+usable.slice().reverse().map(x=>{const v=number(x[k]),outcome=historicalOutcome(v,r.line,side);return '<div class="edge-profile-bar" title="'+esc(x.date+' '+x.opponent+': '+v+' · '+outcome)+'"><strong>'+esc(v)+'</strong><div><i class="'+(outcome==='hit'?'edge-profile-hit-bar':outcome==='push'?'edge-profile-push-bar':'')+'" style="height:'+Math.max(0,100*v/max)+'%;min-height:3px"></i><span class="edge-profile-threshold" style="bottom:'+(100*r.line/max)+'%"></span></div><small>'+esc(String(x.date).slice(5))+'</small></div>'}).join('')+'</div><p class="note">Dashed line: selected sportsbook threshold. Bars are chronological. Green = '+sideLabel+' hit, blue = miss, gray = push.</p>';
   }
   html+='<h3>Current-season game log</h3><div class="edge-profile-summary"><table><thead><tr><th>Date</th><th>Opponent</th><th>H/A</th><th>Start</th>'+profileFields.map(([f,l])=>'<th'+(f===k?' class="edge-profile-highlight"':'')+'>'+l+'</th>').join('')+'<th>FG</th><th>3PT</th><th>FT</th><th>OREB</th><th>DREB</th><th>STL</th><th>BLK</th><th>TO</th><th>PF</th><th>Source</th></tr></thead><tbody>';
   const yn=x=>/^(true|1|yes)$/i.test(String(x))?'Yes':/^(false|0|no)$/i.test(String(x))?'No':'—';
@@ -397,7 +426,8 @@ function renderProfile(g,p,choice=0){
   }
   $('manualAvailSave')?.addEventListener('click',()=>changeAvailability(false));
   $('manualAvailClear')?.addEventListener('click',()=>changeAvailability(true));
-  $('edgeProfileLine')?.addEventListener('change',e=>{const pos=profile.scrollTop;renderProfile(g,p,Number(e.target.value));profile.scrollTop=pos;$('edgeProfileLine')?.focus({preventScroll:true})});
+  $('edgeProfileLine')?.addEventListener('change',e=>{const pos=profile.scrollTop;renderProfile(g,p,Number(e.target.value),side);profile.scrollTop=pos;$('edgeProfileLine')?.focus({preventScroll:true})});
+  $('edgeProfileSide')?.addEventListener('change',e=>{const pos=profile.scrollTop;renderProfile(g,p,choice,e.target.value);profile.scrollTop=pos;$('edgeProfileSide')?.focus({preventScroll:true})});
 }
 function openProfile(g,button){
   if(!g)return;

@@ -114,3 +114,19 @@ for(const alternative of [{...combined,over:-115},{...combined,book:'draftkings'
 }
 [marked]=addConsensus([cr],{V4:[control],V11:[],V12:[cr]});assert.equal(marked.consensus.over.complete,false);assert.equal(marked.consensus.over.average,null);assert.equal(consensusEligible(marked,'over'),false);
 console.log('Exact quote consensus and ROI aggregation tests passed');
+
+// Player cards follow the actual edge side and allow switching for historical research.
+const {profileSide,historicalOutcome,historicalHitRates}=require('../pregame-edges.js');
+assert.equal(profileSide({best:{side:'under'}},{bestSide:'over'}),'under');
+assert.equal(profileSide({best:{side:'under'}},{bestSide:'under'},'over'),'over');
+assert.equal(profileSide({}, {bestSide:'under'}),'under');
+assert.equal(historicalOutcome(0,13.5,'under'),'hit');
+assert.equal(historicalOutcome(15,13.5,'under'),'miss');
+assert.equal(historicalOutcome(15,13.5,'over'),'hit');
+assert.equal(historicalOutcome(13,13,'under'),'push');
+assert.equal(historicalOutcome(null,13.5,'under'),null);
+const hist=[3,15,17,3,7,11,25,11,4].map(points=>({points}));
+assert.deepEqual(historicalHitRates(hist,'points',13.5,'under'),{n:9,over:3,under:6,push:0,hits:6});
+assert.equal(historicalHitRates(hist.slice(-5),'points',13.5,'under').hits,4);
+assert.equal(historicalHitRates(hist,'points',13.5,'over').hits,3);
+console.log('Side-aware player card and historical hit rate tests passed');
