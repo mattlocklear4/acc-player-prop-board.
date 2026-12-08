@@ -101,3 +101,16 @@ assert.equal(readProjectionView({getItem(){throw Error('storage blocked')}}),'v1
 assert.equal(writeProjectionView({setItem(){throw Error('storage blocked')}},'v11'),'v11');
 assert.equal(readProjectionView(undefined),'v12');
 console.log('Default V12 and saved model preference tests passed');
+
+// Consensus must match an identical quote side, price, book and capture.
+const {addConsensus,consensusEligible}=require('../pregame-edges.js');
+const cr={...row,roiOver:24,roiUnder:-30};
+const control={...cr,roiOver:30};const combined={...cr,roiOver:18};
+let [marked]=addConsensus([cr],{V4:[control],V11:[combined],V12:[cr]});
+assert.equal(marked.consensus.over.count,3);assert.equal(marked.consensus.over.average,24);assert.equal(marked.consensus.over.minimum,18);
+assert.equal(consensusEligible(marked,'over'),true);assert.equal(consensusEligible(marked,'under'),false);assert.equal(consensusEligible(marked,'under','all'),true);
+for(const alternative of [{...combined,over:-115},{...combined,book:'draftkings'},{...combined,line:15.5},{...combined,snapshotUtc:'2026-11-23T18:51:00Z'},{...combined,roiOver:0},{...combined,roiOver:-1}]){
+ [marked]=addConsensus([cr],{V4:[control],V11:[alternative],V12:[cr]});assert.equal(consensusEligible(marked,'over'),false);
+}
+[marked]=addConsensus([cr],{V4:[control],V11:[],V12:[cr]});assert.equal(marked.consensus.over.complete,false);assert.equal(marked.consensus.over.average,null);assert.equal(consensusEligible(marked,'over'),false);
+console.log('Exact quote consensus and ROI aggregation tests passed');

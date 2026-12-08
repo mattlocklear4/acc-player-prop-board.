@@ -95,6 +95,26 @@ function quoteFresh(r,side,now=Date.now()){
   return quotePregame(r,side,now)&&now-updated<=FRESH_QUOTE_MINUTES*60000&&now-saved<=FRESH_QUOTE_MINUTES*60000;
 }
 function quoteEligible(r,side,now=Date.now(),freshOnly=false){return freshOnly?quoteFresh(r,side,now):quotePregame(r,side,now);}
+// Consensus is quote-side specific and independent of the selected display model.
+function consensusKey(r,side){
+  return JSON.stringify([r.gameId||r.game,r.team,r.athleteId||norm(r.player),norm(r.player),r.market,r.book,r.line,side,r[side],r.snapshotUtc,r.projectionUtc,side==='over'?r.quoteUpdatedOver:r.quoteUpdatedUnder]);
+}
+function addConsensus(rows,modelRows){
+  const versions=['V4','V11','V12'];
+  const maps=versions.map(v=>new Map((modelRows[v]||[]).flatMap(r=>['over','under'].filter(s=>r[s]!=null).map(s=>[consensusKey(r,s),s==='over'?r.roiOver:r.roiUnder]))));
+  return rows.map(r=>{
+    const consensus={};
+    for(const side of ['over','under']){
+      const values=maps.map(m=>m.get(consensusKey(r,side)));
+      const complete=values.every(Number.isFinite);
+      consensus[side]={rois:Object.fromEntries(versions.map((v,i)=>[v,Number.isFinite(values[i])?values[i]:null])),count:values.filter(v=>Number.isFinite(v)&&v>0).length,complete,average:complete?values.reduce((a,b)=>a+b,0)/3:null,minimum:complete?Math.min(...values):null};
+    }
+    return {...r,consensus};
+  });
+}
+function consensusEligible(r,side,mode='three'){
+  return mode==='all'||(r.consensus?.[side]?.complete===true&&r.consensus[side].count===3);
+}
 function groupRows(rows,eligible=()=>true){
   const groups=new Map();
   for(const r of rows){
@@ -105,7 +125,7 @@ function groupRows(rows,eligible=()=>true){
     g.books[r.book].push(r);
     for(const side of ['over','under']){
       const roi=side==='over'?r.roiOver:r.roiUnder;
-      if(eligible(r,side)&&roi!==null&&roi!==undefined&&Number.isFinite(roi)&&(!g.best||roi>g.best.roi))g.best={book:r.book,side,roi,line:r.line,odds:r[side]};
+      if(eligible(r,side)&&roi!==null&&roi!==undefined&&Number.isFinite(roi)&&(!g.best||roi>g.best.roi))g.best={book:r.book,side,roi,line:r.line,odds:r[side],consensus:r.consensus?.[side]};
     }
   }
   return [...groups.values()];
@@ -146,13 +166,13 @@ const MODEL_VIEWS=['v12','v11','v10','control','adjusted'];
 function normalizeProjectionView(value){return MODEL_VIEWS.includes(value)?value:'v12';}
 function readProjectionView(storage){try{return normalizeProjectionView(storage?.getItem(MODEL_PREF));}catch(_e){return 'v12';}}
 function writeProjectionView(storage,value){const view=normalizeProjectionView(value);try{storage?.setItem(MODEL_PREF,view);}catch(_e){}return view;}
-const api={readProjectionView,writeProjectionView,normalizeProjectionView,latestSnapshots,quoteFresh,quotePregame,quoteEligible,evaluate,probabilities,negativeBinomialCdf,experimentalBoard,groupRows,projectionValue,projectionProfileContext};
+const api={readProjectionView,writeProjectionView,normalizeProjectionView,latestSnapshots,quoteFresh,quotePregame,quoteEligible,evaluate,probabilities,negativeBinomialCdf,experimentalBoard,groupRows,projectionValue,projectionProfileContext,addConsensus,consensusEligible};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 root.ACCPregameEdges=api;
 if(!root.document)return;
 const doc=root.document;
 const host=doc.getElementById('sportsbookResults')||doc.getElementById('dailyResults');if(!host)return;
-const section=doc.createElement('section');section.id='pregameEdges';section.innerHTML='<div class="edge-toolbar"><label>Market<select id="edgeMarket"><option value="">All markets</option><option>Points</option><option>Rebounds</option><option>Assists</option><option value="Threes">Made threes</option></select></label><label>Game<select id="edgeGame"><option value="">All games</option></select></label><div class="edge-book-filter"><span class="edge-book-label" id="edgeBookLabel">Book</span><details id="edgeBook"><summary aria-labelledby="edgeBookLabel edgeBookText"><span id="edgeBookText">All books</span></summary><div class="edge-book-menu"><div class="edge-book-actions"><button type="button" id="edgeBookAll">Select all</button><button type="button" id="edgeBookNone">Clear</button></div><div id="edgeBookChoices" role="group" aria-labelledby="edgeBookLabel"></div><button type="button" id="edgeBookDone">Done</button></div></details></div><label>Projection view<select id="edgeAvailability"><option value="adjusted">Availability-adjusted (where available)</option><option value="control">V4 control</option><option value="v10">V10 · Player distributions (research)</option><option value="v11">V11 · Combined model (research)</option><option value="v12" selected>V12 · Active-player minutes (research)</option></select></label><label>Sort<select id="edgeSort"><option value="roi">Highest ROI</option><option value="time">Tipoff time</option><option value="player">Player A–Z</option><option value="projection">Projection</option></select></label><label class="edge-search">Search<input id="edgeSearch" type="search" placeholder="Player or team"></label><label class="check edge-check"><input type="checkbox" id="edgePositive">Positive ROI only</label><label class="check edge-check" title="Limit to pregame quotes captured and updated within 60 minutes"><input type="checkbox" id="edgeFreshOnly">Updated within 60 min</label><button id="edgeReload" class="secondary" type="button">Refresh board</button></div><p id="edgeStatus" class="note" role="status">Loading saved odds…</p><div id="edgeCoverage" class="note"></div><div id="edgeTable" class="edge-scroll" tabindex="0" aria-label="Scrollable sportsbook odds comparison"></div><div id="edgeMissing"></div><details class="edge-method"><summary>Pricing methodology</summary><p class="note">Experimental research estimates, not validated win probabilities. Default view: V12 active-player minutes, conditional on appearing. Model selection is saved in this browser. V4 control pricing: points normal SD 5.5, rebounds, assists and threes Poisson. V10 uses the same V6 averages with shrunk player-specific count variance (negative binomial or Poisson), conditional on playing; small samples use priors. V11 combines V9 rotations, V6 production, V8 matchup adjustments and V10 count pricing; unavailable inputs are excluded, zero-minute players are not priced. V12 keeps those safeguards and separates active-player minutes from the expected team rotation. ROI is expected profit per $1 staked. Only timestamp-verified pregame quotes and matched projections are priced; saved odds are not live. Saved ROI is calculated from the displayed price, not a live sportsbook quote. Each quote shows its last collection time; older quotes may still be available but should be verified. The optional 60-minute filter requires both the provider update and capture to be recent. Started games retain historical ROI but are excluded from best-edge and positive-ROI rankings. Historical CLV requirements are unchanged. Refresh board reloads existing files, not the paid odds API.</p></details>';
+const section=doc.createElement('section');section.id='pregameEdges';section.innerHTML='<div class="edge-toolbar"><label>Market<select id="edgeMarket"><option value="">All markets</option><option>Points</option><option>Rebounds</option><option>Assists</option><option value="Threes">Made threes</option></select></label><label>Game<select id="edgeGame"><option value="">All games</option></select></label><div class="edge-book-filter"><span class="edge-book-label" id="edgeBookLabel">Book</span><details id="edgeBook"><summary aria-labelledby="edgeBookLabel edgeBookText"><span id="edgeBookText">All books</span></summary><div class="edge-book-menu"><div class="edge-book-actions"><button type="button" id="edgeBookAll">Select all</button><button type="button" id="edgeBookNone">Clear</button></div><div id="edgeBookChoices" role="group" aria-labelledby="edgeBookLabel"></div><button type="button" id="edgeBookDone">Done</button></div></details></div><label>Projection view<select id="edgeAvailability"><option value="adjusted">Availability-adjusted (where available)</option><option value="control">V4 control</option><option value="v10">V10 · Player distributions (research)</option><option value="v11">V11 · Combined model (research)</option><option value="v12" selected>V12 · Active-player minutes (research)</option></select></label><label>Model agreement<select id="edgeConsensus"><option value="three" selected>3/3 consensus only</option><option value="all">All model edges</option></select></label><label>Sort<select id="edgeSort"><option value="roi">Highest ROI</option><option value="time">Tipoff time</option><option value="player">Player A–Z</option><option value="projection">Projection</option></select></label><label class="edge-search">Search<input id="edgeSearch" type="search" placeholder="Player or team"></label><label class="check edge-check"><input type="checkbox" id="edgePositive">Positive ROI only</label><label class="check edge-check" title="Limit to pregame quotes captured and updated within 60 minutes"><input type="checkbox" id="edgeFreshOnly">Updated within 60 min</label><button id="edgeReload" class="secondary" type="button">Refresh board</button></div><p id="edgeStatus" class="note" role="status">Loading saved odds…</p><div id="edgeCoverage" class="note"></div><div id="edgeTable" class="edge-scroll" tabindex="0" aria-label="Scrollable sportsbook odds comparison"></div><div id="edgeMissing"></div><details class="edge-method"><summary>Pricing methodology</summary><p class="note">Experimental research estimates, not validated win probabilities. Default: V4/V11/V12 consensus only, all three positive on the identical saved book, side, line and odds. V12 is the default individual projection and ROI ranking; average and minimum model ROI are descriptive only, not a validated ensemble. Select All model edges to see non-consensus quotes. V12 active-player minutes are conditional on appearing. Model selection is saved in this browser. V4 control pricing: points normal SD 5.5, rebounds, assists and threes Poisson. V10 uses the same V6 averages with shrunk player-specific count variance (negative binomial or Poisson), conditional on playing; small samples use priors. V11 combines V9 rotations, V6 production, V8 matchup adjustments and V10 count pricing; unavailable inputs are excluded, zero-minute players are not priced. V12 keeps those safeguards and separates active-player minutes from the expected team rotation. ROI is expected profit per $1 staked. Only timestamp-verified pregame quotes and matched projections are priced; saved odds are not live. Saved ROI is calculated from the displayed price, not a live sportsbook quote. Each quote shows its last collection time; older quotes may still be available but should be verified. The optional 60-minute filter requires both the provider update and capture to be recent. Started games retain historical ROI but are excluded from best-edge and positive-ROI rankings. Historical CLV requirements are unchanged. Refresh board reloads existing files, not the paid odds API.</p></details>';
 if(host.id==='sportsbookResults')host.appendChild(section);else host.parentNode.insertBefore(section,host.nextSibling);
 const bookStyle=doc.createElement('style');
 bookStyle.textContent=`
@@ -211,20 +231,23 @@ function render(){
   const market=$('edgeMarket').value,game=$('edgeGame').value,positive=$('edgePositive').checked,search=$('edgeSearch').value.trim().toLowerCase(),sort=$('edgeSort').value;
   const books=visibleBooks();
   const rows=current.rows.filter(r=>books.includes(r.book)&&(!market||r.market===market)&&(!game||(r.gameId||r.game)===game)&&(!search||[r.player,r.team,r.game].some(x=>String(x||'').toLowerCase().includes(search))));
-  const now=Date.now(),freshOnly=$('edgeFreshOnly').checked,fresh=(r,side)=>quoteFresh(r,side,now),eligible=(r,side)=>quoteEligible(r,side,now,freshOnly);
-  const displayed=freshOnly?rows.filter(r=>['over','under'].some(side=>fresh(r,side))):rows;
-  const grouped=groupRows(displayed,eligible).filter(g=>!positive||g.best?.roi>0);
+  const now=Date.now(),freshOnly=$('edgeFreshOnly').checked,mode=$('edgeConsensus').value,fresh=(r,side)=>quoteFresh(r,side,now),eligible=(r,side)=>quoteEligible(r,side,now,freshOnly)&&consensusEligible(r,side,mode);
+  const displayed=rows.filter(r=>mode==='three'?['over','under'].some(side=>eligible(r,side)):!freshOnly||['over','under'].some(side=>fresh(r,side)));
+  const grouped=groupRows(displayed,eligible).filter(g=>(mode!=='three'||g.best)&&(!positive||g.best?.roi>0));
   const older=rows.reduce((n,r)=>n+['over','under'].filter(side=>quotePregame(r,side,now)&&!fresh(r,side)).length,0);
   profileRows=grouped;
   const cmp=(a,b)=>sort==='time'?(time(a.tipoffUtc)||0)-(time(b.tipoffUtc)||0)||a.player.localeCompare(b.player):sort==='player'?a.player.localeCompare(b.player):sort==='projection'?b.projection-a.projection:(b.best?.roi??-Infinity)-(a.best?.roi??-Infinity);
-  $('edgeStatus').textContent=(showV12?'V12 active-player minutes · ':showV11?'V11 combined research pricing · ':showV10?'V10 research pricing · ':showAvailability?'Availability-adjusted V4 · ':'V4 control · ')+(meta.date||'')+' · Latest odds saved '+(meta.oddsAt?new Date(meta.oddsAt).toLocaleString():'—')+' · Projections '+(meta.projectionAt?new Date(meta.projectionAt).toLocaleString():'—')+' · '+grouped.length+' player/market rows · '+current.rows.length+' matched book lines · '+books.length+' of '+requested.length+' books shown'+(older?' · '+older+' pregame quote sides older than 60 min'+(freshOnly?' (filtered)':' (verify prices)'):'')+' · Started games excluded from best ROI';
+  $('edgeStatus').textContent=(showV12?'V12 active-player minutes · ':showV11?'V11 combined research pricing · ':showV10?'V10 research pricing · ':showAvailability?'Availability-adjusted V4 · ':'V4 control · ')+(mode==='three'?'3/3 consensus only · ':'All model edges · ')+(meta.date||'')+' · Latest odds saved '+(meta.oddsAt?new Date(meta.oddsAt).toLocaleString():'—')+' · Projections '+(meta.projectionAt?new Date(meta.projectionAt).toLocaleString():'—')+' · '+grouped.length+' player/market rows · '+current.rows.length+' matched book lines · '+books.length+' of '+requested.length+' books shown'+(older?' · '+older+' pregame quote sides older than 60 min'+(freshOnly?' (filtered)':' (verify prices)'):'')+' · Started games excluded from best ROI';
   function quote(r,side){
     const value=r[side],edge=side==='over'?r.roiOver:r.roiUnder,fair=side==='over'?r.fairOver:r.fairUnder;
-    if(value==null||(freshOnly&&!fresh(r,side)))return '';
+    if(value==null||(freshOnly&&!fresh(r,side))||(mode==='three'&&!eligible(r,side)))return '';
+    const c=r.consensus?.[side];
+    const modelDetail=c?Object.entries(c.rois).map(([v,n])=>v+' '+roi(n)).join(' · '):'';
+    const consensusDetail=c&&c.complete?' · Mean '+roi(c.average)+' · Min '+roi(c.minimum):'';
     const pregame=quotePregame(r,side,now),updated=side==='over'?r.quoteUpdatedOver:r.quoteUpdatedUnder;
     const checked=time(r.snapshotUtc)!==null?new Date(r.snapshotUtc).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'}):'unknown';
     const detail=(pregame?'Checked '+checked:'Started · '+checked);
-    return '<div class="edge-quote" title="'+esc('Fair odds '+odds(fair)+' · Estimated ROI at saved price '+roi(edge)+' · Provider update '+(updated?new Date(updated).toLocaleString():'unknown')+' · Saved '+new Date(r.snapshotUtc).toLocaleString()+(pregame?' · Verify current sportsbook price':' · Historical only'))+'"><span>'+ (side==='over'?'O':'U')+esc(r.line)+' <b>'+esc(odds(value))+'</b><small class="edge-quote-time">'+esc(detail)+'</small></span><span class="edge-roi'+(pregame&&edge>0?' edge-win':!pregame?' edge-quote-historical':'')+'">'+esc(roi(edge))+'</span></div>';
+    return '<div class="edge-quote" title="'+esc('Fair odds '+odds(fair)+' · Estimated ROI at saved price '+roi(edge)+(c?' · '+c.count+'/3 positive · '+modelDetail+consensusDetail:'')+' · Provider update '+(updated?new Date(updated).toLocaleString():'unknown')+' · Saved '+new Date(r.snapshotUtc).toLocaleString()+(pregame?' · Verify current sportsbook price':' · Historical only'))+'"><span>'+ (side==='over'?'O':'U')+esc(r.line)+' <b>'+esc(odds(value))+'</b><small class="edge-quote-time">'+esc(detail)+'</small></span><span class="edge-roi'+(pregame&&edge>0?' edge-win':!pregame?' edge-quote-historical':'')+'">'+esc(roi(edge))+'</span>'+(c?'<small class="edge-quote-time">'+esc(c.count+'/3 positive · '+modelDetail)+'</small>':'')+'</div>';
   }
   let html='<table class="edge-matrix"><thead><tr><th class="edge-player">Player / game</th><th class="edge-proj">Proj</th><th class="edge-best">Best ROI</th>'+books.map(k=>'<th class="edge-bookhead">'+esc(names[k]||k)+'</th>').join('')+'</tr></thead><tbody>';
   for(const m of marketOrder){
@@ -233,7 +256,7 @@ function render(){
     html+='<tr class="edge-marketband"><th class="edge-player" scope="row">'+esc(m==='Threes'?'Made threes':m)+' <small>'+items.length+'</small></th><td colspan="'+(books.length+2)+'"></td></tr>';
     for(const g of items){
       const best=g.best,when=g.tipoffUtc?new Date(g.tipoffUtc).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'}):'';
-      html+='<tr><td class="edge-player"><button class="edge-player-link" type="button" data-profile="'+profileRows.indexOf(g)+'" title="View season game log">'+esc(g.player)+'</button>'+(g.adjustmentLabel?'<small title="'+esc(g.scenarioType==='local'?'Local preview — not archived':g.adjustmentLabel==='Manual Override'?'Direct manual playing-time adjustment':'Team minutes redistributed; not an injury designation')+'">'+esc(g.adjustmentLabel)+(g.scenarioType==='local'?' · Local':'')+'</small>':'')+((g.minutesRisk?.length&&(best?.roi>=20||g.scenarioType))?'<small class="edge-profile-warn" title="'+esc(g.minutesRisk.join(' · '))+'">⚠ Verify minutes</small>':'')+'<small>'+esc(g.team)+' · '+esc(when)+'</small><small class="edge-game-label" title="'+esc(g.game)+'">'+esc(g.game)+'</small></td><td class="edge-proj">'+esc(fmt(g.projection))+'</td><td class="edge-best">'+(best?'<strong class="'+(best.roi>0?'edge-win':'')+'">'+esc(roi(best.roi))+'</strong><small>'+esc(names[best.book]||best.book)+' · '+(best.side==='over'?'O':'U')+esc(best.line)+'</small>':'—')+'</td>';
+      html+='<tr><td class="edge-player"><button class="edge-player-link" type="button" data-profile="'+profileRows.indexOf(g)+'" title="View season game log">'+esc(g.player)+'</button>'+(g.adjustmentLabel?'<small title="'+esc(g.scenarioType==='local'?'Local preview — not archived':g.adjustmentLabel==='Manual Override'?'Direct manual playing-time adjustment':'Team minutes redistributed; not an injury designation')+'">'+esc(g.adjustmentLabel)+(g.scenarioType==='local'?' · Local':'')+'</small>':'')+((g.minutesRisk?.length&&(best?.roi>=20||g.scenarioType))?'<small class="edge-profile-warn" title="'+esc(g.minutesRisk.join(' · '))+'">⚠ Verify minutes</small>':'')+'<small>'+esc(g.team)+' · '+esc(when)+'</small><small class="edge-game-label" title="'+esc(g.game)+'">'+esc(g.game)+'</small></td><td class="edge-proj">'+esc(fmt(g.projection))+'</td><td class="edge-best">'+(best?'<strong class="'+(best.roi>0?'edge-win':'')+'">'+esc(roi(best.roi))+'</strong><small>'+esc(names[best.book]||best.book)+' · '+(best.side==='over'?'O':'U') +esc(best.line)+'</small>'+(best.consensus?.complete?'<small title="Average and minimum model ROI">'+esc('Avg '+roi(best.consensus.average)+' · Min '+roi(best.consensus.minimum))+'</small>':''):'—')+'</td>';
       for(const k of books){
         const lines=(g.books[k]||[]).slice().sort((a,b)=>a.line-b.line);
         html+='<td class="edge-bookcell">'+(lines.length?lines.map(r=>quote(r,'over')+quote(r,'under')).join(''):'<span class="edge-empty">—</span>')+'</td>';
@@ -242,7 +265,7 @@ function render(){
     }
   }
   html+='</tbody></table>';
-  $('edgeTable').innerHTML=grouped.length?html:'<p class="edge-empty-note">'+(books.length?'No matched lines for these filters. Missing quotes are never treated as zero ROI.':'Select at least one sportsbook to display the board.')+'</p>';
+  $('edgeTable').innerHTML=grouped.length?html:'<p class="edge-empty-note">'+(books.length?(mode==='three'?'No eligible 3/3 consensus edges for these filters. Switch to All model edges to review other quotes.':'No matched lines for these filters. Missing quotes are never treated as zero ROI.'):'Select at least one sportsbook to display the board.')+'</p>';
   $('edgeMissing').innerHTML='<details><summary>Coverage and matching diagnostics ('+current.diagnostics.length+')</summary><ul>'+current.diagnostics.slice(0,100).map(d=>'<li>'+esc(d.game||'')+' '+esc(d.player||'')+': '+esc(d.reason)+'</li>').join('')+'</ul></details>';
 }
 // Read-only player drilldown using exactly the games embedded in the projection.
@@ -421,7 +444,9 @@ async function load(){try{const b=await fetch('data/daily_board.json?edge='+Date
     const version=showV12?ACTIVE_VERSION:showV11?COMBINED_VERSION:DISTRIBUTION_VERSION;
     for(const g of rawBoard.games||[])for(const t of g.teams||[]){const missing=(t.players||[]).filter(p=>!p.ExperimentalModels?.[version]).length;if(missing)current.diagnostics.push({game:g.away_team+' at '+g.home_team,reason:missing+' '+t.team+' player projections unavailable for '+projectionView.toUpperCase()+'; select another model to review them.'});}
   }
-  for(const snap of snapshots){const result=evaluate(board,snap);current.rows.push(...result.rows);current.diagnostics.push(...result.diagnostics);}
+  const consensusBoards={V4:rawBoard,V11:experimentalBoard(rawBoard,COMBINED_VERSION),V12:experimentalBoard(rawBoard,ACTIVE_VERSION)};
+  const withConsensus=(rows,snap)=>addConsensus(rows,Object.fromEntries(Object.entries(consensusBoards).map(([v,b])=>[v,evaluate(b,snap).rows])));
+  for(const snap of snapshots){const result=evaluate(board,snap);current.rows.push(...withConsensus(result.rows,snap));current.diagnostics.push(...result.diagnostics);}
   current.rows.sort((a,b)=>b.bestRoi-a.bestRoi);
   // Optional separately archived pregame refreshes; never rewrite the immutable morning snapshot.
   if(board.date_eastern==='2026-11-23'){
@@ -433,7 +458,7 @@ async function load(){try{const b=await fetch('data/daily_board.json?edge='+Date
         if(match&&fresh.home_team===match.home_team&&fresh.away_team===match.away_team&&fresh.commence_time===board.games.find(g=>g.game_id===match.schedule_game_id)?.tipoff_utc?.replace('+00:00','Z')){
           const supplemental={date_eastern:board.date_eastern,generated_at_utc:fresh.generated_at_utc,snapshot_date_eastern:board.date_eastern,events:[{...match,props:fresh.props||[]}]};
           const extra=evaluate(board,supplemental);
-          current.rows.push(...extra.rows);
+          current.rows.push(...withConsensus(extra.rows,supplemental));
           current.diagnostics.push(...extra.diagnostics);
           current.rows.sort((a,b)=>b.bestRoi-a.bestRoi);
         }else current.diagnostics.push({game:'North Carolina / Monmouth',reason:'Refresh event identity or tipoff mismatch; ignored'});
@@ -449,7 +474,7 @@ async function load(){try{const b=await fetch('data/daily_board.json?edge='+Date
   updateBookChoices();
   optionList('edgeGame',[...new Map(current.rows.map(r=>[r.gameId||r.game,r.game])).entries()],'All games');render();
 }catch(e){current={rows:[],diagnostics:[]};$('edgeTable').innerHTML='';$('edgeCoverage').textContent='';$('edgeMissing').innerHTML='';$('edgeStatus').textContent=e.message+'; no edges shown.';}}
-for(const id of ['edgeMarket','edgeGame','edgeSort','edgePositive','edgeFreshOnly'])$(id).addEventListener('change',render);
+for(const id of ['edgeMarket','edgeGame','edgeSort','edgePositive','edgeFreshOnly','edgeConsensus'])$(id).addEventListener('change',render);
 $('edgeBookChoices').addEventListener('change',e=>{
   if(e.target.type!=='checkbox')return;
   if(selectedBooks===null)selectedBooks=new Set(requested);
