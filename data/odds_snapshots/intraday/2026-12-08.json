@@ -2457,6 +2457,825 @@
           "williamhill_us"
         ]
       }
+    },
+    {
+      "event_id": "6414ac25384cf8d91a640b09129909b0",
+      "schedule_game_id": "espn_event_401920431",
+      "home_team": "Virginia Cavaliers",
+      "away_team": "Bethune-Cookman Wildcats",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "schedule_home_team": "Virginia Cavaliers",
+      "schedule_away_team": "Bethune-Cookman Wildcats",
+      "identity_verified": true,
+      "phase": "opening",
+      "generated_at_utc": "2026-12-08T21:35:15.967046+00:00",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "props": [],
+      "quota": {
+        "charged": 0,
+        "remaining_before": 199,
+        "remaining_after": 199
+      },
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      }
+    },
+    {
+      "event_id": "4e475e12e1a95b7aed5efff65df03cb7",
+      "schedule_game_id": "espn_event_401909733",
+      "home_team": "Wake Forest Demon Deacons",
+      "away_team": "Hampton Pirates",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "schedule_home_team": "Wake Forest Demon Deacons",
+      "schedule_away_team": "Hampton Pirates",
+      "identity_verified": true,
+      "phase": "opening",
+      "generated_at_utc": "2026-12-08T21:35:19.048145+00:00",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "props": [],
+      "quota": {
+        "charged": 0,
+        "remaining_before": 199,
+        "remaining_after": 199
+      },
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      }
+    },
+    {
+      "event_id": "b32a1e870eec103dd44f9175e1220aac",
+      "schedule_game_id": "espn_event_401909721",
+      "home_team": "Syracuse Orange",
+      "away_team": "Colgate Raiders",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "schedule_home_team": "Syracuse Orange",
+      "schedule_away_team": "Colgate Raiders",
+      "identity_verified": true,
+      "phase": "opening",
+      "generated_at_utc": "2026-12-08T21:35:22.147690+00:00",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "props": [],
+      "quota": {
+        "charged": 0,
+        "remaining_before": 199,
+        "remaining_after": 199
+      },
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      }
+    },
+    {
+      "event_id": "6bbde29b6237d6087ba580226cd86a52",
+      "schedule_game_id": "espn_event_401906786",
+      "home_team": "Duke Blue Devils",
+      "away_team": "Georgia Bulldogs",
+      "tipoff_utc": "2026-12-09T02:00:00+00:00",
+      "schedule_home_team": "Duke Blue Devils",
+      "schedule_away_team": "Georgia Bulldogs",
+      "identity_verified": true,
+      "phase": "refresh",
+      "generated_at_utc": "2026-12-08T21:35:25.225623+00:00",
+      "status": "ODDS_RETRIEVED",
+      "props": [
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Cayden Boozer",
+          "side": "Over",
+          "line": 4.5,
+          "odds": 100,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Cayden Boozer",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -130,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Dame Sarr",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -159,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Dame Sarr",
+          "side": "Under",
+          "line": 1.5,
+          "odds": 122,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Kanon Catchings",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 113,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Kanon Catchings",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -147,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Blue Cain",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -114,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Blue Cain",
+          "side": "Under",
+          "line": 2.5,
+          "odds": -114,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Marcus Millender",
+          "side": "Over",
+          "line": 3.5,
+          "odds": 118,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Marcus Millender",
+          "side": "Under",
+          "line": 3.5,
+          "odds": -154,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Joaquim Boumtje Boumtje",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -123,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Joaquim Boumtje Boumtje",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -105,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Dame Sarr",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -105,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Dame Sarr",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -123,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Patrick Ngongba II",
+          "side": "Over",
+          "line": 15.5,
+          "odds": -125,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Patrick Ngongba II",
+          "side": "Under",
+          "line": 15.5,
+          "odds": -103,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Cayden Boozer",
+          "side": "Over",
+          "line": 9.5,
+          "odds": -106,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Cayden Boozer",
+          "side": "Under",
+          "line": 9.5,
+          "odds": -122,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "John Blackwell",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -103,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "John Blackwell",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -125,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Marcus Millender",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -122,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Marcus Millender",
+          "side": "Under",
+          "line": 11.5,
+          "odds": -106,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Kanon Catchings",
+          "side": "Over",
+          "line": 17.5,
+          "odds": 100,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Kanon Catchings",
+          "side": "Under",
+          "line": 17.5,
+          "odds": -130,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Blue Cain",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -111,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Blue Cain",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -116,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "John Blackwell",
+          "side": "Over",
+          "line": 4.5,
+          "odds": 124,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "John Blackwell",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -161,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Dame Sarr",
+          "side": "Over",
+          "line": 4.5,
+          "odds": 122,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Dame Sarr",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -159,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Joaquim Boumtje Boumtje",
+          "side": "Over",
+          "line": 5.5,
+          "odds": 103,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Joaquim Boumtje Boumtje",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -133,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Cayden Boozer",
+          "side": "Over",
+          "line": 3.5,
+          "odds": -105,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Cayden Boozer",
+          "side": "Under",
+          "line": 3.5,
+          "odds": -123,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Patrick Ngongba II",
+          "side": "Over",
+          "line": 7.5,
+          "odds": -101,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Patrick Ngongba II",
+          "side": "Under",
+          "line": 7.5,
+          "odds": -128,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Blue Cain",
+          "side": "Over",
+          "line": 5.5,
+          "odds": 113,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Blue Cain",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -147,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Kanon Catchings",
+          "side": "Over",
+          "line": 6.5,
+          "odds": 109,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Kanon Catchings",
+          "side": "Under",
+          "line": 6.5,
+          "odds": -141,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Marcus Millender",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -145,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Marcus Millender",
+          "side": "Under",
+          "line": 2.5,
+          "odds": 112,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "James Scott",
+          "side": "Over",
+          "line": 5.5,
+          "odds": 100,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "James Scott",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -130,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Dame Sarr",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -110,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Dame Sarr",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -118,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "John Blackwell",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -139,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "John Blackwell",
+          "side": "Under",
+          "line": 2.5,
+          "odds": 107,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Blue Cain",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -141,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Blue Cain",
+          "side": "Under",
+          "line": 1.5,
+          "odds": 109,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Marcus Millender",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -119,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Marcus Millender",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -109,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Kanon Catchings",
+          "side": "Over",
+          "line": 2.5,
+          "odds": 120,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Kanon Catchings",
+          "side": "Under",
+          "line": 2.5,
+          "odds": -156,
+          "last_update": "2026-12-08T21:34:45Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_assists",
+          "player": "Cayden Boozer",
+          "side": "Over",
+          "line": 4.5,
+          "odds": 100,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_assists",
+          "player": "Cayden Boozer",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -135,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Blue Cain",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -125,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Blue Cain",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -104,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Marcus Millender",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -125,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Marcus Millender",
+          "side": "Under",
+          "line": 11.5,
+          "odds": -104,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Kanon Catchings",
+          "side": "Over",
+          "line": 16.5,
+          "odds": 100,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Kanon Catchings",
+          "side": "Under",
+          "line": 16.5,
+          "odds": -130,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "John Blackwell",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -114,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "John Blackwell",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -114,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Patrick Ngongba II",
+          "side": "Over",
+          "line": 16.5,
+          "odds": -128,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Patrick Ngongba II",
+          "side": "Under",
+          "line": 16.5,
+          "odds": -102,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Dame Sarr",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -104,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Dame Sarr",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -125,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Cayden Boozer",
+          "side": "Over",
+          "line": 9.5,
+          "odds": -104,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Cayden Boozer",
+          "side": "Under",
+          "line": 9.5,
+          "odds": -125,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Blue Cain",
+          "side": "Over",
+          "line": 5.5,
+          "odds": 115,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Blue Cain",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -155,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Patrick Ngongba II",
+          "side": "Over",
+          "line": 7.5,
+          "odds": -115,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Patrick Ngongba II",
+          "side": "Under",
+          "line": 7.5,
+          "odds": -115,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Kanon Catchings",
+          "side": "Over",
+          "line": 6.5,
+          "odds": 110,
+          "last_update": "2026-12-08T21:34:25Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Kanon Catchings",
+          "side": "Under",
+          "line": 6.5,
+          "odds": -145,
+          "last_update": "2026-12-08T21:34:25Z"
+        }
+      ],
+      "quota": {
+        "charged": 4,
+        "remaining_before": 199,
+        "remaining_after": 195
+      },
+      "coverage": {
+        "quotes": 76,
+        "unique_players": 9,
+        "quotes_by_bookmaker": {
+          "betonlineag": 54,
+          "fanduel": 22
+        },
+        "quotes_by_market": {
+          "player_assists": 12,
+          "player_points": 30,
+          "player_rebounds": 24,
+          "player_threes": 10
+        },
+        "requested_books_with_no_returned_quotes": [
+          "draftkings",
+          "fanatics",
+          "williamhill_us"
+        ]
+      }
     }
   ]
 }
