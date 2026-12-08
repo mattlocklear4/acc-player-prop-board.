@@ -4,7 +4,7 @@
 Only counts, timestamps and status are published. Never log response bodies,
 upload raw artifacts or commit the downloaded datasets.
 """
-import argparse, datetime as dt, json, os, shutil, subprocess, sys, tempfile
+import argparse, datetime as dt, json, os, shutil, subprocess, sys, tempfile, time
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
@@ -87,7 +87,15 @@ def main():
     status={'checked_at_utc':now(),'status':'FAILED','data_updated':False,'datasets':{}}
     report=dest/'acc_private_refresh_status.json'
     try:
-        status['quota_before']=info()
+        # Entitlement is a read-only preflight. Retry transient connectivity failures
+        # before spending any collection credits; do not retry quota/auth errors.
+        for attempt in range(3):
+            try:
+                status['quota_before']=info()
+                break
+            except (TimeoutError, URLError, ConnectionError):
+                if attempt==2: raise
+                time.sleep(5*(attempt+1))
         print('CBBD entitlement: '+json.dumps(status['quota_before']))
         reuse=False
         if a.reuse_today_players_if_push and os.environ.get('EVENT_NAME')=='push' and 'players_2027' in datasets:
@@ -136,6 +144,7 @@ def main():
                 # Keep existing player/team caches valid; explicitly mark V9 feed failure.
                 status['rotation_warning']=str(e)
                 print('V9 substitution refresh unavailable: '+str(e),file=sys.stderr)
+                raise RuntimeError('Required V9 substitution refresh incomplete; recovery scheduled') from None
         status['quota_after']=info()
         status.update(status='OK',data_updated=True)
         print('CBBD remaining balance: '+str(status['quota_after']['remainingCalls']))

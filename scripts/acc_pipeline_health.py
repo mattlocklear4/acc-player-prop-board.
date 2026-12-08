@@ -151,6 +151,11 @@ def audit(root=ROOT, now=None, workflow_runs=None, check_git=False):
             add('projections', 'warn', f"{len(missing)} listed ACC teams lack player projections: {', '.join(missing)}.")
         else:
             add('projections', 'pass', f"{board.get('game_count', 0)} scheduled games; {board.get('projection_player_rows', 0)} player projections.")
+        missing_consensus=[p.get('Player') for g in board.get('games',[]) for t in g.get('teams',[]) for p in t.get('players',[]) if not all(v in (p.get('ExperimentalModels') or {}) for v in ('v11-combined','v12-active-minutes'))]
+        if missing_consensus:
+            add('consensus_models','fail',f'{len(missing_consensus)} players lack V11 or V12 projections; consensus is unavailable for them. Check private CBBD team and substitution freshness.')
+        else:
+            add('consensus_models','pass','All published player projections include V11 and V12 (or no projected players).')
         if board.get('games') and today.isoformat() not in archived_dates:
             add('today_archive', 'fail', 'Today has projected games but no saved immutable pregame archive.')
         elif today.isoformat() in archived_dates:

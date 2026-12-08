@@ -10,6 +10,9 @@ on:
       - '.github/workflows/acc-cbbd-collector.yml'
   schedule:
     - cron: '20 11 * * *'
+    - cron: '20 13 * * *'
+    - cron: '20 15 * * *'
+    - cron: '20 17 * * *'
 permissions:
   contents: write
   actions: write
@@ -25,7 +28,28 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Skip recovery when all three private datasets are current
+        id: due
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import datetime as dt,json,os,pathlib
+          from zoneinfo import ZoneInfo
+          now=dt.datetime.now(dt.timezone.utc)
+          eastern=ZoneInfo('America/New_York')
+          try: status=json.loads(pathlib.Path('data/cbbd/acc_private_refresh_status.json').read_text())
+          except (OSError,ValueError): status={}
+          def fresh(name):
+              try:
+                  t=dt.datetime.fromisoformat(status['datasets'][name]['last_successful_run_utc'].replace('Z','+00:00'))
+                  return dt.timedelta(0)<=now-t<=dt.timedelta(hours=24) and t.astimezone(eastern).date()==now.astimezone(eastern).date()
+              except (KeyError,TypeError,ValueError): return False
+          complete=status.get('status')=='OK' and all(fresh(n) for n in ('players_2027','teams_2027','substitutions_2027'))
+          print('run='+str(os.environ['EVENT_NAME']!='schedule' or not complete).lower())
+          PY
       - name: Verify CBBD entitlement and privately refresh current season
+        if: steps.due.outputs.run == 'true'
         id: refresh
         env:
           CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
@@ -37,7 +61,7 @@ jobs:
           # On this push, a verified player cache from the same day can be reused.
           python collector/private_cbbd_cache.py refresh --reuse-today-players-if-push
       - name: Publish aggregate collection status only
-        if: always()
+        if: always() && steps.due.outputs.run == 'true'
         run: |
           test -f data/cbbd/acc_private_refresh_status.json || exit 0
           cp data/cbbd/acc_private_refresh_status.json /tmp/acc-private-refresh-status.json
@@ -55,7 +79,7 @@ jobs:
             if [ "$attempt" -eq 3 ]; then exit 1; fi
           done
       - name: Rebuild remaining pregame projections from private cache
-        if: steps.refresh.outcome == 'success'
+        if: steps.due.outputs.run == 'true' && steps.refresh.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run acc-daily-projections.yml --ref main
