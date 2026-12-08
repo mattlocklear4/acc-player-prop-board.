@@ -319,12 +319,12 @@ def entry_research_report(records, logs, today):
         exp=r.get('experimental_quotes') or {}
         v12=list(valid_quotes(date,gid,{**r,'quotes':exp.get(ACTIVE_VERSION) or []},[]))
         if not v12:continue
-        c4={exact(q) for q in valid_quotes(date,gid,r,[]) if q['expected_roi_percent']>0}
-        c11={exact(q) for q in valid_quotes(date,gid,{**r,'quotes':exp.get(COMBINED_VERSION) or []},[]) if q['expected_roi_percent']>0}
+        c4={exact(q):q['expected_roi_percent'] for q in valid_quotes(date,gid,r,[]) if q['expected_roi_percent']>0}
+        c11={exact(q):q['expected_roi_percent'] for q in valid_quotes(date,gid,{**r,'quotes':exp.get(COMBINED_VERSION) or []},[]) if q['expected_roi_percent']>0}
         rows=[{**q,'date':date,'captured_at_utc':r['captured_at_utc']} for q in v12 if isfinite(q['expected_roi_percent']) and q['expected_roi_percent']>0]
         filters={'all_v12':rows,'assists_only':[q for q in rows if q['market']=='Assists'],
                  'edge_10_to_20':[q for q in rows if 10<=q['expected_roi_percent']<20],
-                 'three_model_consensus':[q for q in rows if exact(q) in c4 and exact(q) in c11]}
+                 'three_model_consensus':[{**q,'minimum_model_roi_percent':min(q['expected_roi_percent'],c4[exact(q)],c11[exact(q)])} for q in rows if exact(q) in c4 and exact(q) in c11]}
         for strategy,qs in filters.items():
             for q in unique_rows(qs):
                 key=(date,gid,norm(q.get('team')),norm(q.get('player')),q['market'])
@@ -342,6 +342,20 @@ def entry_research_report(records, logs, today):
     for k,picks in strategies.items():
         rows=[settle(q) for q in picks.values()]
         out[k]=unique_model_summary(rows)
+        if k=='three_model_consensus':
+            # Reporting-only cross tabs of the existing first-positive cohort.
+            # Do not select a later signal after seeing results.
+            out[k]['by_market_and_threshold']={}
+            for market in MARKETS:
+                market_rows=[q for q in rows if q['market']==market]
+                groups={'v12_20_plus':[q for q in market_rows if q['expected_roi_percent']>=20],
+                        'all_three_20_plus':[q for q in market_rows if q.get('minimum_model_roi_percent',0)>=20]}
+                out[k]['by_market_and_threshold'][market]={name:{'all':unique_summary(group),
+                    'forward_dec2':unique_summary([q for q in group if q['date']>='2026-12-02']),
+                    'over':unique_summary([q for q in group if q['side']=='over']),
+                    'under':unique_summary([q for q in group if q['side']=='under']),
+                    'by_date':{date:unique_summary([q for q in group if q['date']==date]) for date in sorted({q['date'] for q in group})}}
+                    for name,group in groups.items()}
     return {'method':'First qualifying positive-ROI archived snapshot per Eastern date, game, team, player and market, independently for each strategy. Within that snapshot choose highest qualifying expected ROI; consensus requires V4/V11/V12 all positive on the exact same book, side, line and price. No post-tipoff repricing. These retrospective strategy definitions were chosen on December 2; earlier dates are exploratory, not an out-of-sample test. Forward results begin December 2. Cohorts overlap; do not sum them.',
             'forward_start':'2026-12-02','strategies':out}
 
