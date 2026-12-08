@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T21:30:00.318986+00:00",
+  "generated_at_utc": "2026-12-08T21:31:34.142379+00:00",
   "method": "Latest actually captured pre-tipoff projection per game; latest odds-backed capture per game. Each distinct sportsbook/market/player/line/side priced quote is graded independently; positive expected ROI only in summaries. Flat 1-unit hypothetical stake; correlated quotes are not independent bets. No backfill or post-tipoff repricing.",
   "status": "PARTIAL",
   "games": 57,
@@ -112314,6 +112314,960 @@
             "mean_expected_roi_percent": 20.95,
             "hit_rate_percent": 58.33,
             "mean_win_probability_percent": 65.12
+          }
+        },
+        "by_market_and_threshold": {
+          "Points": {
+            "v12_20_plus": {
+              "all": {
+                "selections": 15,
+                "settled": 15,
+                "wins": 10,
+                "losses": 5,
+                "pushes": 0,
+                "profit_units": 3.8134,
+                "roi_percent": 25.42,
+                "mean_expected_roi_percent": 30.74,
+                "hit_rate_percent": 66.67,
+                "mean_win_probability_percent": 69.74
+              },
+              "forward_dec2": {
+                "selections": 7,
+                "settled": 7,
+                "wins": 5,
+                "losses": 2,
+                "pushes": 0,
+                "profit_units": 2.5009,
+                "roi_percent": 35.73,
+                "mean_expected_roi_percent": 29.09,
+                "hit_rate_percent": 71.43,
+                "mean_win_probability_percent": 68.52
+              },
+              "over": {
+                "selections": 1,
+                "settled": 1,
+                "wins": 0,
+                "losses": 1,
+                "pushes": 0,
+                "profit_units": -1,
+                "roi_percent": -100.0,
+                "mean_expected_roi_percent": 26.76,
+                "hit_rate_percent": 0.0,
+                "mean_win_probability_percent": 65.82
+              },
+              "under": {
+                "selections": 14,
+                "settled": 14,
+                "wins": 10,
+                "losses": 4,
+                "pushes": 0,
+                "profit_units": 4.8134,
+                "roi_percent": 34.38,
+                "mean_expected_roi_percent": 31.03,
+                "hit_rate_percent": 71.43,
+                "mean_win_probability_percent": 70.02
+              },
+              "by_date": {
+                "2026-11-27": {
+                  "selections": 3,
+                  "settled": 3,
+                  "wins": 2,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": 0.7308,
+                  "roi_percent": 24.36,
+                  "mean_expected_roi_percent": 36.57,
+                  "hit_rate_percent": 66.67,
+                  "mean_win_probability_percent": 72.93
+                },
+                "2026-12-01": {
+                  "selections": 5,
+                  "settled": 5,
+                  "wins": 3,
+                  "losses": 2,
+                  "pushes": 0,
+                  "profit_units": 0.5817,
+                  "roi_percent": 11.63,
+                  "mean_expected_roi_percent": 29.55,
+                  "hit_rate_percent": 60.0,
+                  "mean_win_probability_percent": 69.53
+                },
+                "2026-12-02": {
+                  "selections": 2,
+                  "settled": 2,
+                  "wins": 1,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": -0.0385,
+                  "roi_percent": -1.92,
+                  "mean_expected_roi_percent": 36.74,
+                  "hit_rate_percent": 50.0,
+                  "mean_win_probability_percent": 72.37
+                },
+                "2026-12-04": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 1,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 0.8696,
+                  "roi_percent": 86.96,
+                  "mean_expected_roi_percent": 27.61,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 68.26
+                },
+                "2026-12-05": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 1,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 0.9524,
+                  "roi_percent": 95.24,
+                  "mean_expected_roi_percent": 24.23,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 63.63
+                },
+                "2026-12-06": {
+                  "selections": 3,
+                  "settled": 3,
+                  "wins": 2,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": 0.7174,
+                  "roi_percent": 23.91,
+                  "mean_expected_roi_percent": 26.11,
+                  "hit_rate_percent": 66.67,
+                  "mean_win_probability_percent": 67.66
+                }
+              }
+            },
+            "all_three_20_plus": {
+              "all": {
+                "selections": 11,
+                "settled": 11,
+                "wins": 8,
+                "losses": 3,
+                "pushes": 0,
+                "profit_units": 4.0429,
+                "roi_percent": 36.75,
+                "mean_expected_roi_percent": 32.98,
+                "hit_rate_percent": 72.73,
+                "mean_win_probability_percent": 71.7
+              },
+              "forward_dec2": {
+                "selections": 6,
+                "settled": 6,
+                "wins": 4,
+                "losses": 2,
+                "pushes": 0,
+                "profit_units": 1.6314,
+                "roi_percent": 27.19,
+                "mean_expected_roi_percent": 29.34,
+                "hit_rate_percent": 66.67,
+                "mean_win_probability_percent": 68.56
+              },
+              "over": {
+                "selections": 0,
+                "settled": 0,
+                "wins": 0,
+                "losses": 0,
+                "pushes": 0,
+                "profit_units": 0,
+                "roi_percent": null,
+                "mean_expected_roi_percent": null,
+                "hit_rate_percent": null,
+                "mean_win_probability_percent": null
+              },
+              "under": {
+                "selections": 11,
+                "settled": 11,
+                "wins": 8,
+                "losses": 3,
+                "pushes": 0,
+                "profit_units": 4.0429,
+                "roi_percent": 36.75,
+                "mean_expected_roi_percent": 32.98,
+                "hit_rate_percent": 72.73,
+                "mean_win_probability_percent": 71.7
+              },
+              "by_date": {
+                "2026-11-27": {
+                  "selections": 2,
+                  "settled": 2,
+                  "wins": 2,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 1.7308,
+                  "roi_percent": 86.54,
+                  "mean_expected_roi_percent": 41.47,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 76.49
+                },
+                "2026-12-01": {
+                  "selections": 3,
+                  "settled": 3,
+                  "wins": 2,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": 0.6808,
+                  "roi_percent": 22.69,
+                  "mean_expected_roi_percent": 34.6,
+                  "hit_rate_percent": 66.67,
+                  "mean_win_probability_percent": 74.78
+                },
+                "2026-12-02": {
+                  "selections": 2,
+                  "settled": 2,
+                  "wins": 1,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": -0.0385,
+                  "roi_percent": -1.92,
+                  "mean_expected_roi_percent": 36.74,
+                  "hit_rate_percent": 50.0,
+                  "mean_win_probability_percent": 72.37
+                },
+                "2026-12-05": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 1,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 0.9524,
+                  "roi_percent": 95.24,
+                  "mean_expected_roi_percent": 24.23,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 63.63
+                },
+                "2026-12-06": {
+                  "selections": 3,
+                  "settled": 3,
+                  "wins": 2,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": 0.7174,
+                  "roi_percent": 23.91,
+                  "mean_expected_roi_percent": 26.11,
+                  "hit_rate_percent": 66.67,
+                  "mean_win_probability_percent": 67.66
+                }
+              }
+            }
+          },
+          "Rebounds": {
+            "v12_20_plus": {
+              "all": {
+                "selections": 15,
+                "settled": 15,
+                "wins": 8,
+                "losses": 7,
+                "pushes": 0,
+                "profit_units": 0.4626,
+                "roi_percent": 3.08,
+                "mean_expected_roi_percent": 33.33,
+                "hit_rate_percent": 53.33,
+                "mean_win_probability_percent": 66.86
+              },
+              "forward_dec2": {
+                "selections": 5,
+                "settled": 5,
+                "wins": 4,
+                "losses": 1,
+                "pushes": 0,
+                "profit_units": 2.1119,
+                "roi_percent": 42.24,
+                "mean_expected_roi_percent": 33.26,
+                "hit_rate_percent": 80.0,
+                "mean_win_probability_percent": 73.4
+              },
+              "over": {
+                "selections": 11,
+                "settled": 11,
+                "wins": 5,
+                "losses": 6,
+                "pushes": 0,
+                "profit_units": -0.8395,
+                "roi_percent": -7.63,
+                "mean_expected_roi_percent": 32.28,
+                "hit_rate_percent": 45.45,
+                "mean_win_probability_percent": 63.88
+              },
+              "under": {
+                "selections": 4,
+                "settled": 4,
+                "wins": 3,
+                "losses": 1,
+                "pushes": 0,
+                "profit_units": 1.3021,
+                "roi_percent": 32.55,
+                "mean_expected_roi_percent": 36.23,
+                "hit_rate_percent": 75.0,
+                "mean_win_probability_percent": 75.06
+              },
+              "by_date": {
+                "2026-11-27": {
+                  "selections": 5,
+                  "settled": 5,
+                  "wins": 1,
+                  "losses": 4,
+                  "pushes": 0,
+                  "profit_units": -3.2593,
+                  "roi_percent": -65.19,
+                  "mean_expected_roi_percent": 33.56,
+                  "hit_rate_percent": 20.0,
+                  "mean_win_probability_percent": 65.7
+                },
+                "2026-11-28": {
+                  "selections": 3,
+                  "settled": 3,
+                  "wins": 2,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": 1.51,
+                  "roi_percent": 50.33,
+                  "mean_expected_roi_percent": 38.91,
+                  "hit_rate_percent": 66.67,
+                  "mean_win_probability_percent": 60.64
+                },
+                "2026-12-01": {
+                  "selections": 2,
+                  "settled": 2,
+                  "wins": 1,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": 0.1,
+                  "roi_percent": 5.0,
+                  "mean_expected_roi_percent": 24.58,
+                  "hit_rate_percent": 50.0,
+                  "mean_win_probability_percent": 62.77
+                },
+                "2026-12-02": {
+                  "selections": 3,
+                  "settled": 3,
+                  "wins": 3,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 2.4125,
+                  "roi_percent": 80.42,
+                  "mean_expected_roi_percent": 39.69,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 77.31
+                },
+                "2026-12-05": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 0,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": -1,
+                  "roi_percent": -100.0,
+                  "mean_expected_roi_percent": 21.51,
+                  "hit_rate_percent": 0.0,
+                  "mean_win_probability_percent": 61.06
+                },
+                "2026-12-06": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 1,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 0.6993,
+                  "roi_percent": 69.93,
+                  "mean_expected_roi_percent": 25.75,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 74.0
+                }
+              }
+            },
+            "all_three_20_plus": {
+              "all": {
+                "selections": 8,
+                "settled": 8,
+                "wins": 5,
+                "losses": 3,
+                "pushes": 0,
+                "profit_units": 1.4434,
+                "roi_percent": 18.04,
+                "mean_expected_roi_percent": 37.19,
+                "hit_rate_percent": 62.5,
+                "mean_win_probability_percent": 69.2
+              },
+              "forward_dec2": {
+                "selections": 3,
+                "settled": 3,
+                "wins": 3,
+                "losses": 0,
+                "pushes": 0,
+                "profit_units": 2.3426,
+                "roi_percent": 78.09,
+                "mean_expected_roi_percent": 40.44,
+                "hit_rate_percent": 100.0,
+                "mean_win_probability_percent": 78.71
+              },
+              "over": {
+                "selections": 4,
+                "settled": 4,
+                "wins": 2,
+                "losses": 2,
+                "pushes": 0,
+                "profit_units": 0.1413,
+                "roi_percent": 3.53,
+                "mean_expected_roi_percent": 38.16,
+                "hit_rate_percent": 50.0,
+                "mean_win_probability_percent": 63.33
+              },
+              "under": {
+                "selections": 4,
+                "settled": 4,
+                "wins": 3,
+                "losses": 1,
+                "pushes": 0,
+                "profit_units": 1.3021,
+                "roi_percent": 32.55,
+                "mean_expected_roi_percent": 36.23,
+                "hit_rate_percent": 75.0,
+                "mean_win_probability_percent": 75.06
+              },
+              "by_date": {
+                "2026-11-27": {
+                  "selections": 3,
+                  "settled": 3,
+                  "wins": 1,
+                  "losses": 2,
+                  "pushes": 0,
+                  "profit_units": -1.2593,
+                  "roi_percent": -41.98,
+                  "mean_expected_roi_percent": 29.41,
+                  "hit_rate_percent": 33.33,
+                  "mean_win_probability_percent": 65.14
+                },
+                "2026-11-28": {
+                  "selections": 2,
+                  "settled": 2,
+                  "wins": 1,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": 0.36,
+                  "roi_percent": 18.0,
+                  "mean_expected_roi_percent": 44.0,
+                  "hit_rate_percent": 50.0,
+                  "mean_win_probability_percent": 61.02
+                },
+                "2026-12-02": {
+                  "selections": 2,
+                  "settled": 2,
+                  "wins": 2,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 1.6433,
+                  "roi_percent": 82.17,
+                  "mean_expected_roi_percent": 47.78,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 81.06
+                },
+                "2026-12-06": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 1,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 0.6993,
+                  "roi_percent": 69.93,
+                  "mean_expected_roi_percent": 25.75,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 74.0
+                }
+              }
+            }
+          },
+          "Assists": {
+            "v12_20_plus": {
+              "all": {
+                "selections": 20,
+                "settled": 20,
+                "wins": 11,
+                "losses": 9,
+                "pushes": 0,
+                "profit_units": 2.3713,
+                "roi_percent": 11.86,
+                "mean_expected_roi_percent": 31.63,
+                "hit_rate_percent": 55.0,
+                "mean_win_probability_percent": 62.25
+              },
+              "forward_dec2": {
+                "selections": 8,
+                "settled": 8,
+                "wins": 4,
+                "losses": 4,
+                "pushes": 0,
+                "profit_units": 0.4007,
+                "roi_percent": 5.01,
+                "mean_expected_roi_percent": 33.15,
+                "hit_rate_percent": 50.0,
+                "mean_win_probability_percent": 61.84
+              },
+              "over": {
+                "selections": 16,
+                "settled": 16,
+                "wins": 8,
+                "losses": 8,
+                "pushes": 0,
+                "profit_units": 0.5506,
+                "roi_percent": 3.44,
+                "mean_expected_roi_percent": 29.91,
+                "hit_rate_percent": 50.0,
+                "mean_win_probability_percent": 60.42
+              },
+              "under": {
+                "selections": 4,
+                "settled": 4,
+                "wins": 3,
+                "losses": 1,
+                "pushes": 0,
+                "profit_units": 1.8207,
+                "roi_percent": 45.52,
+                "mean_expected_roi_percent": 38.5,
+                "hit_rate_percent": 75.0,
+                "mean_win_probability_percent": 69.61
+              },
+              "by_date": {
+                "2026-11-27": {
+                  "selections": 3,
+                  "settled": 3,
+                  "wins": 1,
+                  "losses": 2,
+                  "pushes": 0,
+                  "profit_units": -1.0,
+                  "roi_percent": -33.33,
+                  "mean_expected_roi_percent": 38.12,
+                  "hit_rate_percent": 33.33,
+                  "mean_win_probability_percent": 62.56
+                },
+                "2026-11-28": {
+                  "selections": 4,
+                  "settled": 4,
+                  "wins": 2,
+                  "losses": 2,
+                  "pushes": 0,
+                  "profit_units": 0.2009,
+                  "roi_percent": 5.02,
+                  "mean_expected_roi_percent": 31.37,
+                  "hit_rate_percent": 50.0,
+                  "mean_win_probability_percent": 59.42
+                },
+                "2026-12-01": {
+                  "selections": 5,
+                  "settled": 5,
+                  "wins": 4,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": 2.7697,
+                  "roi_percent": 55.39,
+                  "mean_expected_roi_percent": 25.5,
+                  "hit_rate_percent": 80.0,
+                  "mean_win_probability_percent": 64.99
+                },
+                "2026-12-02": {
+                  "selections": 2,
+                  "settled": 2,
+                  "wins": 1,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": 0.49,
+                  "roi_percent": 24.5,
+                  "mean_expected_roi_percent": 28.79,
+                  "hit_rate_percent": 50.0,
+                  "mean_win_probability_percent": 52.56
+                },
+                "2026-12-04": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 1,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 0.8403,
+                  "roi_percent": 84.03,
+                  "mean_expected_roi_percent": 24.5,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 67.65
+                },
+                "2026-12-05": {
+                  "selections": 3,
+                  "settled": 3,
+                  "wins": 1,
+                  "losses": 2,
+                  "pushes": 0,
+                  "profit_units": -0.91,
+                  "roi_percent": -30.33,
+                  "mean_expected_roi_percent": 34.87,
+                  "hit_rate_percent": 33.33,
+                  "mean_win_probability_percent": 62.47
+                },
+                "2026-12-06": {
+                  "selections": 2,
+                  "settled": 2,
+                  "wins": 1,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": -0.0196,
+                  "roi_percent": -0.98,
+                  "mean_expected_roi_percent": 39.25,
+                  "hit_rate_percent": 50.0,
+                  "mean_win_probability_percent": 67.28
+                }
+              }
+            },
+            "all_three_20_plus": {
+              "all": {
+                "selections": 14,
+                "settled": 14,
+                "wins": 9,
+                "losses": 5,
+                "pushes": 0,
+                "profit_units": 4.7617,
+                "roi_percent": 34.01,
+                "mean_expected_roi_percent": 32.84,
+                "hit_rate_percent": 64.29,
+                "mean_win_probability_percent": 63.52
+              },
+              "forward_dec2": {
+                "selections": 6,
+                "settled": 6,
+                "wins": 3,
+                "losses": 3,
+                "pushes": 0,
+                "profit_units": 0.5604,
+                "roi_percent": 9.34,
+                "mean_expected_roi_percent": 35.7,
+                "hit_rate_percent": 50.0,
+                "mean_win_probability_percent": 62.44
+              },
+              "over": {
+                "selections": 10,
+                "settled": 10,
+                "wins": 6,
+                "losses": 4,
+                "pushes": 0,
+                "profit_units": 2.941,
+                "roi_percent": 29.41,
+                "mean_expected_roi_percent": 30.58,
+                "hit_rate_percent": 60.0,
+                "mean_win_probability_percent": 61.08
+              },
+              "under": {
+                "selections": 4,
+                "settled": 4,
+                "wins": 3,
+                "losses": 1,
+                "pushes": 0,
+                "profit_units": 1.8207,
+                "roi_percent": 45.52,
+                "mean_expected_roi_percent": 38.5,
+                "hit_rate_percent": 75.0,
+                "mean_win_probability_percent": 69.61
+              },
+              "by_date": {
+                "2026-11-27": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 1,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 1.0,
+                  "roi_percent": 100.0,
+                  "mean_expected_roi_percent": 58.75,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 79.37
+                },
+                "2026-11-28": {
+                  "selections": 3,
+                  "settled": 3,
+                  "wins": 2,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": 1.2009,
+                  "roi_percent": 40.03,
+                  "mean_expected_roi_percent": 29.53,
+                  "hit_rate_percent": 66.67,
+                  "mean_win_probability_percent": 61.12
+                },
+                "2026-12-01": {
+                  "selections": 4,
+                  "settled": 4,
+                  "wins": 3,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": 2.0004,
+                  "roi_percent": 50.01,
+                  "mean_expected_roi_percent": 24.55,
+                  "hit_rate_percent": 75.0,
+                  "mean_win_probability_percent": 62.97
+                },
+                "2026-12-02": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 1,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 1.49,
+                  "roi_percent": 149.0,
+                  "mean_expected_roi_percent": 31.11,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 52.66
+                },
+                "2026-12-05": {
+                  "selections": 3,
+                  "settled": 3,
+                  "wins": 1,
+                  "losses": 2,
+                  "pushes": 0,
+                  "profit_units": -0.91,
+                  "roi_percent": -30.33,
+                  "mean_expected_roi_percent": 34.87,
+                  "hit_rate_percent": 33.33,
+                  "mean_win_probability_percent": 62.47
+                },
+                "2026-12-06": {
+                  "selections": 2,
+                  "settled": 2,
+                  "wins": 1,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": -0.0196,
+                  "roi_percent": -0.98,
+                  "mean_expected_roi_percent": 39.25,
+                  "hit_rate_percent": 50.0,
+                  "mean_win_probability_percent": 67.28
+                }
+              }
+            }
+          },
+          "Threes": {
+            "v12_20_plus": {
+              "all": {
+                "selections": 6,
+                "settled": 6,
+                "wins": 3,
+                "losses": 3,
+                "pushes": 0,
+                "profit_units": 0.8215,
+                "roi_percent": 13.69,
+                "mean_expected_roi_percent": 29.73,
+                "hit_rate_percent": 50.0,
+                "mean_win_probability_percent": 61.47
+              },
+              "forward_dec2": {
+                "selections": 4,
+                "settled": 4,
+                "wins": 1,
+                "losses": 3,
+                "pushes": 0,
+                "profit_units": -2.0385,
+                "roi_percent": -50.96,
+                "mean_expected_roi_percent": 28.16,
+                "hit_rate_percent": 25.0,
+                "mean_win_probability_percent": 64.8
+              },
+              "over": {
+                "selections": 1,
+                "settled": 1,
+                "wins": 0,
+                "losses": 1,
+                "pushes": 0,
+                "profit_units": -1,
+                "roi_percent": -100.0,
+                "mean_expected_roi_percent": 27.09,
+                "hit_rate_percent": 0.0,
+                "mean_win_probability_percent": 50.43
+              },
+              "under": {
+                "selections": 5,
+                "settled": 5,
+                "wins": 3,
+                "losses": 2,
+                "pushes": 0,
+                "profit_units": 1.8215,
+                "roi_percent": 36.43,
+                "mean_expected_roi_percent": 30.25,
+                "hit_rate_percent": 60.0,
+                "mean_win_probability_percent": 63.68
+              },
+              "by_date": {
+                "2026-11-27": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 1,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 1.59,
+                  "roi_percent": 159.0,
+                  "mean_expected_roi_percent": 36.21,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 52.59
+                },
+                "2026-12-01": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 1,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 1.27,
+                  "roi_percent": 127.0,
+                  "mean_expected_roi_percent": 29.53,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 57.06
+                },
+                "2026-12-02": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 1,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 0.9615,
+                  "roi_percent": 96.15,
+                  "mean_expected_roi_percent": 29.61,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 66.08
+                },
+                "2026-12-05": {
+                  "selections": 2,
+                  "settled": 2,
+                  "wins": 0,
+                  "losses": 2,
+                  "pushes": 0,
+                  "profit_units": -2,
+                  "roi_percent": -100.0,
+                  "mean_expected_roi_percent": 27.83,
+                  "hit_rate_percent": 0.0,
+                  "mean_win_probability_percent": 56.73
+                },
+                "2026-12-06": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 0,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": -1,
+                  "roi_percent": -100.0,
+                  "mean_expected_roi_percent": 27.35,
+                  "hit_rate_percent": 0.0,
+                  "mean_win_probability_percent": 79.65
+                }
+              }
+            },
+            "all_three_20_plus": {
+              "all": {
+                "selections": 5,
+                "settled": 5,
+                "wins": 3,
+                "losses": 2,
+                "pushes": 0,
+                "profit_units": 1.8215,
+                "roi_percent": 36.43,
+                "mean_expected_roi_percent": 29.96,
+                "hit_rate_percent": 60.0,
+                "mean_win_probability_percent": 61.16
+              },
+              "forward_dec2": {
+                "selections": 3,
+                "settled": 3,
+                "wins": 1,
+                "losses": 2,
+                "pushes": 0,
+                "profit_units": -1.0385,
+                "roi_percent": -34.62,
+                "mean_expected_roi_percent": 28.02,
+                "hit_rate_percent": 33.33,
+                "mean_win_probability_percent": 65.39
+              },
+              "over": {
+                "selections": 1,
+                "settled": 1,
+                "wins": 0,
+                "losses": 1,
+                "pushes": 0,
+                "profit_units": -1,
+                "roi_percent": -100.0,
+                "mean_expected_roi_percent": 27.09,
+                "hit_rate_percent": 0.0,
+                "mean_win_probability_percent": 50.43
+              },
+              "under": {
+                "selections": 4,
+                "settled": 4,
+                "wins": 3,
+                "losses": 1,
+                "pushes": 0,
+                "profit_units": 2.8215,
+                "roi_percent": 70.54,
+                "mean_expected_roi_percent": 30.67,
+                "hit_rate_percent": 75.0,
+                "mean_win_probability_percent": 63.85
+              },
+              "by_date": {
+                "2026-11-27": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 1,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 1.59,
+                  "roi_percent": 159.0,
+                  "mean_expected_roi_percent": 36.21,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 52.59
+                },
+                "2026-12-01": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 1,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 1.27,
+                  "roi_percent": 127.0,
+                  "mean_expected_roi_percent": 29.53,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 57.06
+                },
+                "2026-12-02": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 1,
+                  "losses": 0,
+                  "pushes": 0,
+                  "profit_units": 0.9615,
+                  "roi_percent": 96.15,
+                  "mean_expected_roi_percent": 29.61,
+                  "hit_rate_percent": 100.0,
+                  "mean_win_probability_percent": 66.08
+                },
+                "2026-12-05": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 0,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": -1,
+                  "roi_percent": -100.0,
+                  "mean_expected_roi_percent": 27.09,
+                  "hit_rate_percent": 0.0,
+                  "mean_win_probability_percent": 50.43
+                },
+                "2026-12-06": {
+                  "selections": 1,
+                  "settled": 1,
+                  "wins": 0,
+                  "losses": 1,
+                  "pushes": 0,
+                  "profit_units": -1,
+                  "roi_percent": -100.0,
+                  "mean_expected_roi_percent": 27.35,
+                  "hit_rate_percent": 0.0,
+                  "mean_win_probability_percent": 79.65
+                }
+              }
+            }
           }
         }
       }
