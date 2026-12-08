@@ -22,7 +22,7 @@ class HealthTests(unittest.TestCase):
         self.put('data/archives/daily/2026-11-22.json', {'date_eastern': '2026-11-22', 'generated_at_utc': '2026-11-22T13:00:00Z', 'games': [{'tipoff_utc': '2026-11-22T20:00:00Z'}]})
         self.put('data/archives/daily/2026-11-23.json', {'date_eastern': '2026-11-23', 'generated_at_utc': '2026-11-23T13:00:00Z', 'games': [{'tipoff_utc': '2026-11-23T23:00:00Z', 'teams': [{'team': 'Duke', 'players': [{'Player': 'Example'}]}]}]})
         self.put('data/daily_grading.json', {'status': 'PARTIAL', 'players_graded': 10, 'issues': [{'reason': 'not_matched'}], 'days': [{'date': '2026-11-22'}]})
-        self.put('data/daily_board.json', {'date_eastern': '2026-11-23', 'game_count': 1, 'projection_player_rows': 8, 'games': [{'teams': [{'team': 'Duke', 'players': [{'Player': 'Example'}]}]}]})
+        self.put('data/daily_board.json', {'date_eastern': '2026-11-23', 'game_count': 1, 'projection_player_rows': 1, 'games': [{'teams': [{'team': 'Duke', 'players': [{'Player': 'Example', 'ExperimentalModels': {'v11-combined': {}, 'v12-active-minutes': {}}}]}]}]})
         self.put('data/daily_odds_evaluation.json', {'quotes_offered': 2, 'settled': 0, 'roi_percent': None, 'days': [{'date': '2026-11-22'}]})
         self.put('data/odds_snapshots/2026-11-22.json', {'daily_credit_cap': 24, 'monthly_reserve_credits': 50, 'quota': {'credits_spent_reported': 4, 'remaining': 394}})
 
@@ -39,6 +39,12 @@ class HealthTests(unittest.TestCase):
         self.assertEqual(report['failures'], 0)
         self.assertEqual(self.checks()['grading']['level'], 'warn')
         self.assertEqual(self.checks()['roi']['level'], 'warn')
+
+    def test_missing_consensus_models_fails_even_with_successful_projection_workflow(self):
+        self.assertEqual(self.checks()['consensus_models']['level'], 'pass')
+        self.put('data/daily_board.json', {'date_eastern': '2026-11-23', 'games': [{'teams': [{'team': 'Duke', 'players': [{'Player': 'Example', 'ExperimentalModels': {'v11-combined': {}}}]}]}]})
+        self.assertEqual(self.checks()['consensus_models']['level'], 'fail')
+        self.assertEqual(self.checks()['workflow_projections']['level'], 'pass')
 
     def test_overdue_missing_odds_snapshot_fails_even_if_workflow_succeeded(self):
         self.put('data/daily_board.json', {'date_eastern': '2026-11-23', 'games': [{'tipoff_utc':'2026-11-23T23:00:00Z','teams':[{'team':'Duke','players':[{'Player':'Example'}]}]}]})
