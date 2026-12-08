@@ -1,36 +1,36 @@
 {
   "date_eastern": "2026-12-08",
-  "generated_at_utc": "2026-12-08T21:12:21.378690+00:00",
+  "generated_at_utc": "2026-12-08T21:35:52.875413+00:00",
   "status": "OK",
-  "latest_capture_utc": "2026-12-08T21:12:18.512000+00:00",
+  "latest_capture_utc": "2026-12-08T21:35:26.054000+00:00",
   "games": 4,
   "games_with_priced_quotes": 1,
   "player_projections": 59,
   "quotes_priced": 40,
   "positive_selections": 17,
-  "mean_expected_roi_percent": 13.63,
+  "mean_expected_roi_percent": 14.65,
   "by_tier": {
     "0\u20135%": {
-      "selections": 7,
-      "mean_expected_roi_percent": 1.56
+      "selections": 5,
+      "mean_expected_roi_percent": 1.95
     },
     "10\u201320%": {
-      "selections": 4,
-      "mean_expected_roi_percent": 17.88
+      "selections": 5,
+      "mean_expected_roi_percent": 16.16
     },
     "20%+": {
       "selections": 4,
       "mean_expected_roi_percent": 33.1
     },
     "5\u201310%": {
-      "selections": 2,
-      "mean_expected_roi_percent": 8.43
+      "selections": 3,
+      "mean_expected_roi_percent": 8.69
     }
   },
   "by_model_version": {
     "current-season-hybrid-v4-200min": {
       "selections": 17,
-      "mean_expected_roi_percent": 13.63
+      "mean_expected_roi_percent": 14.65
     }
   },
   "issues": [],
@@ -38,51 +38,51 @@
     "v5-rotation-participation": {
       "player_projections": 59,
       "quotes_priced": 40,
-      "positive_selections": 13,
+      "positive_selections": 12,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 14.36
+      "mean_expected_roi_percent": 15.34
     },
     "v6-rotation-shot-volume": {
       "player_projections": 59,
       "quotes_priced": 40,
-      "positive_selections": 15,
+      "positive_selections": 16,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 12.32
+      "mean_expected_roi_percent": 11.91
     },
     "v8-opponent-specific": {
       "player_projections": 59,
       "quotes_priced": 40,
-      "positive_selections": 13,
+      "positive_selections": 14,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 13.8
+      "mean_expected_roi_percent": 13.17
     },
     "v9-intelligent-rotation": {
       "player_projections": 59,
       "quotes_priced": 40,
-      "positive_selections": 15,
+      "positive_selections": 16,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 12.32
+      "mean_expected_roi_percent": 11.91
     },
     "v10-player-distributions": {
       "player_projections": 59,
       "quotes_priced": 40,
       "positive_selections": 16,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 15.38
+      "mean_expected_roi_percent": 15.91
     },
     "v11-combined": {
       "player_projections": 59,
       "quotes_priced": 40,
       "positive_selections": 16,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 14.82
+      "mean_expected_roi_percent": 15.35
     },
     "v12-active-minutes": {
       "player_projections": 59,
       "quotes_priced": 40,
       "positive_selections": 16,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 14.82
+      "mean_expected_roi_percent": 15.35
     }
   },
   "method": "Latest valid archived pregame projection and latest odds-backed capture per game, same selection and validation as grading. Today is pending until the next-day grading run. Individual sportsbook quote sides are hypothetical opportunities, not placed bets.",
