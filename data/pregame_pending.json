@@ -1,36 +1,32 @@
 {
   "date_eastern": "2026-12-09",
-  "generated_at_utc": "2026-12-09T14:35:53.301384+00:00",
+  "generated_at_utc": "2026-12-09T15:05:53.933491+00:00",
   "status": "OK",
-  "latest_capture_utc": "2026-12-09T14:35:24.088000+00:00",
+  "latest_capture_utc": "2026-12-09T15:05:23.682000+00:00",
   "games": 3,
   "games_with_priced_quotes": 1,
   "player_projections": 44,
   "quotes_priced": 28,
-  "positive_selections": 12,
-  "mean_expected_roi_percent": 12.17,
+  "positive_selections": 11,
+  "mean_expected_roi_percent": 7.08,
   "by_tier": {
     "0\u20135%": {
-      "selections": 4,
-      "mean_expected_roi_percent": 3.67
+      "selections": 5,
+      "mean_expected_roi_percent": 2.56
     },
     "10\u201320%": {
-      "selections": 1,
-      "mean_expected_roi_percent": 18.41
-    },
-    "20%+": {
-      "selections": 1,
-      "mean_expected_roi_percent": 65.92
+      "selections": 3,
+      "mean_expected_roi_percent": 13.28
     },
     "5\u201310%": {
-      "selections": 6,
-      "mean_expected_roi_percent": 7.83
+      "selections": 3,
+      "mean_expected_roi_percent": 8.4
     }
   },
   "by_model_version": {
     "current-season-hybrid-v4-200min": {
-      "selections": 12,
-      "mean_expected_roi_percent": 12.17
+      "selections": 11,
+      "mean_expected_roi_percent": 7.08
     }
   },
   "issues": [],
@@ -40,49 +36,49 @@
       "quotes_priced": 28,
       "positive_selections": 11,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 22.01
+      "mean_expected_roi_percent": 17.89
     },
     "v6-rotation-shot-volume": {
       "player_projections": 44,
       "quotes_priced": 28,
       "positive_selections": 10,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 20.28
+      "mean_expected_roi_percent": 15.69
     },
     "v8-opponent-specific": {
       "player_projections": 44,
       "quotes_priced": 28,
-      "positive_selections": 12,
+      "positive_selections": 11,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 17.39
+      "mean_expected_roi_percent": 14.41
     },
     "v9-intelligent-rotation": {
       "player_projections": 44,
       "quotes_priced": 28,
       "positive_selections": 10,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 20.28
+      "mean_expected_roi_percent": 15.69
     },
     "v10-player-distributions": {
       "player_projections": 44,
       "quotes_priced": 28,
-      "positive_selections": 8,
+      "positive_selections": 9,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 17.26
+      "mean_expected_roi_percent": 10.3
     },
     "v11-combined": {
       "player_projections": 44,
       "quotes_priced": 28,
-      "positive_selections": 9,
+      "positive_selections": 8,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 16.07
+      "mean_expected_roi_percent": 11.66
     },
     "v12-active-minutes": {
       "player_projections": 44,
       "quotes_priced": 28,
-      "positive_selections": 9,
+      "positive_selections": 8,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 16.07
+      "mean_expected_roi_percent": 11.66
     }
   },
   "method": "Latest valid archived pregame projection and latest odds-backed capture per game, same selection and validation as grading. Today is pending until the next-day grading run. Individual sportsbook quote sides are hypothetical opportunities, not placed bets.",
@@ -986,8 +982,8 @@
         "unfavorable": 8,
         "unchanged": 40,
         "mean_price_clv_pp": 0.5,
-        "observed_nonpositive": 14,
-        "mean_minutes_to_nonpositive": 219.27
+        "observed_nonpositive": 16,
+        "mean_minutes_to_nonpositive": 201.24
       },
       "by_hour": {
         "08:00": {
@@ -1005,8 +1001,8 @@
           "unfavorable": 2,
           "unchanged": 2,
           "mean_price_clv_pp": -2.01,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         },
         "09:00": {
           "selections": 5,
@@ -1023,8 +1019,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         },
         "10:00": {
           "selections": 51,
@@ -1169,8 +1165,8 @@
           "unfavorable": 0,
           "unchanged": 10,
           "mean_price_clv_pp": 0.08,
-          "observed_nonpositive": 2,
-          "mean_minutes_to_nonpositive": 286.4
+          "observed_nonpositive": 3,
+          "mean_minutes_to_nonpositive": 200.93
         },
         "Points": {
           "selections": 86,
@@ -1205,8 +1201,8 @@
           "unfavorable": 1,
           "unchanged": 10,
           "mean_price_clv_pp": 0.72,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         },
         "Threes": {
           "selections": 51,
@@ -1243,8 +1239,8 @@
           "unfavorable": 3,
           "unchanged": 11,
           "mean_price_clv_pp": -0.33,
-          "observed_nonpositive": 7,
-          "mean_minutes_to_nonpositive": 253.83
+          "observed_nonpositive": 8,
+          "mean_minutes_to_nonpositive": 225.85
         },
         "10\u201320%": {
           "selections": 76,
@@ -1315,8 +1311,8 @@
           "unfavorable": 0,
           "unchanged": 3,
           "mean_price_clv_pp": 0.0,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         },
         "5\u201310%": {
           "selections": 66,
@@ -1353,8 +1349,8 @@
           "unfavorable": 5,
           "unchanged": 38,
           "mean_price_clv_pp": 0.69,
-          "observed_nonpositive": 14,
-          "mean_minutes_to_nonpositive": 219.27
+          "observed_nonpositive": 15,
+          "mean_minutes_to_nonpositive": 206.65
         },
         "fanduel": {
           "selections": 17,
@@ -1371,8 +1367,8 @@
           "unfavorable": 3,
           "unchanged": 2,
           "mean_price_clv_pp": -1.66,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         }
       }
     },
@@ -1392,8 +1388,8 @@
         "unfavorable": 9,
         "unchanged": 43,
         "mean_price_clv_pp": 0.46,
-        "observed_nonpositive": 14,
-        "mean_minutes_to_nonpositive": 219.27
+        "observed_nonpositive": 16,
+        "mean_minutes_to_nonpositive": 201.24
       },
       "by_hour": {
         "08:00": {
@@ -1411,8 +1407,8 @@
           "unfavorable": 2,
           "unchanged": 2,
           "mean_price_clv_pp": -2.01,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         },
         "09:00": {
           "selections": 6,
@@ -1429,8 +1425,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         },
         "10:00": {
           "selections": 51,
@@ -1593,8 +1589,8 @@
           "unfavorable": 0,
           "unchanged": 10,
           "mean_price_clv_pp": 0.08,
-          "observed_nonpositive": 2,
-          "mean_minutes_to_nonpositive": 286.4
+          "observed_nonpositive": 3,
+          "mean_minutes_to_nonpositive": 200.93
         },
         "Points": {
           "selections": 93,
@@ -1629,8 +1625,8 @@
           "unfavorable": 2,
           "unchanged": 11,
           "mean_price_clv_pp": 0.61,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         },
         "Threes": {
           "selections": 53,
@@ -1667,8 +1663,8 @@
           "unfavorable": 4,
           "unchanged": 13,
           "mean_price_clv_pp": -0.31,
-          "observed_nonpositive": 7,
-          "mean_minutes_to_nonpositive": 253.83
+          "observed_nonpositive": 8,
+          "mean_minutes_to_nonpositive": 225.85
         },
         "10\u201320%": {
           "selections": 76,
@@ -1739,8 +1735,8 @@
           "unfavorable": 0,
           "unchanged": 3,
           "mean_price_clv_pp": 0.0,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         },
         "5\u201310%": {
           "selections": 69,
@@ -1777,8 +1773,8 @@
           "unfavorable": 5,
           "unchanged": 41,
           "mean_price_clv_pp": 0.65,
-          "observed_nonpositive": 14,
-          "mean_minutes_to_nonpositive": 219.27
+          "observed_nonpositive": 15,
+          "mean_minutes_to_nonpositive": 206.65
         },
         "fanduel": {
           "selections": 21,
@@ -1795,8 +1791,8 @@
           "unfavorable": 4,
           "unchanged": 2,
           "mean_price_clv_pp": -1.48,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         }
       }
     },
@@ -2102,8 +2098,8 @@
         "unfavorable": 4,
         "unchanged": 22,
         "mean_price_clv_pp": 0.33,
-        "observed_nonpositive": 4,
-        "mean_minutes_to_nonpositive": 93.6
+        "observed_nonpositive": 6,
+        "mean_minutes_to_nonpositive": 87.42
       },
       "by_hour": {
         "08:00": {
@@ -2121,8 +2117,8 @@
           "unfavorable": 2,
           "unchanged": 2,
           "mean_price_clv_pp": -2.01,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         },
         "09:00": {
           "selections": 5,
@@ -2139,8 +2135,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         },
         "10:00": {
           "selections": 51,
@@ -2249,8 +2245,8 @@
           "unfavorable": 0,
           "unchanged": 5,
           "mean_price_clv_pp": 0.13,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         },
         "Points": {
           "selections": 43,
@@ -2285,8 +2281,8 @@
           "unfavorable": 1,
           "unchanged": 5,
           "mean_price_clv_pp": 0.68,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         },
         "Threes": {
           "selections": 26,
@@ -2323,8 +2319,8 @@
           "unfavorable": 1,
           "unchanged": 3,
           "mean_price_clv_pp": -1.39,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         },
         "10\u201320%": {
           "selections": 41,
@@ -2395,8 +2391,8 @@
           "unfavorable": 0,
           "unchanged": 2,
           "mean_price_clv_pp": 0.0,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         },
         "5\u201310%": {
           "selections": 38,
@@ -2433,8 +2429,8 @@
           "unfavorable": 2,
           "unchanged": 20,
           "mean_price_clv_pp": 0.65,
-          "observed_nonpositive": 4,
-          "mean_minutes_to_nonpositive": 93.6
+          "observed_nonpositive": 5,
+          "mean_minutes_to_nonpositive": 80.88
         },
         "fanduel": {
           "selections": 10,
@@ -2451,8 +2447,8 @@
           "unfavorable": 2,
           "unchanged": 2,
           "mean_price_clv_pp": -2.01,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         }
       }
     },
@@ -2472,8 +2468,8 @@
         "unfavorable": 5,
         "unchanged": 25,
         "mean_price_clv_pp": 0.28,
-        "observed_nonpositive": 4,
-        "mean_minutes_to_nonpositive": 93.6
+        "observed_nonpositive": 6,
+        "mean_minutes_to_nonpositive": 87.42
       },
       "by_hour": {
         "08:00": {
@@ -2491,8 +2487,8 @@
           "unfavorable": 2,
           "unchanged": 2,
           "mean_price_clv_pp": -2.01,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         },
         "09:00": {
           "selections": 6,
@@ -2509,8 +2505,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         },
         "10:00": {
           "selections": 51,
@@ -2637,8 +2633,8 @@
           "unfavorable": 0,
           "unchanged": 5,
           "mean_price_clv_pp": 0.13,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         },
         "Points": {
           "selections": 48,
@@ -2673,8 +2669,8 @@
           "unfavorable": 2,
           "unchanged": 6,
           "mean_price_clv_pp": 0.49,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         },
         "Threes": {
           "selections": 26,
@@ -2711,8 +2707,8 @@
           "unfavorable": 2,
           "unchanged": 5,
           "mean_price_clv_pp": -0.88,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         },
         "10\u201320%": {
           "selections": 41,
@@ -2783,8 +2779,8 @@
           "unfavorable": 0,
           "unchanged": 2,
           "mean_price_clv_pp": 0.0,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         },
         "5\u201310%": {
           "selections": 40,
@@ -2821,8 +2817,8 @@
           "unfavorable": 2,
           "unchanged": 23,
           "mean_price_clv_pp": 0.59,
-          "observed_nonpositive": 4,
-          "mean_minutes_to_nonpositive": 93.6
+          "observed_nonpositive": 5,
+          "mean_minutes_to_nonpositive": 80.88
         },
         "fanduel": {
           "selections": 13,
@@ -2839,8 +2835,8 @@
           "unfavorable": 3,
           "unchanged": 2,
           "mean_price_clv_pp": -1.73,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         }
       }
     },
@@ -2860,8 +2856,8 @@
         "unfavorable": 0,
         "unchanged": 0,
         "mean_price_clv_pp": null,
-        "observed_nonpositive": 0,
-        "mean_minutes_to_nonpositive": null
+        "observed_nonpositive": 2,
+        "mean_minutes_to_nonpositive": 75.05
       },
       "by_hour": {
         "08:00": {
@@ -2879,8 +2875,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         },
         "09:00": {
           "selections": 5,
@@ -2897,8 +2893,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         }
       },
       "by_market": {
@@ -2917,8 +2913,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         },
         "Points": {
           "selections": 2,
@@ -2953,8 +2949,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         }
       },
       "by_edge": {
@@ -2973,8 +2969,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         },
         "10\u201320%": {
           "selections": 3,
@@ -3027,8 +3023,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         }
       },
       "by_book": {
@@ -3047,8 +3043,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         },
         "fanduel": {
           "selections": 2,
@@ -3065,8 +3061,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         }
       }
     },
@@ -3086,8 +3082,8 @@
         "unfavorable": 0,
         "unchanged": 0,
         "mean_price_clv_pp": null,
-        "observed_nonpositive": 0,
-        "mean_minutes_to_nonpositive": null
+        "observed_nonpositive": 2,
+        "mean_minutes_to_nonpositive": 75.05
       },
       "by_hour": {
         "08:00": {
@@ -3105,8 +3101,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         },
         "09:00": {
           "selections": 6,
@@ -3123,8 +3119,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         }
       },
       "by_market": {
@@ -3143,8 +3139,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         },
         "Points": {
           "selections": 3,
@@ -3179,8 +3175,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         }
       },
       "by_edge": {
@@ -3199,8 +3195,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         },
         "10\u201320%": {
           "selections": 3,
@@ -3253,8 +3249,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         }
       },
       "by_book": {
@@ -3273,8 +3269,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 30.0
         },
         "fanduel": {
           "selections": 2,
@@ -3291,8 +3287,8 @@
           "unfavorable": 0,
           "unchanged": 0,
           "mean_price_clv_pp": null,
-          "observed_nonpositive": 0,
-          "mean_minutes_to_nonpositive": null
+          "observed_nonpositive": 1,
+          "mean_minutes_to_nonpositive": 120.1
         }
       }
     }
