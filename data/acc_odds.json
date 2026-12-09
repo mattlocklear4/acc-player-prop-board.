@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-08T04:16:39.440900+00:00",
+  "collected_at": "2026-12-09T01:16:28.092029+00:00",
   "source": "The Odds API",
   "sport": "basketball_ncaab",
   "games": [
@@ -11,108 +11,36 @@
       "acc_team": "Virginia",
       "bookmakers": [
         {
-          "key": "betonlineag",
-          "title": "BetOnline.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-08T04:16:22Z",
-              "outcomes": [
-                {
-                  "name": "Bethune-Cookman Wildcats",
-                  "point": 33.0,
-                  "price": -105
-                },
-                {
-                  "name": "Virginia Cavaliers",
-                  "point": -33.0,
-                  "price": -115
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-08T04:16:22Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 153.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 153.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "lowvig",
-          "title": "LowVig.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-08T04:15:44Z",
-              "outcomes": [
-                {
-                  "name": "Bethune-Cookman Wildcats",
-                  "point": 33.0,
-                  "price": -101
-                },
-                {
-                  "name": "Virginia Cavaliers",
-                  "point": -33.0,
-                  "price": -111
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-08T04:15:44Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 153.5,
-                  "price": -108
-                },
-                {
-                  "name": "Under",
-                  "point": 153.5,
-                  "price": -108
-                }
-              ]
-            }
-          }
-        },
-        {
           "key": "betmgm",
           "title": "BetMGM",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:03Z",
+              "last_update": "2026-12-09T01:16:13Z",
               "outcomes": [
                 {
                   "name": "Bethune-Cookman Wildcats",
-                  "point": 33.5,
-                  "price": -110
+                  "point": 31.5,
+                  "price": -118
                 },
                 {
                   "name": "Virginia Cavaliers",
-                  "point": -33.5,
+                  "point": -31.5,
                   "price": -110
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:03Z",
+              "last_update": "2026-12-09T01:16:13Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 153.5,
-                  "price": -110
+                  "point": 135.5,
+                  "price": -105
                 },
                 {
                   "name": "Under",
-                  "point": 153.5,
-                  "price": -110
+                  "point": 135.5,
+                  "price": -125
                 }
               ]
             }
@@ -123,32 +51,32 @@
           "title": "FanDuel",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:00Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "Bethune-Cookman Wildcats",
-                  "point": 33.5,
-                  "price": -110
+                  "point": 30.5,
+                  "price": -114
                 },
                 {
                   "name": "Virginia Cavaliers",
-                  "point": -33.5,
-                  "price": -110
+                  "point": -30.5,
+                  "price": -114
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:00Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 153.5,
-                  "price": -115
+                  "point": 134.5,
+                  "price": -114
                 },
                 {
                   "name": "Under",
-                  "point": 153.5,
-                  "price": -105
+                  "point": 134.5,
+                  "price": -114
                 }
               ]
             }
@@ -159,32 +87,32 @@
           "title": "DraftKings",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:15:48Z",
+              "last_update": "2026-12-09T01:16:20Z",
               "outcomes": [
                 {
                   "name": "Bethune-Cookman Wildcats",
-                  "point": 33.5,
-                  "price": -111
+                  "point": 30.5,
+                  "price": -105
                 },
                 {
                   "name": "Virginia Cavaliers",
-                  "point": -33.5,
-                  "price": -109
+                  "point": -30.5,
+                  "price": -125
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:15:48Z",
+              "last_update": "2026-12-09T01:16:20Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 153.5,
-                  "price": -109
+                  "point": 136.5,
+                  "price": -120
                 },
                 {
                   "name": "Under",
-                  "point": 153.5,
-                  "price": -111
+                  "point": 136.5,
+                  "price": -110
                 }
               ]
             }
@@ -195,31 +123,31 @@
           "title": "Bovada",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:28Z",
+              "last_update": "2026-12-09T01:16:24Z",
               "outcomes": [
                 {
                   "name": "Bethune-Cookman Wildcats",
-                  "point": 33.5,
-                  "price": -110
+                  "point": 31.5,
+                  "price": -120
                 },
                 {
                   "name": "Virginia Cavaliers",
-                  "point": -33.5,
+                  "point": -31.5,
                   "price": -110
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:28Z",
+              "last_update": "2026-12-09T01:16:24Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 153.5,
-                  "price": -110
+                  "point": 136.5,
+                  "price": -120
                 },
                 {
                   "name": "Under",
-                  "point": 153.5,
+                  "point": 136.5,
                   "price": -110
                 }
               ]
@@ -231,32 +159,32 @@
           "title": "BetRivers",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:15:58Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "Bethune-Cookman Wildcats",
-                  "point": 33.5,
-                  "price": -117
+                  "point": 29.5,
+                  "price": -115
                 },
                 {
                   "name": "Virginia Cavaliers",
-                  "point": -33.5,
-                  "price": -107
+                  "point": -29.5,
+                  "price": -125
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:15:58Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 153.5,
-                  "price": -113
+                  "point": 134.5,
+                  "price": -115
                 },
                 {
                   "name": "Under",
-                  "point": 153.5,
-                  "price": -110
+                  "point": 134.5,
+                  "price": -129
                 }
               ]
             }
@@ -272,107 +200,35 @@
       "acc_team": "Syracuse",
       "bookmakers": [
         {
-          "key": "betonlineag",
-          "title": "BetOnline.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-08T04:16:22Z",
-              "outcomes": [
-                {
-                  "name": "Colgate Raiders",
-                  "point": 13.5,
-                  "price": -110
-                },
-                {
-                  "name": "Syracuse Orange",
-                  "point": -13.5,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-08T04:16:22Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 141.0,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 141.0,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "lowvig",
-          "title": "LowVig.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-08T04:15:44Z",
-              "outcomes": [
-                {
-                  "name": "Colgate Raiders",
-                  "point": 13.5,
-                  "price": -106
-                },
-                {
-                  "name": "Syracuse Orange",
-                  "point": -13.5,
-                  "price": -106
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-08T04:15:44Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 141.0,
-                  "price": -108
-                },
-                {
-                  "name": "Under",
-                  "point": 141.0,
-                  "price": -108
-                }
-              ]
-            }
-          }
-        },
-        {
           "key": "betmgm",
           "title": "BetMGM",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:03Z",
+              "last_update": "2026-12-09T01:16:13Z",
               "outcomes": [
                 {
                   "name": "Colgate Raiders",
                   "point": 13.5,
-                  "price": -110
+                  "price": -115
                 },
                 {
                   "name": "Syracuse Orange",
                   "point": -13.5,
-                  "price": -110
+                  "price": -115
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:03Z",
+              "last_update": "2026-12-09T01:16:13Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 140.5,
-                  "price": -115
+                  "point": 147.5,
+                  "price": -125
                 },
                 {
                   "name": "Under",
-                  "point": 140.5,
+                  "point": 147.5,
                   "price": -105
                 }
               ]
@@ -384,32 +240,32 @@
           "title": "FanDuel",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:00Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "Colgate Raiders",
-                  "point": 13.5,
-                  "price": -110
+                  "point": 15.5,
+                  "price": -118
                 },
                 {
                   "name": "Syracuse Orange",
-                  "point": -13.5,
-                  "price": -110
+                  "point": -15.5,
+                  "price": -112
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:00Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 140.5,
-                  "price": -110
+                  "point": 146.5,
+                  "price": -125
                 },
                 {
                   "name": "Under",
-                  "point": 140.5,
-                  "price": -110
+                  "point": 146.5,
+                  "price": -106
                 }
               ]
             }
@@ -420,7 +276,7 @@
           "title": "DraftKings",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:15:48Z",
+              "last_update": "2026-12-09T01:16:20Z",
               "outcomes": [
                 {
                   "name": "Colgate Raiders",
@@ -430,283 +286,22 @@
                 {
                   "name": "Syracuse Orange",
                   "point": -13.5,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-08T04:15:48Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 140.5,
-                  "price": -112
-                },
-                {
-                  "name": "Under",
-                  "point": 140.5,
-                  "price": -108
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-08T04:16:28Z",
-              "outcomes": [
-                {
-                  "name": "Colgate Raiders",
-                  "point": 13.5,
-                  "price": -110
-                },
-                {
-                  "name": "Syracuse Orange",
-                  "point": -13.5,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-08T04:16:28Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 140.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 140.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "betrivers",
-          "title": "BetRivers",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-08T04:15:58Z",
-              "outcomes": [
-                {
-                  "name": "Colgate Raiders",
-                  "point": 13.5,
-                  "price": -113
-                },
-                {
-                  "name": "Syracuse Orange",
-                  "point": -13.5,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-08T04:15:58Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 139.5,
-                  "price": -114
-                },
-                {
-                  "name": "Under",
-                  "point": 139.5,
-                  "price": -108
-                }
-              ]
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "4e475e12e1a95b7aed5efff65df03cb7",
-      "commence_time": "2026-12-09T00:00:00Z",
-      "home_team": "Wake Forest Demon Deacons",
-      "away_team": "Hampton Pirates",
-      "acc_team": "Wake Forest",
-      "bookmakers": [
-        {
-          "key": "betonlineag",
-          "title": "BetOnline.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-08T04:16:21Z",
-              "outcomes": [
-                {
-                  "name": "Hampton Pirates",
-                  "point": 23.5,
-                  "price": -110
-                },
-                {
-                  "name": "Wake Forest Demon Deacons",
-                  "point": -23.5,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-08T04:16:21Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 142.0,
-                  "price": -115
-                },
-                {
-                  "name": "Under",
-                  "point": 142.0,
-                  "price": -105
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "lowvig",
-          "title": "LowVig.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-08T04:15:44Z",
-              "outcomes": [
-                {
-                  "name": "Hampton Pirates",
-                  "point": 23.5,
-                  "price": -106
-                },
-                {
-                  "name": "Wake Forest Demon Deacons",
-                  "point": -23.5,
-                  "price": -106
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-08T04:15:44Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 142.0,
-                  "price": -113
-                },
-                {
-                  "name": "Under",
-                  "point": 142.0,
-                  "price": -103
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-08T04:16:00Z",
-              "outcomes": [
-                {
-                  "name": "Hampton Pirates",
-                  "point": 23.5,
-                  "price": -102
-                },
-                {
-                  "name": "Wake Forest Demon Deacons",
-                  "point": -23.5,
                   "price": -120
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:00Z",
+              "last_update": "2026-12-09T01:16:20Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 141.5,
-                  "price": -115
-                },
-                {
-                  "name": "Under",
-                  "point": 141.5,
-                  "price": -105
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "betmgm",
-          "title": "BetMGM",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-08T04:16:03Z",
-              "outcomes": [
-                {
-                  "name": "Hampton Pirates",
-                  "point": 23.5,
-                  "price": -105
-                },
-                {
-                  "name": "Wake Forest Demon Deacons",
-                  "point": -23.5,
-                  "price": -115
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-08T04:16:03Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 142.5,
+                  "point": 147.5,
                   "price": -110
                 },
                 {
                   "name": "Under",
-                  "point": 142.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "draftkings",
-          "title": "DraftKings",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-08T04:15:48Z",
-              "outcomes": [
-                {
-                  "name": "Hampton Pirates",
-                  "point": 23.5,
-                  "price": -110
-                },
-                {
-                  "name": "Wake Forest Demon Deacons",
-                  "point": -23.5,
-                  "price": -110
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-08T04:15:48Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 142.5,
-                  "price": -105
-                },
-                {
-                  "name": "Under",
-                  "point": 142.5,
-                  "price": -116
+                  "point": 147.5,
+                  "price": -120
                 }
               ]
             }
@@ -717,32 +312,32 @@
           "title": "Bovada",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:28Z",
+              "last_update": "2026-12-09T01:16:24Z",
               "outcomes": [
                 {
-                  "name": "Hampton Pirates",
-                  "point": 24.0,
-                  "price": -115
+                  "name": "Colgate Raiders",
+                  "point": 13.5,
+                  "price": -110
                 },
                 {
-                  "name": "Wake Forest Demon Deacons",
-                  "point": -24.0,
-                  "price": -105
+                  "name": "Syracuse Orange",
+                  "point": -13.5,
+                  "price": -120
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:28Z",
+              "last_update": "2026-12-09T01:16:24Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 142.0,
-                  "price": -110
+                  "point": 147.0,
+                  "price": -116
                 },
                 {
                   "name": "Under",
-                  "point": 142.0,
-                  "price": -110
+                  "point": 147.0,
+                  "price": -114
                 }
               ]
             }
@@ -753,68 +348,32 @@
           "title": "BetRivers",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:15:58Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
-                  "name": "Hampton Pirates",
-                  "point": 23.5,
-                  "price": -112
+                  "name": "Colgate Raiders",
+                  "point": 14.5,
+                  "price": -127
                 },
                 {
-                  "name": "Wake Forest Demon Deacons",
-                  "point": -23.5,
-                  "price": -112
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-08T04:15:58Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 141.5,
-                  "price": -109
-                },
-                {
-                  "name": "Under",
-                  "point": 141.5,
+                  "name": "Syracuse Orange",
+                  "point": -14.5,
                   "price": -114
                 }
               ]
-            }
-          }
-        },
-        {
-          "key": "betus",
-          "title": "BetUS",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-08T04:16:10Z",
-              "outcomes": [
-                {
-                  "name": "Hampton Pirates",
-                  "point": 23.5,
-                  "price": -110
-                },
-                {
-                  "name": "Wake Forest Demon Deacons",
-                  "point": -23.5,
-                  "price": -110
-                }
-              ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:10Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 142.0,
-                  "price": -115
+                  "point": 147.5,
+                  "price": -113
                 },
                 {
                   "name": "Under",
-                  "point": 142.0,
-                  "price": -105
+                  "point": 147.5,
+                  "price": -132
                 }
               ]
             }
@@ -830,108 +389,36 @@
       "acc_team": "Notre Dame",
       "bookmakers": [
         {
-          "key": "betonlineag",
-          "title": "BetOnline.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-08T04:16:22Z",
-              "outcomes": [
-                {
-                  "name": "LIU Sharks",
-                  "point": 26.0,
-                  "price": -105
-                },
-                {
-                  "name": "Notre Dame Fighting Irish",
-                  "point": -26.0,
-                  "price": -115
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-08T04:16:22Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 148.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 148.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "lowvig",
-          "title": "LowVig.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-08T04:15:44Z",
-              "outcomes": [
-                {
-                  "name": "LIU Sharks",
-                  "point": 26.0,
-                  "price": -101
-                },
-                {
-                  "name": "Notre Dame Fighting Irish",
-                  "point": -26.0,
-                  "price": -111
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-08T04:15:44Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 148.5,
-                  "price": -108
-                },
-                {
-                  "name": "Under",
-                  "point": 148.5,
-                  "price": -108
-                }
-              ]
-            }
-          }
-        },
-        {
           "key": "betmgm",
           "title": "BetMGM",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:03Z",
+              "last_update": "2026-12-09T01:16:13Z",
               "outcomes": [
                 {
                   "name": "LIU Sharks",
-                  "point": 26.5,
-                  "price": -115
+                  "point": 16.5,
+                  "price": -118
                 },
                 {
                   "name": "Notre Dame Fighting Irish",
-                  "point": -26.5,
-                  "price": -105
+                  "point": -16.5,
+                  "price": -110
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:03Z",
+              "last_update": "2026-12-09T01:16:13Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 148.5,
-                  "price": -105
+                  "point": 126.5,
+                  "price": -110
                 },
                 {
                   "name": "Under",
-                  "point": 148.5,
-                  "price": -115
+                  "point": 126.5,
+                  "price": -118
                 }
               ]
             }
@@ -942,32 +429,32 @@
           "title": "FanDuel",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:00Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "LIU Sharks",
-                  "point": 25.5,
-                  "price": -110
+                  "point": 17.5,
+                  "price": -118
                 },
                 {
                   "name": "Notre Dame Fighting Irish",
-                  "point": -25.5,
-                  "price": -110
+                  "point": -17.5,
+                  "price": -112
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:00Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 147.5,
+                  "point": 128.5,
                   "price": -110
                 },
                 {
                   "name": "Under",
-                  "point": 147.5,
-                  "price": -110
+                  "point": 128.5,
+                  "price": -120
                 }
               ]
             }
@@ -978,32 +465,32 @@
           "title": "DraftKings",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:15:48Z",
+              "last_update": "2026-12-09T01:16:20Z",
               "outcomes": [
                 {
                   "name": "LIU Sharks",
-                  "point": 26.5,
-                  "price": -116
+                  "point": 15.5,
+                  "price": -105
                 },
                 {
                   "name": "Notre Dame Fighting Irish",
-                  "point": -26.5,
-                  "price": -104
+                  "point": -15.5,
+                  "price": -125
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:15:48Z",
+              "last_update": "2026-12-09T01:16:20Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 147.5,
+                  "point": 126.5,
                   "price": -115
                 },
                 {
                   "name": "Under",
-                  "point": 147.5,
-                  "price": -105
+                  "point": 126.5,
+                  "price": -115
                 }
               ]
             }
@@ -1014,32 +501,32 @@
           "title": "BetRivers",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:15:58Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "LIU Sharks",
-                  "point": 25.5,
-                  "price": -115
+                  "point": 16.5,
+                  "price": -117
                 },
                 {
                   "name": "Notre Dame Fighting Irish",
-                  "point": -25.5,
-                  "price": -108
+                  "point": -16.5,
+                  "price": -124
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:15:58Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 147.5,
-                  "price": -110
+                  "point": 125.5,
+                  "price": -129
                 },
                 {
                   "name": "Under",
-                  "point": 147.5,
-                  "price": -113
+                  "point": 125.5,
+                  "price": -115
                 }
               ]
             }
@@ -1050,32 +537,257 @@
           "title": "Bovada",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:28Z",
+              "last_update": "2026-12-09T01:16:24Z",
               "outcomes": [
                 {
                   "name": "LIU Sharks",
-                  "point": 25.5,
+                  "point": 15.5,
                   "price": -105
                 },
                 {
                   "name": "Notre Dame Fighting Irish",
-                  "point": -25.5,
-                  "price": -115
+                  "point": -15.5,
+                  "price": -125
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:28Z",
+              "last_update": "2026-12-09T01:16:24Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 148.5,
+                  "point": 126.5,
+                  "price": -115
+                },
+                {
+                  "name": "Under",
+                  "point": 126.5,
+                  "price": -115
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "4e475e12e1a95b7aed5efff65df03cb7",
+      "commence_time": "2026-12-09T00:01:12Z",
+      "home_team": "Wake Forest Demon Deacons",
+      "away_team": "Hampton Pirates",
+      "acc_team": "Wake Forest",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:15:57Z",
+              "outcomes": [
+                {
+                  "name": "Hampton Pirates",
+                  "point": 34.5,
+                  "price": -108
+                },
+                {
+                  "name": "Wake Forest Demon Deacons",
+                  "point": -34.5,
+                  "price": -122
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:15:57Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 179.5,
+                  "price": -112
+                },
+                {
+                  "name": "Under",
+                  "point": 179.5,
+                  "price": -118
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:13Z",
+              "outcomes": [
+                {
+                  "name": "Hampton Pirates",
+                  "point": 37.5,
+                  "price": -110
+                },
+                {
+                  "name": "Wake Forest Demon Deacons",
+                  "point": -37.5,
+                  "price": -118
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:13Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 179.5,
                   "price": -105
                 },
                 {
                   "name": "Under",
-                  "point": 148.5,
+                  "point": 179.5,
+                  "price": -125
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:20Z",
+              "outcomes": [
+                {
+                  "name": "Hampton Pirates",
+                  "point": 38.5,
+                  "price": -125
+                },
+                {
+                  "name": "Wake Forest Demon Deacons",
+                  "point": -38.5,
+                  "price": -105
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:20Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 178.5,
                   "price": -115
+                },
+                {
+                  "name": "Under",
+                  "point": 178.5,
+                  "price": -115
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:24Z",
+              "outcomes": [
+                {
+                  "name": "Hampton Pirates",
+                  "point": 37.5,
+                  "price": -105
+                },
+                {
+                  "name": "Wake Forest Demon Deacons",
+                  "point": -37.5,
+                  "price": -125
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:24Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 178.5,
+                  "price": -115
+                },
+                {
+                  "name": "Under",
+                  "point": 178.5,
+                  "price": -115
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betrivers",
+          "title": "BetRivers",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:15:57Z",
+              "outcomes": [
+                {
+                  "name": "Hampton Pirates",
+                  "point": 37.5,
+                  "price": -132
+                },
+                {
+                  "name": "Wake Forest Demon Deacons",
+                  "point": -37.5,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:15:57Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 178.5,
+                  "price": -113
+                },
+                {
+                  "name": "Under",
+                  "point": 178.5,
+                  "price": -132
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:05Z",
+              "outcomes": [
+                {
+                  "name": "Hampton Pirates",
+                  "point": 34.5,
+                  "price": -105
+                },
+                {
+                  "name": "Wake Forest Demon Deacons",
+                  "point": -34.5,
+                  "price": -125
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:05Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 179.5,
+                  "price": -118
+                },
+                {
+                  "name": "Under",
+                  "point": 179.5,
+                  "price": -105
                 }
               ]
             }
@@ -1095,32 +807,32 @@
           "title": "BetOnline.ag",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:21Z",
+              "last_update": "2026-12-09T01:01:55Z",
               "outcomes": [
                 {
                   "name": "SMU Mustangs",
-                  "point": -18.5,
+                  "point": -17.5,
                   "price": -115
                 },
                 {
                   "name": "UTSA Roadrunners",
-                  "point": 18.5,
+                  "point": 17.5,
                   "price": -105
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:21Z",
+              "last_update": "2026-12-09T01:01:55Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 158.0,
-                  "price": -115
+                  "point": 159.5,
+                  "price": -110
                 },
                 {
                   "name": "Under",
-                  "point": 158.0,
-                  "price": -105
+                  "point": 159.5,
+                  "price": -110
                 }
               ]
             }
@@ -1131,32 +843,32 @@
           "title": "LowVig.ag",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:15:44Z",
+              "last_update": "2026-12-09T01:01:58Z",
               "outcomes": [
                 {
                   "name": "SMU Mustangs",
-                  "point": -18.5,
+                  "point": -17.5,
                   "price": -111
                 },
                 {
                   "name": "UTSA Roadrunners",
-                  "point": 18.5,
+                  "point": 17.5,
                   "price": -101
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:15:44Z",
+              "last_update": "2026-12-09T01:01:58Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 158.0,
-                  "price": -113
+                  "point": 159.5,
+                  "price": -108
                 },
                 {
                   "name": "Under",
-                  "point": 158.0,
-                  "price": -103
+                  "point": 159.5,
+                  "price": -108
                 }
               ]
             }
@@ -1167,32 +879,32 @@
           "title": "FanDuel",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:00Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "SMU Mustangs",
-                  "point": -18.5,
-                  "price": -120
+                  "point": -19.5,
+                  "price": -114
                 },
                 {
                   "name": "UTSA Roadrunners",
-                  "point": 18.5,
-                  "price": -102
+                  "point": 19.5,
+                  "price": -114
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:00Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 157.5,
-                  "price": -115
+                  "point": 147.5,
+                  "price": -118
                 },
                 {
                   "name": "Under",
-                  "point": 157.5,
-                  "price": -105
+                  "point": 147.5,
+                  "price": -112
                 }
               ]
             }
@@ -1203,7 +915,7 @@
           "title": "BetMGM",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:03Z",
+              "last_update": "2026-12-09T01:16:13Z",
               "outcomes": [
                 {
                   "name": "SMU Mustangs",
@@ -1213,22 +925,22 @@
                 {
                   "name": "UTSA Roadrunners",
                   "point": 18.5,
-                  "price": -105
+                  "price": -110
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:03Z",
+              "last_update": "2026-12-09T01:16:13Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 158.5,
-                  "price": -110
+                  "point": 149.5,
+                  "price": -115
                 },
                 {
                   "name": "Under",
-                  "point": 158.5,
-                  "price": -110
+                  "point": 149.5,
+                  "price": -115
                 }
               ]
             }
@@ -1239,32 +951,32 @@
           "title": "DraftKings",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:15:48Z",
+              "last_update": "2026-12-09T01:16:20Z",
               "outcomes": [
                 {
                   "name": "SMU Mustangs",
-                  "point": -18.5,
-                  "price": -112
+                  "point": -19.5,
+                  "price": -108
                 },
                 {
                   "name": "UTSA Roadrunners",
-                  "point": 18.5,
-                  "price": -108
+                  "point": 19.5,
+                  "price": -120
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:15:48Z",
+              "last_update": "2026-12-09T01:16:20Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 158.5,
-                  "price": -110
+                  "point": 151.5,
+                  "price": -113
                 },
                 {
                   "name": "Under",
-                  "point": 158.5,
-                  "price": -110
+                  "point": 151.5,
+                  "price": -115
                 }
               ]
             }
@@ -1275,32 +987,32 @@
           "title": "BetRivers",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:15:58Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "SMU Mustangs",
-                  "point": -20.5,
-                  "price": 114
+                  "point": -17.5,
+                  "price": -132
                 },
                 {
                   "name": "UTSA Roadrunners",
-                  "point": 20.5,
-                  "price": -141
+                  "point": 17.5,
+                  "price": -114
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:15:58Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 157.5,
-                  "price": -115
+                  "point": 148.5,
+                  "price": -121
                 },
                 {
                   "name": "Under",
-                  "point": 157.5,
-                  "price": -108
+                  "point": 148.5,
+                  "price": -122
                 }
               ]
             }
@@ -1311,68 +1023,32 @@
           "title": "Bovada",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:28Z",
-              "outcomes": [
-                {
-                  "name": "SMU Mustangs",
-                  "point": -19.0,
-                  "price": -105
-                },
-                {
-                  "name": "UTSA Roadrunners",
-                  "point": 19.0,
-                  "price": -115
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-08T04:16:28Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 158.0,
-                  "price": -105
-                },
-                {
-                  "name": "Under",
-                  "point": 158.0,
-                  "price": -115
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "betus",
-          "title": "BetUS",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-08T04:16:10Z",
+              "last_update": "2026-12-09T01:16:24Z",
               "outcomes": [
                 {
                   "name": "SMU Mustangs",
                   "point": -18.5,
-                  "price": -115
+                  "price": -120
                 },
                 {
                   "name": "UTSA Roadrunners",
                   "point": 18.5,
-                  "price": -105
+                  "price": -110
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:10Z",
+              "last_update": "2026-12-09T01:16:24Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 158.0,
+                  "point": 151.5,
                   "price": -115
                 },
                 {
                   "name": "Under",
-                  "point": 158.0,
-                  "price": -105
+                  "point": 151.5,
+                  "price": -115
                 }
               ]
             }
@@ -1383,32 +1059,32 @@
           "title": "MyBookie.ag",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:19Z",
+              "last_update": "2026-12-09T01:16:05Z",
               "outcomes": [
                 {
                   "name": "SMU Mustangs",
-                  "point": -18.5,
-                  "price": -110
+                  "point": -19.5,
+                  "price": -111
                 },
                 {
                   "name": "UTSA Roadrunners",
-                  "point": 18.5,
-                  "price": -110
+                  "point": 19.5,
+                  "price": -118
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:19Z",
+              "last_update": "2026-12-09T01:16:05Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 158.0,
-                  "price": -110
+                  "point": 148.5,
+                  "price": -111
                 },
                 {
                   "name": "Under",
-                  "point": 158.0,
-                  "price": -110
+                  "point": 148.5,
+                  "price": -111
                 }
               ]
             }
@@ -1428,31 +1104,31 @@
           "title": "BetOnline.ag",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:21Z",
+              "last_update": "2026-12-09T01:16:23Z",
               "outcomes": [
                 {
                   "name": "Duke Blue Devils",
-                  "point": -11.5,
-                  "price": -110
+                  "point": -12.5,
+                  "price": -107
                 },
                 {
                   "name": "Georgia Bulldogs",
-                  "point": 11.5,
-                  "price": -110
+                  "point": 12.5,
+                  "price": -113
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:21Z",
+              "last_update": "2026-12-09T01:16:23Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 156.5,
+                  "point": 156.0,
                   "price": -110
                 },
                 {
                   "name": "Under",
-                  "point": 156.5,
+                  "point": 156.0,
                   "price": -110
                 }
               ]
@@ -1464,31 +1140,31 @@
           "title": "LowVig.ag",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:15:44Z",
+              "last_update": "2026-12-09T01:15:36Z",
               "outcomes": [
                 {
                   "name": "Duke Blue Devils",
-                  "point": -11.5,
-                  "price": -106
+                  "point": -12.5,
+                  "price": -103
                 },
                 {
                   "name": "Georgia Bulldogs",
-                  "point": 11.5,
-                  "price": -106
+                  "point": 12.5,
+                  "price": -109
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:15:44Z",
+              "last_update": "2026-12-09T01:15:36Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 156.5,
+                  "point": 156.0,
                   "price": -108
                 },
                 {
                   "name": "Under",
-                  "point": 156.5,
+                  "point": 156.0,
                   "price": -108
                 }
               ]
@@ -1500,31 +1176,31 @@
           "title": "FanDuel",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:00Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "Duke Blue Devils",
-                  "point": -11.5,
-                  "price": -114
+                  "point": -12.5,
+                  "price": -105
                 },
                 {
                   "name": "Georgia Bulldogs",
-                  "point": 11.5,
-                  "price": -106
+                  "point": 12.5,
+                  "price": -115
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:00Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 156.5,
+                  "point": 154.5,
                   "price": -115
                 },
                 {
                   "name": "Under",
-                  "point": 156.5,
+                  "point": 154.5,
                   "price": -105
                 }
               ]
@@ -1536,31 +1212,31 @@
           "title": "BetMGM",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:03Z",
+              "last_update": "2026-12-09T01:16:13Z",
               "outcomes": [
                 {
                   "name": "Duke Blue Devils",
-                  "point": -11.5,
+                  "point": -12.5,
                   "price": -110
                 },
                 {
                   "name": "Georgia Bulldogs",
-                  "point": 11.5,
+                  "point": 12.5,
                   "price": -110
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:03Z",
+              "last_update": "2026-12-09T01:16:13Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 156.5,
+                  "point": 155.5,
                   "price": -115
                 },
                 {
                   "name": "Under",
-                  "point": 156.5,
+                  "point": 155.5,
                   "price": -105
                 }
               ]
@@ -1572,32 +1248,32 @@
           "title": "DraftKings",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:15:48Z",
+              "last_update": "2026-12-09T01:16:20Z",
               "outcomes": [
                 {
                   "name": "Duke Blue Devils",
-                  "point": -11.5,
-                  "price": -111
+                  "point": -12.5,
+                  "price": -107
                 },
                 {
                   "name": "Georgia Bulldogs",
-                  "point": 11.5,
-                  "price": -109
+                  "point": 12.5,
+                  "price": -113
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:15:48Z",
+              "last_update": "2026-12-09T01:16:20Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 156.5,
-                  "price": -111
+                  "point": 155.5,
+                  "price": -109
                 },
                 {
                   "name": "Under",
-                  "point": 156.5,
-                  "price": -109
+                  "point": 155.5,
+                  "price": -111
                 }
               ]
             }
@@ -1608,32 +1284,32 @@
           "title": "BetRivers",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:15:58Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "Duke Blue Devils",
                   "point": -12.5,
-                  "price": 110
+                  "price": -110
                 },
                 {
                   "name": "Georgia Bulldogs",
                   "point": 12.5,
-                  "price": -136
+                  "price": -113
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:15:58Z",
+              "last_update": "2026-12-09T01:15:57Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 154.5,
-                  "price": -132
+                  "point": 155.5,
+                  "price": -107
                 },
                 {
                   "name": "Under",
-                  "point": 154.5,
-                  "price": 106
+                  "point": 155.5,
+                  "price": -117
                 }
               ]
             }
@@ -1644,32 +1320,32 @@
           "title": "Bovada",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:28Z",
+              "last_update": "2026-12-09T01:16:24Z",
               "outcomes": [
                 {
                   "name": "Duke Blue Devils",
-                  "point": -11.5,
-                  "price": -110
+                  "point": -12.5,
+                  "price": -105
                 },
                 {
                   "name": "Georgia Bulldogs",
-                  "point": 11.5,
-                  "price": -110
+                  "point": 12.5,
+                  "price": -115
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:28Z",
+              "last_update": "2026-12-09T01:16:24Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 156.5,
-                  "price": -115
+                  "point": 155.5,
+                  "price": -110
                 },
                 {
                   "name": "Under",
-                  "point": 156.5,
-                  "price": -105
+                  "point": 155.5,
+                  "price": -110
                 }
               ]
             }
@@ -1680,32 +1356,779 @@
           "title": "BetUS",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-08T04:16:10Z",
+              "last_update": "2026-12-09T01:16:23Z",
               "outcomes": [
                 {
                   "name": "Duke Blue Devils",
-                  "point": -11.5,
+                  "point": -12.0,
+                  "price": -115
+                },
+                {
+                  "name": "Georgia Bulldogs",
+                  "point": 12.0,
+                  "price": -105
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:23Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 155.0,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 155.0,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:05Z",
+              "outcomes": [
+                {
+                  "name": "Duke Blue Devils",
+                  "point": -12.0,
                   "price": -110
                 },
                 {
                   "name": "Georgia Bulldogs",
-                  "point": 11.5,
+                  "point": 12.0,
                   "price": -110
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-08T04:16:10Z",
+              "last_update": "2026-12-09T01:16:05Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 156.5,
+                  "point": 155.0,
                   "price": -110
                 },
                 {
                   "name": "Under",
-                  "point": 156.5,
+                  "point": 155.0,
                   "price": -110
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "499bd3db45602bb13785b2bcefc51deb",
+      "commence_time": "2026-12-09T23:00:00Z",
+      "home_team": "Pittsburgh Panthers",
+      "away_team": "West Virginia Mountaineers",
+      "acc_team": "Pittsburgh",
+      "bookmakers": [
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:23Z",
+              "outcomes": [
+                {
+                  "name": "Pittsburgh Panthers",
+                  "point": 1.0,
+                  "price": -110
+                },
+                {
+                  "name": "West Virginia Mountaineers",
+                  "point": -1.0,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:23Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 136.5,
+                  "price": -105
+                },
+                {
+                  "name": "Under",
+                  "point": 136.5,
+                  "price": -115
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "lowvig",
+          "title": "LowVig.ag",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:15:36Z",
+              "outcomes": [
+                {
+                  "name": "Pittsburgh Panthers",
+                  "point": 1.0,
+                  "price": -106
+                },
+                {
+                  "name": "West Virginia Mountaineers",
+                  "point": -1.0,
+                  "price": -106
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:15:36Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 136.5,
+                  "price": -103
+                },
+                {
+                  "name": "Under",
+                  "point": 136.5,
+                  "price": -113
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:15:57Z",
+              "outcomes": [
+                {
+                  "name": "Pittsburgh Panthers",
+                  "point": 1.5,
+                  "price": -112
+                },
+                {
+                  "name": "West Virginia Mountaineers",
+                  "point": -1.5,
+                  "price": -108
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:15:57Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 137.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 137.5,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:20Z",
+              "outcomes": [
+                {
+                  "name": "Pittsburgh Panthers",
+                  "point": 1.5,
+                  "price": -121
+                },
+                {
+                  "name": "West Virginia Mountaineers",
+                  "point": -1.5,
+                  "price": 100
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:20Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 136.5,
+                  "price": -105
+                },
+                {
+                  "name": "Under",
+                  "point": 136.5,
+                  "price": -115
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betrivers",
+          "title": "BetRivers",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:15:57Z",
+              "outcomes": [
+                {
+                  "name": "Pittsburgh Panthers",
+                  "point": 1.5,
+                  "price": -121
+                },
+                {
+                  "name": "West Virginia Mountaineers",
+                  "point": -1.5,
+                  "price": -103
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:15:57Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 136.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 136.5,
+                  "price": -113
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:13Z",
+              "outcomes": [
+                {
+                  "name": "Pittsburgh Panthers",
+                  "point": 1.5,
+                  "price": -118
+                },
+                {
+                  "name": "West Virginia Mountaineers",
+                  "point": -1.5,
+                  "price": -102
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:13Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 136.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 136.5,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betus",
+          "title": "BetUS",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:23Z",
+              "outcomes": [
+                {
+                  "name": "Pittsburgh Panthers",
+                  "point": 1.0,
+                  "price": -110
+                },
+                {
+                  "name": "West Virginia Mountaineers",
+                  "point": -1.0,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:23Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 136.5,
+                  "price": -105
+                },
+                {
+                  "name": "Under",
+                  "point": 136.5,
+                  "price": -115
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "0cbecebad5b3d3f17058200edc8f2e37",
+      "commence_time": "2026-12-10T00:00:00Z",
+      "home_team": "Georgia Tech Yellow Jackets",
+      "away_team": "The Citadel Bulldogs",
+      "acc_team": "Georgia Tech",
+      "bookmakers": [
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:23Z",
+              "outcomes": [
+                {
+                  "name": "Georgia Tech Yellow Jackets",
+                  "point": -15.0,
+                  "price": -110
+                },
+                {
+                  "name": "The Citadel Bulldogs",
+                  "point": 15.0,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:23Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 154.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 154.5,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "lowvig",
+          "title": "LowVig.ag",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:15:36Z",
+              "outcomes": [
+                {
+                  "name": "Georgia Tech Yellow Jackets",
+                  "point": -15.0,
+                  "price": -106
+                },
+                {
+                  "name": "The Citadel Bulldogs",
+                  "point": 15.0,
+                  "price": -106
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:15:36Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 154.5,
+                  "price": -108
+                },
+                {
+                  "name": "Under",
+                  "point": 154.5,
+                  "price": -108
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:15:57Z",
+              "outcomes": [
+                {
+                  "name": "Georgia Tech Yellow Jackets",
+                  "point": -14.5,
+                  "price": -110
+                },
+                {
+                  "name": "The Citadel Bulldogs",
+                  "point": 14.5,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:15:57Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 154.5,
+                  "price": -115
+                },
+                {
+                  "name": "Under",
+                  "point": 154.5,
+                  "price": -105
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:20Z",
+              "outcomes": [
+                {
+                  "name": "Georgia Tech Yellow Jackets",
+                  "point": -14.5,
+                  "price": -114
+                },
+                {
+                  "name": "The Citadel Bulldogs",
+                  "point": 14.5,
+                  "price": -106
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:20Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 154.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 154.5,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:13Z",
+              "outcomes": [
+                {
+                  "name": "Georgia Tech Yellow Jackets",
+                  "point": -14.5,
+                  "price": -115
+                },
+                {
+                  "name": "The Citadel Bulldogs",
+                  "point": 14.5,
+                  "price": -105
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:13Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 154.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 154.5,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betus",
+          "title": "BetUS",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:23Z",
+              "outcomes": [
+                {
+                  "name": "Georgia Tech Yellow Jackets",
+                  "point": -15.0,
+                  "price": -110
+                },
+                {
+                  "name": "The Citadel Bulldogs",
+                  "point": 15.0,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:23Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 154.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 154.5,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bb4365aaaada972a58a50e3cb2e35ee1",
+      "commence_time": "2026-12-10T02:00:00Z",
+      "home_team": "Boston College Eagles",
+      "away_team": "Northeastern Huskies",
+      "acc_team": "Boston College",
+      "bookmakers": [
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:23Z",
+              "outcomes": [
+                {
+                  "name": "Boston College Eagles",
+                  "point": -15.5,
+                  "price": -110
+                },
+                {
+                  "name": "Northeastern Huskies",
+                  "point": 15.5,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:23Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 142.5,
+                  "price": -107
+                },
+                {
+                  "name": "Under",
+                  "point": 142.5,
+                  "price": -113
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "lowvig",
+          "title": "LowVig.ag",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:15:36Z",
+              "outcomes": [
+                {
+                  "name": "Boston College Eagles",
+                  "point": -15.5,
+                  "price": -106
+                },
+                {
+                  "name": "Northeastern Huskies",
+                  "point": 15.5,
+                  "price": -106
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:15:36Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 142.5,
+                  "price": -105
+                },
+                {
+                  "name": "Under",
+                  "point": 142.5,
+                  "price": -111
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:15:57Z",
+              "outcomes": [
+                {
+                  "name": "Boston College Eagles",
+                  "point": -14.5,
+                  "price": -120
+                },
+                {
+                  "name": "Northeastern Huskies",
+                  "point": 14.5,
+                  "price": -102
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:15:57Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 142.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 142.5,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:20Z",
+              "outcomes": [
+                {
+                  "name": "Boston College Eagles",
+                  "point": -15.5,
+                  "price": -108
+                },
+                {
+                  "name": "Northeastern Huskies",
+                  "point": 15.5,
+                  "price": -111
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:20Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 142.5,
+                  "price": -107
+                },
+                {
+                  "name": "Under",
+                  "point": 142.5,
+                  "price": -113
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:13Z",
+              "outcomes": [
+                {
+                  "name": "Boston College Eagles",
+                  "point": -15.5,
+                  "price": -110
+                },
+                {
+                  "name": "Northeastern Huskies",
+                  "point": 15.5,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:13Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 142.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 142.5,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betus",
+          "title": "BetUS",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-09T01:16:23Z",
+              "outcomes": [
+                {
+                  "name": "Boston College Eagles",
+                  "point": -15.5,
+                  "price": -110
+                },
+                {
+                  "name": "Northeastern Huskies",
+                  "point": 15.5,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-09T01:16:23Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 142.5,
+                  "price": -105
+                },
+                {
+                  "name": "Under",
+                  "point": 142.5,
+                  "price": -115
                 }
               ]
             }
