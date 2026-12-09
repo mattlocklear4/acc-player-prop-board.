@@ -1,8 +1,8 @@
 {
-  "checked_at_utc": "2026-12-09T11:38:39.298633+00:00",
+  "checked_at_utc": "2026-12-09T23:42:44.351354+00:00",
   "source": "ESPN unofficial public scoreboard/summary",
   "completed_games_parsed": 21,
-  "new_player_rows": 141,
+  "new_player_rows": 0,
   "total_player_rows": 12035,
   "issues": [],
   "status": "OK"
