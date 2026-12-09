@@ -1,6 +1,6 @@
 {
   "date_eastern": "2026-12-08",
-  "generated_at_utc": "2026-12-09T00:33:35.203891+00:00",
+  "generated_at_utc": "2026-12-09T01:07:52.607007+00:00",
   "schedule_status": "OK_ESPN_CANONICAL",
   "kenpom_source": {
     "source": "supabase_snapshot",
@@ -10,26 +10,6 @@
     "team_count": 365
   },
   "games": [
-    {
-      "game_id": "espn_event_401918974",
-      "tipoff_utc": "2026-12-09T01:00:00+00:00",
-      "home_team": "SMU Mustangs",
-      "away_team": "UTSA Roadrunners",
-      "provider_game_id": null,
-      "schedule_source": "espn_public_scoreboard",
-      "teams": [
-        {
-          "team": "SMU",
-          "opponent": "UTSA Roadrunners",
-          "status": "excluded",
-          "reason": "projection_input_error:unresolved_opponent",
-          "kenpom_snapshot_id": null,
-          "player_count": 0,
-          "players": [],
-          "projected_team_minutes": null
-        }
-      ]
-    },
     {
       "game_id": "espn_event_401906786",
       "tipoff_utc": "2026-12-09T02:00:00+00:00",
@@ -14832,7 +14812,7 @@
       ]
     }
   ],
-  "game_count": 2,
+  "game_count": 1,
   "projection_player_rows": 14,
   "caution": "Research projections; injury and minutes assumptions unverified. No post-tipoff backfill."
 }
