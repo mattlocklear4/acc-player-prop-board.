@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T11:39:27.947023+00:00",
+  "generated_at_utc": "2026-12-09T23:43:23.777755+00:00",
   "method": "Latest actually captured pre-tipoff projection per game; latest odds-backed capture per game. Each distinct sportsbook/market/player/line/side priced quote is graded independently; positive expected ROI only in summaries. Flat 1-unit hypothetical stake; correlated quotes are not independent bets. No backfill or post-tipoff repricing.",
   "status": "PARTIAL",
   "games": 61,
@@ -53606,7 +53606,7 @@
           "wins": 174,
           "losses": 167,
           "pushes": 0,
-          "profit_units": -15.7719,
+          "profit_units": -15.7718,
           "roi_percent": -4.63,
           "mean_expected_roi_percent": 16.7
         },
