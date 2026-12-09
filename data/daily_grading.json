@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-08T21:58:58.398674+00:00",
+  "generated_at_utc": "2026-12-09T11:39:05.390708+00:00",
   "status": "OK",
-  "players_graded": 679,
-  "projected_players": 933,
+  "players_graded": 727,
+  "projected_players": 992,
   "days": [
     {
       "date": "2026-11-21",
@@ -143,33 +143,43 @@
       "issues": 0,
       "participation_exclusions": 28,
       "snapshot_utc": "2026-12-06T13:38:58.881972+00:00"
+    },
+    {
+      "date": "2026-12-08",
+      "games": 6,
+      "games_with_final_logs": 6,
+      "players_graded": 48,
+      "projected_players": 59,
+      "issues": 0,
+      "participation_exclusions": 11,
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00"
     }
   ],
   "metrics": {
     "Minutes": {
-      "n": 679,
-      "mae": 5.281,
-      "bias": -1.502
+      "n": 727,
+      "mae": 5.248,
+      "bias": -1.496
     },
     "Points": {
-      "n": 678,
-      "mae": 3.99,
-      "bias": -0.014
+      "n": 726,
+      "mae": 4.003,
+      "bias": -0.048
     },
     "Rebounds": {
-      "n": 678,
-      "mae": 1.766,
-      "bias": 0.033
+      "n": 726,
+      "mae": 1.756,
+      "bias": -0.014
     },
     "Assists": {
-      "n": 678,
-      "mae": 1.018,
-      "bias": -0.033
+      "n": 726,
+      "mae": 1.014,
+      "bias": -0.049
     },
     "Threes": {
-      "n": 678,
-      "mae": 0.669,
-      "bias": -0.036
+      "n": 726,
+      "mae": 0.664,
+      "bias": -0.039
     }
   },
   "issues": [],
@@ -1950,6 +1960,83 @@
       "game_id": "espn_event_401918059",
       "team": "California",
       "player": "Nicolas Mitrovic",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Owen Odom",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909733",
+      "team": "Wake Forest",
+      "player": "Antonio Dorn",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909733",
+      "team": "Wake Forest",
+      "player": "Lukas Bojovic",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909721",
+      "team": "Syracuse",
+      "player": "Garwey Dual",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909721",
+      "team": "Syracuse",
+      "player": "Gavin Doty",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909721",
+      "team": "Syracuse",
+      "player": "Tasman Goodrick",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401906786",
+      "team": "Duke",
+      "player": "Deron Rippey Jr.",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401906786",
+      "team": "Duke",
+      "player": "Drew Scharnowski",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401906786",
+      "team": "Duke",
+      "player": "Jacob Theodosiou",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401906786",
+      "team": "Duke",
+      "player": "Maxime Meyer",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401906786",
+      "team": "Duke",
+      "player": "Nick Arnold",
       "reason": "confirmed_did_not_play"
     }
   ],
@@ -25696,6 +25783,1686 @@
           "projection": 0.32,
           "actual": 1.0,
           "error": -0.68
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Carter Lang",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 2.5,
+          "actual": 1.0,
+          "error": 1.5
+        },
+        "Points": {
+          "projection": 1.918,
+          "actual": 0.0,
+          "error": 1.918
+        },
+        "Rebounds": {
+          "projection": 0.313,
+          "actual": 0.0,
+          "error": 0.313
+        },
+        "Assists": {
+          "projection": 0.317,
+          "actual": 0.0,
+          "error": 0.317
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Chance Mallory",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 28.9,
+          "actual": 22.0,
+          "error": 6.9
+        },
+        "Points": {
+          "projection": 14.034,
+          "actual": 15.0,
+          "error": -0.966
+        },
+        "Rebounds": {
+          "projection": 5.882,
+          "actual": 2.0,
+          "error": 3.882
+        },
+        "Assists": {
+          "projection": 5.031,
+          "actual": 2.0,
+          "error": 3.031
+        },
+        "Threes": {
+          "projection": 1.996,
+          "actual": 3.0,
+          "error": -1.004
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Christian Harmon",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 3.5,
+          "actual": 4.0,
+          "error": -0.5
+        },
+        "Points": {
+          "projection": 0.908,
+          "actual": 0.0,
+          "error": 0.908
+        },
+        "Rebounds": {
+          "projection": 0.178,
+          "actual": 1.0,
+          "error": -0.822
+        },
+        "Assists": {
+          "projection": 0.661,
+          "actual": 0.0,
+          "error": 0.661
+        },
+        "Threes": {
+          "projection": 0.178,
+          "actual": 0.0,
+          "error": 0.178
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Elijah Gertrude",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 18.3,
+          "actual": 15.0,
+          "error": 3.3
+        },
+        "Points": {
+          "projection": 9.116,
+          "actual": 0.0,
+          "error": 9.116
+        },
+        "Rebounds": {
+          "projection": 2.214,
+          "actual": 1.0,
+          "error": 1.214
+        },
+        "Assists": {
+          "projection": 1.302,
+          "actual": 2.0,
+          "error": -0.698
+        },
+        "Threes": {
+          "projection": 1.677,
+          "actual": 0.0,
+          "error": 1.677
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Favour Ibe",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 3.6,
+          "actual": 6.0,
+          "error": -2.4
+        },
+        "Points": {
+          "projection": 1.256,
+          "actual": 2.0,
+          "error": -0.744
+        },
+        "Rebounds": {
+          "projection": 0.901,
+          "actual": 1.0,
+          "error": -0.099
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Jan Vide",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 9.5,
+          "actual": 12.0,
+          "error": -2.5
+        },
+        "Points": {
+          "projection": 3.937,
+          "actual": 3.0,
+          "error": 0.937
+        },
+        "Rebounds": {
+          "projection": 1.49,
+          "actual": 2.0,
+          "error": -0.51
+        },
+        "Assists": {
+          "projection": 1.262,
+          "actual": 2.0,
+          "error": -0.738
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Johann Grunloh",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 29.0,
+          "actual": 29.0,
+          "error": 0.0
+        },
+        "Points": {
+          "projection": 10.751,
+          "actual": 14.0,
+          "error": -3.249
+        },
+        "Rebounds": {
+          "projection": 6.17,
+          "actual": 12.0,
+          "error": -5.83
+        },
+        "Assists": {
+          "projection": 1.856,
+          "actual": 2.0,
+          "error": -0.144
+        },
+        "Threes": {
+          "projection": 0.427,
+          "actual": 0.0,
+          "error": 0.427
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Jurian Dixon",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 5.4,
+          "actual": 19.0,
+          "error": -13.6
+        },
+        "Points": {
+          "projection": 2.389,
+          "actual": 16.0,
+          "error": -13.611
+        },
+        "Rebounds": {
+          "projection": 0.584,
+          "actual": 4.0,
+          "error": -3.416
+        },
+        "Assists": {
+          "projection": 0.592,
+          "actual": 0.0,
+          "error": 0.592
+        },
+        "Threes": {
+          "projection": 0.317,
+          "actual": 1.0,
+          "error": -0.683
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Kalu Anya",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 9.6,
+          "actual": 22.0,
+          "error": -12.4
+        },
+        "Points": {
+          "projection": 2.0,
+          "actual": 5.0,
+          "error": -3.0
+        },
+        "Rebounds": {
+          "projection": 1.54,
+          "actual": 4.0,
+          "error": -2.46
+        },
+        "Assists": {
+          "projection": 0.988,
+          "actual": 3.0,
+          "error": -2.012
+        },
+        "Threes": {
+          "projection": 0.113,
+          "actual": 0.0,
+          "error": 0.113
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Martin Carrere",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 6.0,
+          "actual": 16.0,
+          "error": -10.0
+        },
+        "Points": {
+          "projection": 2.003,
+          "actual": 9.0,
+          "error": -6.997
+        },
+        "Rebounds": {
+          "projection": 1.318,
+          "actual": 4.0,
+          "error": -2.682
+        },
+        "Assists": {
+          "projection": 0.672,
+          "actual": 3.0,
+          "error": -2.328
+        },
+        "Threes": {
+          "projection": 0.378,
+          "actual": 3.0,
+          "error": -2.622
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Nick Rotter",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 1.2,
+          "actual": 1.0,
+          "error": 0.2
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Rebounds": {
+          "projection": 0.6,
+          "actual": 0.0,
+          "error": 0.6
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Nolan Adekunle",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 21.3,
+          "actual": 13.0,
+          "error": 8.3
+        },
+        "Points": {
+          "projection": 6.666,
+          "actual": 0.0,
+          "error": 6.666
+        },
+        "Rebounds": {
+          "projection": 3.308,
+          "actual": 0.0,
+          "error": 3.308
+        },
+        "Assists": {
+          "projection": 1.58,
+          "actual": 1.0,
+          "error": 0.58
+        },
+        "Threes": {
+          "projection": 1.491,
+          "actual": 0.0,
+          "error": 1.491
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Quincy Watson",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 1.2,
+          "actual": 2.0,
+          "error": -0.8
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Rebounds": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Assists": {
+          "projection": 0.304,
+          "actual": 0.0,
+          "error": 0.304
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Sam Lewis",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 26.9,
+          "actual": 19.0,
+          "error": 7.9
+        },
+        "Points": {
+          "projection": 15.228,
+          "actual": 3.0,
+          "error": 12.228
+        },
+        "Rebounds": {
+          "projection": 4.084,
+          "actual": 4.0,
+          "error": 0.084
+        },
+        "Assists": {
+          "projection": 2.056,
+          "actual": 0.0,
+          "error": 2.056
+        },
+        "Threes": {
+          "projection": 2.079,
+          "actual": 1.0,
+          "error": 1.079
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Silas Barksdale",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 3.1,
+          "actual": 2.0,
+          "error": 1.1
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 2.0,
+          "error": -2.0
+        },
+        "Rebounds": {
+          "projection": 1.342,
+          "actual": 1.0,
+          "error": 0.342
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401920431",
+      "team": "Virginia",
+      "player": "Thijs De Ridder",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 28.1,
+          "actual": 17.0,
+          "error": 11.1
+        },
+        "Points": {
+          "projection": 15.279,
+          "actual": 1.0,
+          "error": 14.279
+        },
+        "Rebounds": {
+          "projection": 7.365,
+          "actual": 11.0,
+          "error": -3.635
+        },
+        "Assists": {
+          "projection": 2.15,
+          "actual": 3.0,
+          "error": -0.85
+        },
+        "Threes": {
+          "projection": 1.931,
+          "actual": 0.0,
+          "error": 1.931
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909733",
+      "team": "Wake Forest",
+      "player": "Anson Beard Jr.",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 1.4,
+          "actual": 2.0,
+          "error": -0.6
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Rebounds": {
+          "projection": 0.461,
+          "actual": 0.0,
+          "error": 0.461
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909733",
+      "team": "Wake Forest",
+      "player": "Gallagher Placide",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 19.7,
+          "actual": 25.0,
+          "error": -5.3
+        },
+        "Points": {
+          "projection": 9.444,
+          "actual": 21.0,
+          "error": -11.556
+        },
+        "Rebounds": {
+          "projection": 4.328,
+          "actual": 5.0,
+          "error": -0.672
+        },
+        "Assists": {
+          "projection": 0.578,
+          "actual": 0.0,
+          "error": 0.578
+        },
+        "Threes": {
+          "projection": 0.937,
+          "actual": 2.0,
+          "error": -1.063
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909733",
+      "team": "Wake Forest",
+      "player": "Gavin Placide",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 30.3,
+          "actual": 25.0,
+          "error": 5.3
+        },
+        "Points": {
+          "projection": 13.565,
+          "actual": 16.0,
+          "error": -2.435
+        },
+        "Rebounds": {
+          "projection": 7.887,
+          "actual": 10.0,
+          "error": -2.113
+        },
+        "Assists": {
+          "projection": 1.305,
+          "actual": 1.0,
+          "error": 0.305
+        },
+        "Threes": {
+          "projection": 0.416,
+          "actual": 0.0,
+          "error": 0.416
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909733",
+      "team": "Wake Forest",
+      "player": "Isaac Carr",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 23.3,
+          "actual": 17.0,
+          "error": 6.3
+        },
+        "Points": {
+          "projection": 8.498,
+          "actual": 9.0,
+          "error": -0.502
+        },
+        "Rebounds": {
+          "projection": 2.107,
+          "actual": 0.0,
+          "error": 2.107
+        },
+        "Assists": {
+          "projection": 1.325,
+          "actual": 3.0,
+          "error": -1.675
+        },
+        "Threes": {
+          "projection": 1.115,
+          "actual": 1.0,
+          "error": 0.115
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909733",
+      "team": "Wake Forest",
+      "player": "Jamari McDowell",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 21.0,
+          "actual": 24.0,
+          "error": -3.0
+        },
+        "Points": {
+          "projection": 6.963,
+          "actual": 6.0,
+          "error": 0.963
+        },
+        "Rebounds": {
+          "projection": 1.99,
+          "actual": 4.0,
+          "error": -2.01
+        },
+        "Assists": {
+          "projection": 1.678,
+          "actual": 3.0,
+          "error": -1.322
+        },
+        "Threes": {
+          "projection": 1.306,
+          "actual": 2.0,
+          "error": -0.694
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909733",
+      "team": "Wake Forest",
+      "player": "Justin Abson",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 4.3,
+          "actual": 11.0,
+          "error": -6.7
+        },
+        "Points": {
+          "projection": 0.22,
+          "actual": 3.0,
+          "error": -2.78
+        },
+        "Rebounds": {
+          "projection": 1.239,
+          "actual": 3.0,
+          "error": -1.761
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909733",
+      "team": "Wake Forest",
+      "player": "Justin Ray",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 25.5,
+          "actual": 30.0,
+          "error": -4.5
+        },
+        "Points": {
+          "projection": 13.51,
+          "actual": 16.0,
+          "error": -2.49
+        },
+        "Rebounds": {
+          "projection": 2.073,
+          "actual": 1.0,
+          "error": 1.073
+        },
+        "Assists": {
+          "projection": 2.143,
+          "actual": 3.0,
+          "error": -0.857
+        },
+        "Threes": {
+          "projection": 2.339,
+          "actual": 2.0,
+          "error": 0.339
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909733",
+      "team": "Wake Forest",
+      "player": "Kevair Kennedy",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 30.7,
+          "actual": 29.0,
+          "error": 1.7
+        },
+        "Points": {
+          "projection": 17.769,
+          "actual": 19.0,
+          "error": -1.231
+        },
+        "Rebounds": {
+          "projection": 4.201,
+          "actual": 5.0,
+          "error": -0.799
+        },
+        "Assists": {
+          "projection": 4.21,
+          "actual": 8.0,
+          "error": -3.79
+        },
+        "Threes": {
+          "projection": 0.589,
+          "actual": 0.0,
+          "error": 0.589
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909733",
+      "team": "Wake Forest",
+      "player": "Maddox Watson",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 0.9,
+          "actual": 1.0,
+          "error": -0.1
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Rebounds": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909733",
+      "team": "Wake Forest",
+      "player": "Ring Nyeri",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 5.3,
+          "actual": 6.0,
+          "error": -0.7
+        },
+        "Points": {
+          "projection": 0.806,
+          "actual": 7.0,
+          "error": -6.194
+        },
+        "Rebounds": {
+          "projection": 0.317,
+          "actual": 1.0,
+          "error": -0.683
+        },
+        "Assists": {
+          "projection": 0.32,
+          "actual": 0.0,
+          "error": 0.32
+        },
+        "Threes": {
+          "projection": 0.159,
+          "actual": 1.0,
+          "error": -0.841
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909733",
+      "team": "Wake Forest",
+      "player": "Vincent Chaudhri",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 2.8,
+          "actual": 2.0,
+          "error": 0.8
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Rebounds": {
+          "projection": 0.922,
+          "actual": 0.0,
+          "error": 0.922
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909733",
+      "team": "Wake Forest",
+      "player": "Vincent Ricchiuti",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 3.4,
+          "actual": 9.0,
+          "error": -5.6
+        },
+        "Points": {
+          "projection": 2.185,
+          "actual": 0.0,
+          "error": 2.185
+        },
+        "Rebounds": {
+          "projection": 0.179,
+          "actual": 0.0,
+          "error": 0.179
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.717,
+          "actual": 0.0,
+          "error": 0.717
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909733",
+      "team": "Wake Forest",
+      "player": "Xander Pintelon",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 13.5,
+          "actual": 19.0,
+          "error": -5.5
+        },
+        "Points": {
+          "projection": 2.551,
+          "actual": 9.0,
+          "error": -6.449
+        },
+        "Rebounds": {
+          "projection": 2.64,
+          "actual": 3.0,
+          "error": -0.36
+        },
+        "Assists": {
+          "projection": 0.874,
+          "actual": 0.0,
+          "error": 0.874
+        },
+        "Threes": {
+          "projection": 0.352,
+          "actual": 3.0,
+          "error": -2.648
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909721",
+      "team": "Syracuse",
+      "player": "Abdramane Siby",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 14.7,
+          "actual": 14.0,
+          "error": 0.7
+        },
+        "Points": {
+          "projection": 4.759,
+          "actual": 0.0,
+          "error": 4.759
+        },
+        "Rebounds": {
+          "projection": 2.017,
+          "actual": 2.0,
+          "error": 0.017
+        },
+        "Assists": {
+          "projection": 0.297,
+          "actual": 0.0,
+          "error": 0.297
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909721",
+      "team": "Syracuse",
+      "player": "Amarri Monroe",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 20.2,
+          "actual": 23.0,
+          "error": -2.8
+        },
+        "Points": {
+          "projection": 9.936,
+          "actual": 12.0,
+          "error": -2.064
+        },
+        "Rebounds": {
+          "projection": 3.361,
+          "actual": 3.0,
+          "error": 0.361
+        },
+        "Assists": {
+          "projection": 1.523,
+          "actual": 2.0,
+          "error": -0.477
+        },
+        "Threes": {
+          "projection": 1.148,
+          "actual": 1.0,
+          "error": 0.148
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909721",
+      "team": "Syracuse",
+      "player": "Ethan Butler",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 0.9,
+          "actual": 1.0,
+          "error": -0.1
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Rebounds": {
+          "projection": 0.891,
+          "actual": 0.0,
+          "error": 0.891
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909721",
+      "team": "Syracuse",
+      "player": "Francis Folefac",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 11.1,
+          "actual": 16.0,
+          "error": -4.9
+        },
+        "Points": {
+          "projection": 5.751,
+          "actual": 2.0,
+          "error": 3.751
+        },
+        "Rebounds": {
+          "projection": 2.637,
+          "actual": 3.0,
+          "error": -0.363
+        },
+        "Assists": {
+          "projection": 0.441,
+          "actual": 1.0,
+          "error": -0.559
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909721",
+      "team": "Syracuse",
+      "player": "Iker Martinez",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 0.9,
+          "actual": 1.0,
+          "error": -0.1
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Rebounds": {
+          "projection": 0.297,
+          "actual": 1.0,
+          "error": -0.703
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909721",
+      "team": "Syracuse",
+      "player": "Kiyan Anthony",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 19.9,
+          "actual": 7.0,
+          "error": 12.9
+        },
+        "Points": {
+          "projection": 9.466,
+          "actual": 3.0,
+          "error": 6.466
+        },
+        "Rebounds": {
+          "projection": 2.147,
+          "actual": 0.0,
+          "error": 2.147
+        },
+        "Assists": {
+          "projection": 1.373,
+          "actual": 0.0,
+          "error": 1.373
+        },
+        "Threes": {
+          "projection": 0.68,
+          "actual": 1.0,
+          "error": -0.32
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909721",
+      "team": "Syracuse",
+      "player": "Luke Wilson",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 17.1,
+          "actual": 26.0,
+          "error": -8.9
+        },
+        "Points": {
+          "projection": 6.251,
+          "actual": 22.0,
+          "error": -15.749
+        },
+        "Rebounds": {
+          "projection": 2.758,
+          "actual": 5.0,
+          "error": -2.242
+        },
+        "Assists": {
+          "projection": 0.519,
+          "actual": 1.0,
+          "error": -0.481
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909721",
+      "team": "Syracuse",
+      "player": "Mark Morano",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 17.6,
+          "actual": 21.0,
+          "error": -3.4
+        },
+        "Points": {
+          "projection": 6.941,
+          "actual": 11.0,
+          "error": -4.059
+        },
+        "Rebounds": {
+          "projection": 1.352,
+          "actual": 1.0,
+          "error": 0.352
+        },
+        "Assists": {
+          "projection": 1.134,
+          "actual": 1.0,
+          "error": 0.134
+        },
+        "Threes": {
+          "projection": 1.531,
+          "actual": 3.0,
+          "error": -1.469
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909721",
+      "team": "Syracuse",
+      "player": "Ryan Moesch",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 24.3,
+          "actual": 39.0,
+          "error": -14.7
+        },
+        "Points": {
+          "projection": 8.042,
+          "actual": 9.0,
+          "error": -0.958
+        },
+        "Rebounds": {
+          "projection": 3.11,
+          "actual": 7.0,
+          "error": -3.89
+        },
+        "Assists": {
+          "projection": 4.941,
+          "actual": 12.0,
+          "error": -7.059
+        },
+        "Threes": {
+          "projection": 0.777,
+          "actual": 1.0,
+          "error": -0.223
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401909721",
+      "team": "Syracuse",
+      "player": "Sadiq White Jr.",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 23.2,
+          "actual": 28.0,
+          "error": -4.8
+        },
+        "Points": {
+          "projection": 9.91,
+          "actual": 13.0,
+          "error": -3.09
+        },
+        "Rebounds": {
+          "projection": 6.83,
+          "actual": 8.0,
+          "error": -1.17
+        },
+        "Assists": {
+          "projection": 0.717,
+          "actual": 0.0,
+          "error": 0.717
+        },
+        "Threes": {
+          "projection": 0.083,
+          "actual": 1.0,
+          "error": -0.917
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401906786",
+      "team": "Duke",
+      "player": "Bryson Howard",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 10.1,
+          "actual": 20.0,
+          "error": -9.9
+        },
+        "Points": {
+          "projection": 4.698,
+          "actual": 9.0,
+          "error": -4.302
+        },
+        "Rebounds": {
+          "projection": 1.331,
+          "actual": 4.0,
+          "error": -2.669
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        },
+        "Threes": {
+          "projection": 0.38,
+          "actual": 0.0,
+          "error": 0.38
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401906786",
+      "team": "Duke",
+      "player": "Caleb Foster",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 17.0,
+          "actual": 22.0,
+          "error": -5.0
+        },
+        "Points": {
+          "projection": 6.386,
+          "actual": 3.0,
+          "error": 3.386
+        },
+        "Rebounds": {
+          "projection": 2.656,
+          "actual": 5.0,
+          "error": -2.344
+        },
+        "Assists": {
+          "projection": 1.589,
+          "actual": 3.0,
+          "error": -1.411
+        },
+        "Threes": {
+          "projection": 1.336,
+          "actual": 1.0,
+          "error": 0.336
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401906786",
+      "team": "Duke",
+      "player": "Cameron Williams",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 8.5,
+          "actual": 4.0,
+          "error": 4.5
+        },
+        "Points": {
+          "projection": 3.283,
+          "actual": 2.0,
+          "error": 1.283
+        },
+        "Rebounds": {
+          "projection": 2.199,
+          "actual": 2.0,
+          "error": 0.199
+        },
+        "Assists": {
+          "projection": 0.49,
+          "actual": 0.0,
+          "error": 0.49
+        },
+        "Threes": {
+          "projection": 0.359,
+          "actual": 0.0,
+          "error": 0.359
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401906786",
+      "team": "Duke",
+      "player": "Cayden Boozer",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 23.4,
+          "actual": 33.0,
+          "error": -9.6
+        },
+        "Points": {
+          "projection": 8.601,
+          "actual": 9.0,
+          "error": -0.399
+        },
+        "Rebounds": {
+          "projection": 4.185,
+          "actual": 4.0,
+          "error": 0.185
+        },
+        "Assists": {
+          "projection": 4.471,
+          "actual": 2.0,
+          "error": 2.471
+        },
+        "Threes": {
+          "projection": 0.316,
+          "actual": 1.0,
+          "error": -0.684
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401906786",
+      "team": "Duke",
+      "player": "Dame Sarr",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 26.9,
+          "actual": 33.0,
+          "error": -6.1
+        },
+        "Points": {
+          "projection": 9.712,
+          "actual": 10.0,
+          "error": -0.288
+        },
+        "Rebounds": {
+          "projection": 3.471,
+          "actual": 10.0,
+          "error": -6.529
+        },
+        "Assists": {
+          "projection": 2.281,
+          "actual": 2.0,
+          "error": 0.281
+        },
+        "Threes": {
+          "projection": 1.137,
+          "actual": 0.0,
+          "error": 1.137
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401906786",
+      "team": "Duke",
+      "player": "Joaquim Boumtje Boumtje",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 20.4,
+          "actual": 25.0,
+          "error": -4.6
+        },
+        "Points": {
+          "projection": 9.723,
+          "actual": 21.0,
+          "error": -11.277
+        },
+        "Rebounds": {
+          "projection": 4.7,
+          "actual": 11.0,
+          "error": -6.3
+        },
+        "Assists": {
+          "projection": 0.316,
+          "actual": 0.0,
+          "error": 0.316
+        },
+        "Threes": {
+          "projection": 0.834,
+          "actual": 3.0,
+          "error": -2.166
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401906786",
+      "team": "Duke",
+      "player": "John Blackwell",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 28.1,
+          "actual": 25.0,
+          "error": 3.1
+        },
+        "Points": {
+          "projection": 10.561,
+          "actual": 17.0,
+          "error": -6.439
+        },
+        "Rebounds": {
+          "projection": 3.557,
+          "actual": 3.0,
+          "error": 0.557
+        },
+        "Assists": {
+          "projection": 0.709,
+          "actual": 2.0,
+          "error": -1.291
+        },
+        "Threes": {
+          "projection": 2.067,
+          "actual": 3.0,
+          "error": -0.933
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401906786",
+      "team": "Duke",
+      "player": "Patrick Ngongba II",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 27.1,
+          "actual": 26.0,
+          "error": 1.1
+        },
+        "Points": {
+          "projection": 15.641,
+          "actual": 3.0,
+          "error": 12.641
+        },
+        "Rebounds": {
+          "projection": 7.098,
+          "actual": 6.0,
+          "error": 1.098
+        },
+        "Assists": {
+          "projection": 3.009,
+          "actual": 5.0,
+          "error": -1.991
+        },
+        "Threes": {
+          "projection": 0.42,
+          "actual": 0.0,
+          "error": 0.42
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "espn_event_401906786",
+      "team": "Duke",
+      "player": "Sebastian Wilkins",
+      "snapshot_utc": "2026-12-08T06:06:09.390061+00:00",
+      "tipoff_utc": "2026-12-09T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 16.3,
+          "actual": 12.0,
+          "error": 4.3
+        },
+        "Points": {
+          "projection": 6.126,
+          "actual": 0.0,
+          "error": 6.126
+        },
+        "Rebounds": {
+          "projection": 3.119,
+          "actual": 1.0,
+          "error": 2.119
+        },
+        "Assists": {
+          "projection": 0.582,
+          "actual": 0.0,
+          "error": 0.582
+        },
+        "Threes": {
+          "projection": 0.328,
+          "actual": 0.0,
+          "error": 0.328
         }
       }
     }
