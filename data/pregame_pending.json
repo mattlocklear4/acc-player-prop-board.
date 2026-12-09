@@ -1,18 +1,18 @@
 {
   "date_eastern": "2026-12-08",
-  "generated_at_utc": "2026-12-08T23:56:22.613719+00:00",
+  "generated_at_utc": "2026-12-09T00:05:47.471246+00:00",
   "status": "OK",
-  "latest_capture_utc": "2026-12-08T23:56:20.353000+00:00",
+  "latest_capture_utc": "2026-12-09T00:05:24.963000+00:00",
   "games": 4,
   "games_with_priced_quotes": 1,
   "player_projections": 59,
   "quotes_priced": 40,
   "positive_selections": 17,
-  "mean_expected_roi_percent": 14.38,
+  "mean_expected_roi_percent": 14.4,
   "by_tier": {
     "0\u20135%": {
       "selections": 6,
-      "mean_expected_roi_percent": 2.29
+      "mean_expected_roi_percent": 2.35
     },
     "10\u201320%": {
       "selections": 5,
@@ -30,7 +30,7 @@
   "by_model_version": {
     "current-season-hybrid-v4-200min": {
       "selections": 17,
-      "mean_expected_roi_percent": 14.38
+      "mean_expected_roi_percent": 14.4
     }
   },
   "issues": [],
