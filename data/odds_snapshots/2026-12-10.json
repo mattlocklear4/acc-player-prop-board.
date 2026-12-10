@@ -1,0 +1,248 @@
+{
+  "mode": "READ_ONLY",
+  "generated_at_utc": "2026-12-10T13:05:29.975514+00:00",
+  "bookmakers": [
+    "draftkings",
+    "fanduel",
+    "williamhill_us",
+    "fanatics",
+    "betonlineag"
+  ],
+  "markets": [
+    "player_points",
+    "player_rebounds",
+    "player_assists",
+    "player_threes"
+  ],
+  "paid_requests_enabled": true,
+  "events": [
+    {
+      "event_id": "6538a93d10703a79b28ccf86563ba9e0",
+      "schedule_game_id": "espn_event_401920385",
+      "home_team": "Virginia Tech Hokies",
+      "away_team": "Maryland-Eastern Shore Hawks",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      },
+      "props": []
+    },
+    {
+      "event_id": "39926cfa22ec023ed55e8b1f81db6b2b",
+      "schedule_game_id": "espn_event_401918060",
+      "home_team": "California Golden Bears",
+      "away_team": "SE Louisiana Lions",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      },
+      "props": []
+    }
+  ],
+  "warnings": [],
+  "quota": {
+    "estimated_max_credits": 8,
+    "requests_sent": 2,
+    "credits_spent_reported": 0,
+    "credits_spent_conservative": 0,
+    "remaining": 93
+  },
+  "discovered_ncaab_events": 16,
+  "discovery_diagnostic": {
+    "api_event_sample": [
+      {
+        "home_team": "Portland Pilots",
+        "away_team": "Lamar Cardinals",
+        "commence_time": "2026-12-10T21:00:00Z"
+      },
+      {
+        "home_team": "Fordham Rams",
+        "away_team": "Bryant Bulldogs",
+        "commence_time": "2026-12-11T00:00:00Z"
+      },
+      {
+        "home_team": "Coppin St Eagles",
+        "away_team": "Mt. St. Mary's Mountaineers",
+        "commence_time": "2026-12-11T00:00:00Z"
+      },
+      {
+        "home_team": "Delaware Blue Hens",
+        "away_team": "William & Mary Tribe",
+        "commence_time": "2026-12-11T00:00:00Z"
+      },
+      {
+        "home_team": "Illinois St Redbirds",
+        "away_team": "Long Beach St 49ers",
+        "commence_time": "2026-12-11T00:00:00Z"
+      },
+      {
+        "home_team": "Iowa Hawkeyes",
+        "away_team": "Iowa State Cyclones",
+        "commence_time": "2026-12-11T00:00:00Z"
+      },
+      {
+        "home_team": "Virginia Tech Hokies",
+        "away_team": "Maryland-Eastern Shore Hawks",
+        "commence_time": "2026-12-11T00:00:00Z"
+      },
+      {
+        "home_team": "Merrimack Warriors",
+        "away_team": "Vermont Catamounts",
+        "commence_time": "2026-12-11T00:00:00Z"
+      },
+      {
+        "home_team": "McNeese Cowboys",
+        "away_team": "Southern Miss Golden Eagles",
+        "commence_time": "2026-12-11T00:30:00Z"
+      },
+      {
+        "home_team": "Austin Peay Governors",
+        "away_team": "Air Force Falcons",
+        "commence_time": "2026-12-11T01:00:00Z"
+      },
+      {
+        "home_team": "Howard Bison",
+        "away_team": "Loyola (Chi) Ramblers",
+        "commence_time": "2026-12-11T01:00:00Z"
+      },
+      {
+        "home_team": "Rice Owls",
+        "away_team": "Nicholls St Colonels",
+        "commence_time": "2026-12-11T01:00:00Z"
+      },
+      {
+        "home_team": "St. Thomas (MN) Tommies",
+        "away_team": "UNC Asheville Bulldogs",
+        "commence_time": "2026-12-11T01:00:00Z"
+      },
+      {
+        "home_team": "Idaho State Bengals",
+        "away_team": "CSU Fullerton Titans",
+        "commence_time": "2026-12-11T02:00:00Z"
+      },
+      {
+        "home_team": "California Golden Bears",
+        "away_team": "SE Louisiana Lions",
+        "commence_time": "2026-12-11T03:00:00Z"
+      },
+      {
+        "home_team": "UConn Huskies",
+        "away_team": "Kansas Jayhawks",
+        "commence_time": "2026-12-13T01:00:00Z"
+      }
+    ],
+    "schedule_comparisons": [
+      {
+        "schedule_home": "Virginia Tech Hokies",
+        "schedule_away": "Maryland Eastern Shore Hawks",
+        "schedule_tipoff_utc": "2026-12-11T00:00:00+00:00",
+        "top_candidates": [
+          {
+            "home_team": "Virginia Tech Hokies",
+            "away_team": "Maryland-Eastern Shore Hawks",
+            "commence_time": "2026-12-11T00:00:00Z",
+            "name_similarity": 1.0,
+            "tipoff_difference_minutes": 0
+          },
+          {
+            "home_team": "UConn Huskies",
+            "away_team": "Kansas Jayhawks",
+            "commence_time": "2026-12-13T01:00:00Z",
+            "name_similarity": 0.431,
+            "tipoff_difference_minutes": 2940
+          },
+          {
+            "home_team": "Illinois St Redbirds",
+            "away_team": "Long Beach St 49ers",
+            "commence_time": "2026-12-11T00:00:00Z",
+            "name_similarity": 0.386,
+            "tipoff_difference_minutes": 0
+          },
+          {
+            "home_team": "Coppin St Eagles",
+            "away_team": "Mt. St. Mary's Mountaineers",
+            "commence_time": "2026-12-11T00:00:00Z",
+            "name_similarity": 0.383,
+            "tipoff_difference_minutes": 0
+          },
+          {
+            "home_team": "Austin Peay Governors",
+            "away_team": "Air Force Falcons",
+            "commence_time": "2026-12-11T01:00:00Z",
+            "name_similarity": 0.356,
+            "tipoff_difference_minutes": 60
+          }
+        ]
+      },
+      {
+        "schedule_home": "California Golden Bears",
+        "schedule_away": "SE Louisiana Lions",
+        "schedule_tipoff_utc": "2026-12-11T03:00:00+00:00",
+        "top_candidates": [
+          {
+            "home_team": "California Golden Bears",
+            "away_team": "SE Louisiana Lions",
+            "commence_time": "2026-12-11T03:00:00Z",
+            "name_similarity": 1.0,
+            "tipoff_difference_minutes": 0
+          },
+          {
+            "home_team": "McNeese Cowboys",
+            "away_team": "Southern Miss Golden Eagles",
+            "commence_time": "2026-12-11T00:30:00Z",
+            "name_similarity": 0.456,
+            "tipoff_difference_minutes": -150
+          },
+          {
+            "home_team": "Coppin St Eagles",
+            "away_team": "Mt. St. Mary's Mountaineers",
+            "commence_time": "2026-12-11T00:00:00Z",
+            "name_similarity": 0.416,
+            "tipoff_difference_minutes": -180
+          },
+          {
+            "home_team": "Illinois St Redbirds",
+            "away_team": "Long Beach St 49ers",
+            "commence_time": "2026-12-11T00:00:00Z",
+            "name_similarity": 0.39,
+            "tipoff_difference_minutes": -180
+          },
+          {
+            "home_team": "Fordham Rams",
+            "away_team": "Bryant Bulldogs",
+            "commence_time": "2026-12-11T00:00:00Z",
+            "name_similarity": 0.385,
+            "tipoff_difference_minutes": -180
+          }
+        ]
+      }
+    ]
+  },
+  "matched_events": 2,
+  "target_date_eastern": "2026-12-10",
+  "snapshot_date_eastern": "2026-12-10",
+  "daily_credit_cap": null,
+  "morning_credit_cap": null,
+  "monthly_reserve_credits": 50,
+  "note": "Initial immutable pregame snapshot; later intraday observations are archived separately."
+}
