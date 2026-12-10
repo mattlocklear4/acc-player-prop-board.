@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-08T21:02:45.219283+00:00",
+  "checked_at_utc": "2026-12-10T01:34:21.289225+00:00",
   "status": "OK",
   "data_updated": true,
   "datasets": {
     "players_2027": {
-      "last_successful_run_utc": "2026-12-08T21:02:25.610647+00:00",
+      "last_successful_run_utc": "2026-12-10T01:34:04.251642+00:00",
       "api_requests": 18,
-      "total_player_games": 1941,
+      "total_player_games": 2029,
       "team_counts": {
         "Boston College": {
           "games": 10,
@@ -21,8 +21,8 @@
           "players": 89
         },
         "Duke": {
-          "games": 9,
-          "players": 100
+          "games": 10,
+          "players": 109
         },
         "Florida State": {
           "games": 10,
@@ -49,50 +49,50 @@
           "players": 96
         },
         "Notre Dame": {
-          "games": 11,
-          "players": 125
+          "games": 12,
+          "players": 139
         },
         "Pittsburgh": {
-          "games": 10,
-          "players": 96
+          "games": 11,
+          "players": 108
         },
         "SMU": {
-          "games": 10,
-          "players": 114
+          "games": 11,
+          "players": 127
         },
         "Stanford": {
           "games": 11,
           "players": 117
         },
         "Syracuse": {
-          "games": 8,
-          "players": 82
+          "games": 9,
+          "players": 93
         },
         "Virginia": {
-          "games": 10,
-          "players": 128
+          "games": 11,
+          "players": 144
         },
         "Virginia Tech": {
           "games": 10,
           "players": 118
         },
         "Wake Forest": {
-          "games": 10,
-          "players": 112
+          "games": 11,
+          "players": 125
         }
       }
     },
     "teams_2027": {
-      "last_successful_run_utc": "2026-12-08T21:02:29.538665+00:00",
+      "last_successful_run_utc": "2026-12-10T01:34:08.186532+00:00",
       "api_requests": 1,
       "team_count": 18,
       "national_team_count": 365
     },
     "substitutions_2027": {
       "season": 2027,
-      "last_successful_run_utc": "2026-12-08T21:02:42.676363+00:00",
+      "last_successful_run_utc": "2026-12-10T01:34:19.657189+00:00",
       "team_count": 18,
-      "stints": 6813,
+      "stints": 7045,
       "api_requests": 18
     }
   },
@@ -100,8 +100,8 @@
     "patronLevel": 3,
     "tierName": "Tier 3",
     "monthlyLimit": 75000,
-    "remainingCalls": 72598,
-    "usedCalls": 2402,
+    "remainingCalls": 72220,
+    "usedCalls": 2780,
     "resetAt": "2027-01-01T00:00:00.000Z",
     "sharedPool": true
   },
@@ -109,8 +109,8 @@
     "patronLevel": 3,
     "tierName": "Tier 3",
     "monthlyLimit": 75000,
-    "remainingCalls": 72561,
-    "usedCalls": 2439,
+    "remainingCalls": 72183,
+    "usedCalls": 2817,
     "resetAt": "2027-01-01T00:00:00.000Z",
     "sharedPool": true
   }
