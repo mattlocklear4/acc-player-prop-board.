@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-10T00:58:27.010720+00:00",
+  "generated_at_utc": "2026-12-10T11:16:48.709267+00:00",
   "status": "OK",
-  "players_graded": 727,
-  "projected_players": 992,
+  "players_graded": 763,
+  "projected_players": 1036,
   "days": [
     {
       "date": "2026-11-21",
@@ -153,33 +153,43 @@
       "issues": 0,
       "participation_exclusions": 11,
       "snapshot_utc": "2026-12-08T06:06:09.390061+00:00"
+    },
+    {
+      "date": "2026-12-09",
+      "games": 3,
+      "games_with_final_logs": 3,
+      "players_graded": 36,
+      "projected_players": 44,
+      "issues": 0,
+      "participation_exclusions": 8,
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00"
     }
   ],
   "metrics": {
     "Minutes": {
-      "n": 727,
-      "mae": 5.248,
-      "bias": -1.496
+      "n": 763,
+      "mae": 5.192,
+      "bias": -1.483
     },
     "Points": {
-      "n": 726,
-      "mae": 4.003,
-      "bias": -0.048
+      "n": 762,
+      "mae": 3.988,
+      "bias": -0.033
     },
     "Rebounds": {
-      "n": 726,
-      "mae": 1.756,
-      "bias": -0.014
+      "n": 762,
+      "mae": 1.744,
+      "bias": 0.012
     },
     "Assists": {
-      "n": 726,
-      "mae": 1.014,
-      "bias": -0.049
+      "n": 762,
+      "mae": 1.004,
+      "bias": -0.058
     },
     "Threes": {
-      "n": 726,
-      "mae": 0.664,
-      "bias": -0.039
+      "n": 762,
+      "mae": 0.652,
+      "bias": -0.035
     }
   },
   "issues": [],
@@ -2037,6 +2047,62 @@
       "game_id": "espn_event_401906786",
       "team": "Duke",
       "player": "Nick Arnold",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909712",
+      "team": "Pittsburgh",
+      "player": "Benjamin Mayhew",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909712",
+      "team": "Pittsburgh",
+      "player": "Colin Hawkins",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909712",
+      "team": "Pittsburgh",
+      "player": "Timofei Rudovskii",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401920312",
+      "team": "Georgia Tech",
+      "player": "Cody Cross",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401920312",
+      "team": "Georgia Tech",
+      "player": "Courtland Muldrew",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401920312",
+      "team": "Georgia Tech",
+      "player": "Haiden Harper",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401920312",
+      "team": "Georgia Tech",
+      "player": "Jackson Fields",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909558",
+      "team": "Boston College",
+      "player": "Jack Bailey",
       "reason": "confirmed_did_not_play"
     }
   ],
@@ -27463,6 +27529,1266 @@
           "projection": 0.328,
           "actual": 0.0,
           "error": 0.328
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909712",
+      "team": "Pittsburgh",
+      "player": "A'lahn Sumler",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-09T23:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 27.8,
+          "actual": 22.0,
+          "error": 5.8
+        },
+        "Points": {
+          "projection": 9.874,
+          "actual": 5.0,
+          "error": 4.874
+        },
+        "Rebounds": {
+          "projection": 2.325,
+          "actual": 0.0,
+          "error": 2.325
+        },
+        "Assists": {
+          "projection": 2.968,
+          "actual": 2.0,
+          "error": 0.968
+        },
+        "Threes": {
+          "projection": 1.901,
+          "actual": 1.0,
+          "error": 0.901
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909712",
+      "team": "Pittsburgh",
+      "player": "Akir Souare",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-09T23:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 10.3,
+          "actual": 16.0,
+          "error": -5.7
+        },
+        "Points": {
+          "projection": 1.946,
+          "actual": 4.0,
+          "error": -2.054
+        },
+        "Rebounds": {
+          "projection": 2.916,
+          "actual": 1.0,
+          "error": 1.916
+        },
+        "Assists": {
+          "projection": 0.104,
+          "actual": 2.0,
+          "error": -1.896
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909712",
+      "team": "Pittsburgh",
+      "player": "Armani Mighty",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-09T23:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 6.3,
+          "actual": 7.0,
+          "error": -0.7
+        },
+        "Points": {
+          "projection": 0.807,
+          "actual": 0.0,
+          "error": 0.807
+        },
+        "Rebounds": {
+          "projection": 1.509,
+          "actual": 1.0,
+          "error": 0.509
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909712",
+      "team": "Pittsburgh",
+      "player": "Baye Ndongo",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-09T23:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 28.0,
+          "actual": 29.0,
+          "error": -1.0
+        },
+        "Points": {
+          "projection": 16.492,
+          "actual": 12.0,
+          "error": 4.492
+        },
+        "Rebounds": {
+          "projection": 9.604,
+          "actual": 7.0,
+          "error": 2.604
+        },
+        "Assists": {
+          "projection": 1.083,
+          "actual": 1.0,
+          "error": 0.083
+        },
+        "Threes": {
+          "projection": 0.254,
+          "actual": 0.0,
+          "error": 0.254
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909712",
+      "team": "Pittsburgh",
+      "player": "Chase Foster",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-09T23:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 28.4,
+          "actual": 25.0,
+          "error": 3.4
+        },
+        "Points": {
+          "projection": 12.698,
+          "actual": 2.0,
+          "error": 10.698
+        },
+        "Rebounds": {
+          "projection": 6.679,
+          "actual": 1.0,
+          "error": 5.679
+        },
+        "Assists": {
+          "projection": 0.258,
+          "actual": 0.0,
+          "error": 0.258
+        },
+        "Threes": {
+          "projection": 1.383,
+          "actual": 0.0,
+          "error": 1.383
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909712",
+      "team": "Pittsburgh",
+      "player": "Dominique Diomande",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-09T23:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 5.0,
+          "actual": 4.0,
+          "error": 1.0
+        },
+        "Points": {
+          "projection": 2.176,
+          "actual": 0.0,
+          "error": 2.176
+        },
+        "Rebounds": {
+          "projection": 0.898,
+          "actual": 1.0,
+          "error": -0.102
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909712",
+      "team": "Pittsburgh",
+      "player": "Jalil Bethea",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-09T23:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 16.3,
+          "actual": 18.0,
+          "error": -1.7
+        },
+        "Points": {
+          "projection": 4.755,
+          "actual": 6.0,
+          "error": -1.245
+        },
+        "Rebounds": {
+          "projection": 1.123,
+          "actual": 2.0,
+          "error": -0.877
+        },
+        "Assists": {
+          "projection": 0.595,
+          "actual": 1.0,
+          "error": -0.405
+        },
+        "Threes": {
+          "projection": 0.641,
+          "actual": 1.0,
+          "error": -0.359
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909712",
+      "team": "Pittsburgh",
+      "player": "Jermal Jones",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-09T23:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 2.7,
+          "actual": 3.0,
+          "error": -0.3
+        },
+        "Points": {
+          "projection": 0.862,
+          "actual": 4.0,
+          "error": -3.138
+        },
+        "Rebounds": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909712",
+      "team": "Pittsburgh",
+      "player": "Jonathan Powell",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-09T23:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 33.4,
+          "actual": 29.0,
+          "error": 4.4
+        },
+        "Points": {
+          "projection": 11.24,
+          "actual": 12.0,
+          "error": -0.76
+        },
+        "Rebounds": {
+          "projection": 3.377,
+          "actual": 1.0,
+          "error": 2.377
+        },
+        "Assists": {
+          "projection": 0.796,
+          "actual": 0.0,
+          "error": 0.796
+        },
+        "Threes": {
+          "projection": 2.071,
+          "actual": 3.0,
+          "error": -0.929
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909712",
+      "team": "Pittsburgh",
+      "player": "Kraig Gilbert",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-09T23:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 2.7,
+          "actual": 4.0,
+          "error": -1.3
+        },
+        "Points": {
+          "projection": 1.292,
+          "actual": 6.0,
+          "error": -4.708
+        },
+        "Rebounds": {
+          "projection": 0.889,
+          "actual": 0.0,
+          "error": 0.889
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.444,
+          "actual": 1.0,
+          "error": -0.556
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909712",
+      "team": "Pittsburgh",
+      "player": "Macari Moore",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-09T23:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 3.0,
+          "actual": 7.0,
+          "error": -4.0
+        },
+        "Points": {
+          "projection": 0.574,
+          "actual": 0.0,
+          "error": 0.574
+        },
+        "Rebounds": {
+          "projection": 0.889,
+          "actual": 1.0,
+          "error": -0.111
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909712",
+      "team": "Pittsburgh",
+      "player": "Naithan George",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-09T23:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 29.8,
+          "actual": 36.0,
+          "error": -6.2
+        },
+        "Points": {
+          "projection": 12.181,
+          "actual": 8.0,
+          "error": 4.181
+        },
+        "Rebounds": {
+          "projection": 2.209,
+          "actual": 1.0,
+          "error": 1.209
+        },
+        "Assists": {
+          "projection": 6.974,
+          "actual": 5.0,
+          "error": 1.974
+        },
+        "Threes": {
+          "projection": 1.657,
+          "actual": 0.0,
+          "error": 1.657
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401920312",
+      "team": "Georgia Tech",
+      "player": "Colby Garland",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 26.5,
+          "actual": 21.0,
+          "error": 5.5
+        },
+        "Points": {
+          "projection": 14.598,
+          "actual": 8.0,
+          "error": 6.598
+        },
+        "Rebounds": {
+          "projection": 2.948,
+          "actual": 1.0,
+          "error": 1.948
+        },
+        "Assists": {
+          "projection": 3.536,
+          "actual": 4.0,
+          "error": -0.464
+        },
+        "Threes": {
+          "projection": 0.983,
+          "actual": 1.0,
+          "error": -0.017
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401920312",
+      "team": "Georgia Tech",
+      "player": "Cole Kirouac",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 11.2,
+          "actual": 10.0,
+          "error": 1.2
+        },
+        "Points": {
+          "projection": 1.812,
+          "actual": 1.0,
+          "error": 0.812
+        },
+        "Rebounds": {
+          "projection": 3.691,
+          "actual": 0.0,
+          "error": 3.691
+        },
+        "Assists": {
+          "projection": 0.69,
+          "actual": 0.0,
+          "error": 0.69
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401920312",
+      "team": "Georgia Tech",
+      "player": "Ilja Kurucs",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 9.3,
+          "actual": 26.0,
+          "error": -16.7
+        },
+        "Points": {
+          "projection": 2.464,
+          "actual": 13.0,
+          "error": -10.536
+        },
+        "Rebounds": {
+          "projection": 1.829,
+          "actual": 8.0,
+          "error": -6.171
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 2.0,
+          "error": -2.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401920312",
+      "team": "Georgia Tech",
+      "player": "Jackson McVey",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 3.8,
+          "actual": 2.0,
+          "error": 1.8
+        },
+        "Points": {
+          "projection": 0.932,
+          "actual": 0.0,
+          "error": 0.932
+        },
+        "Rebounds": {
+          "projection": 0.858,
+          "actual": 0.0,
+          "error": 0.858
+        },
+        "Assists": {
+          "projection": 0.189,
+          "actual": 0.0,
+          "error": 0.189
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401920312",
+      "team": "Georgia Tech",
+      "player": "Kaiden Bailey",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 9.1,
+          "actual": 22.0,
+          "error": -12.9
+        },
+        "Points": {
+          "projection": 3.578,
+          "actual": 7.0,
+          "error": -3.422
+        },
+        "Rebounds": {
+          "projection": 1.292,
+          "actual": 2.0,
+          "error": -0.708
+        },
+        "Assists": {
+          "projection": 1.241,
+          "actual": 3.0,
+          "error": -1.759
+        },
+        "Threes": {
+          "projection": 0.42,
+          "actual": 1.0,
+          "error": -0.58
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401920312",
+      "team": "Georgia Tech",
+      "player": "Kam Craft",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 26.7,
+          "actual": 26.0,
+          "error": 0.7
+        },
+        "Points": {
+          "projection": 10.222,
+          "actual": 11.0,
+          "error": -0.778
+        },
+        "Rebounds": {
+          "projection": 2.848,
+          "actual": 3.0,
+          "error": -0.152
+        },
+        "Assists": {
+          "projection": 0.676,
+          "actual": 1.0,
+          "error": -0.324
+        },
+        "Threes": {
+          "projection": 2.684,
+          "actual": 3.0,
+          "error": -0.316
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401920312",
+      "team": "Georgia Tech",
+      "player": "Kayden Allen",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 10.2,
+          "actual": 4.0,
+          "error": 6.2
+        },
+        "Points": {
+          "projection": 6.279,
+          "actual": 2.0,
+          "error": 4.279
+        },
+        "Rebounds": {
+          "projection": 1.608,
+          "actual": 0.0,
+          "error": 1.608
+        },
+        "Assists": {
+          "projection": 0.418,
+          "actual": 0.0,
+          "error": 0.418
+        },
+        "Threes": {
+          "projection": 0.308,
+          "actual": 0.0,
+          "error": 0.308
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401920312",
+      "team": "Georgia Tech",
+      "player": "Moustapha Diop",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 6.7,
+          "actual": 10.0,
+          "error": -3.3
+        },
+        "Points": {
+          "projection": 1.412,
+          "actual": 2.0,
+          "error": -0.588
+        },
+        "Rebounds": {
+          "projection": 1.153,
+          "actual": 2.0,
+          "error": -0.847
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.171,
+          "actual": 0.0,
+          "error": 0.171
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401920312",
+      "team": "Georgia Tech",
+      "player": "Nasir Whitlock",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 14.6,
+          "actual": 24.0,
+          "error": -9.4
+        },
+        "Points": {
+          "projection": 6.032,
+          "actual": 12.0,
+          "error": -5.968
+        },
+        "Rebounds": {
+          "projection": 2.348,
+          "actual": 1.0,
+          "error": 1.348
+        },
+        "Assists": {
+          "projection": 1.404,
+          "actual": 2.0,
+          "error": -0.596
+        },
+        "Threes": {
+          "projection": 0.739,
+          "actual": 2.0,
+          "error": -1.261
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401920312",
+      "team": "Georgia Tech",
+      "player": "Tylis Jordan",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 25.4,
+          "actual": 27.0,
+          "error": -1.6
+        },
+        "Points": {
+          "projection": 13.492,
+          "actual": 7.0,
+          "error": 6.492
+        },
+        "Rebounds": {
+          "projection": 5.374,
+          "actual": 1.0,
+          "error": 4.374
+        },
+        "Assists": {
+          "projection": 0.939,
+          "actual": 2.0,
+          "error": -1.061
+        },
+        "Threes": {
+          "projection": 0.281,
+          "actual": 0.0,
+          "error": 0.281
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401920312",
+      "team": "Georgia Tech",
+      "player": "Victor Valdes",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 19.9,
+          "actual": 28.0,
+          "error": -8.1
+        },
+        "Points": {
+          "projection": 9.969,
+          "actual": 8.0,
+          "error": 1.969
+        },
+        "Rebounds": {
+          "projection": 2.568,
+          "actual": 5.0,
+          "error": -2.432
+        },
+        "Assists": {
+          "projection": 3.329,
+          "actual": 4.0,
+          "error": -0.671
+        },
+        "Threes": {
+          "projection": 1.468,
+          "actual": 1.0,
+          "error": 0.468
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909558",
+      "team": "Boston College",
+      "player": "Aly Tounkara",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 0.9,
+          "actual": 1.0,
+          "error": -0.1
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Rebounds": {
+          "projection": 0.464,
+          "actual": 1.0,
+          "error": -0.536
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909558",
+      "team": "Boston College",
+      "player": "Andrija Bukumirovic",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 7.6,
+          "actual": 8.0,
+          "error": -0.4
+        },
+        "Points": {
+          "projection": 2.82,
+          "actual": 2.0,
+          "error": 0.82
+        },
+        "Rebounds": {
+          "projection": 1.058,
+          "actual": 1.0,
+          "error": 0.058
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.212,
+          "actual": 0.0,
+          "error": 0.212
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909558",
+      "team": "Boston College",
+      "player": "Armoni Zeigler",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 30.8,
+          "actual": 28.0,
+          "error": 2.8
+        },
+        "Points": {
+          "projection": 9.003,
+          "actual": 28.0,
+          "error": -18.997
+        },
+        "Rebounds": {
+          "projection": 3.542,
+          "actual": 4.0,
+          "error": -0.458
+        },
+        "Assists": {
+          "projection": 3.459,
+          "actual": 1.0,
+          "error": 2.459
+        },
+        "Threes": {
+          "projection": 0.472,
+          "actual": 2.0,
+          "error": -1.528
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909558",
+      "team": "Boston College",
+      "player": "Brandon Benjamin",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 18.9,
+          "actual": 30.0,
+          "error": -11.1
+        },
+        "Points": {
+          "projection": 10.131,
+          "actual": 18.0,
+          "error": -7.869
+        },
+        "Rebounds": {
+          "projection": 7.133,
+          "actual": 7.0,
+          "error": 0.133
+        },
+        "Assists": {
+          "projection": 0.854,
+          "actual": 3.0,
+          "error": -2.146
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909558",
+      "team": "Boston College",
+      "player": "Colby Duggan",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 20.7,
+          "actual": 24.0,
+          "error": -3.3
+        },
+        "Points": {
+          "projection": 6.806,
+          "actual": 3.0,
+          "error": 3.806
+        },
+        "Rebounds": {
+          "projection": 2.858,
+          "actual": 2.0,
+          "error": 0.858
+        },
+        "Assists": {
+          "projection": 0.449,
+          "actual": 0.0,
+          "error": 0.449
+        },
+        "Threes": {
+          "projection": 1.288,
+          "actual": 1.0,
+          "error": 0.288
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909558",
+      "team": "Boston College",
+      "player": "Ernest Shelton",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 20.8,
+          "actual": 16.0,
+          "error": 4.8
+        },
+        "Points": {
+          "projection": 6.916,
+          "actual": 3.0,
+          "error": 3.916
+        },
+        "Rebounds": {
+          "projection": 1.439,
+          "actual": 2.0,
+          "error": -0.561
+        },
+        "Assists": {
+          "projection": 0.643,
+          "actual": 0.0,
+          "error": 0.643
+        },
+        "Threes": {
+          "projection": 1.325,
+          "actual": 1.0,
+          "error": 0.325
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909558",
+      "team": "Boston College",
+      "player": "JB Frankel",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 7.0,
+          "actual": 12.0,
+          "error": -5.0
+        },
+        "Points": {
+          "projection": 1.261,
+          "actual": 3.0,
+          "error": -1.739
+        },
+        "Rebounds": {
+          "projection": 0.82,
+          "actual": 0.0,
+          "error": 0.82
+        },
+        "Assists": {
+          "projection": 0.791,
+          "actual": 2.0,
+          "error": -1.209
+        },
+        "Threes": {
+          "projection": 0.41,
+          "actual": 1.0,
+          "error": -0.59
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909558",
+      "team": "Boston College",
+      "player": "Jacob Furphy",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 12.1,
+          "actual": 9.0,
+          "error": 3.1
+        },
+        "Points": {
+          "projection": 2.379,
+          "actual": 0.0,
+          "error": 2.379
+        },
+        "Rebounds": {
+          "projection": 1.105,
+          "actual": 1.0,
+          "error": 0.105
+        },
+        "Assists": {
+          "projection": 0.638,
+          "actual": 2.0,
+          "error": -1.362
+        },
+        "Threes": {
+          "projection": 0.37,
+          "actual": 0.0,
+          "error": 0.37
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909558",
+      "team": "Boston College",
+      "player": "Jordan Ghee",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 0.9,
+          "actual": 1.0,
+          "error": -0.1
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Rebounds": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909558",
+      "team": "Boston College",
+      "player": "Luke Hunger",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 16.9,
+          "actual": 9.0,
+          "error": 7.9
+        },
+        "Points": {
+          "projection": 7.1,
+          "actual": 3.0,
+          "error": 4.1
+        },
+        "Rebounds": {
+          "projection": 2.9,
+          "actual": 2.0,
+          "error": 0.9
+        },
+        "Assists": {
+          "projection": 0.363,
+          "actual": 0.0,
+          "error": 0.363
+        },
+        "Threes": {
+          "projection": 0.487,
+          "actual": 0.0,
+          "error": 0.487
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909558",
+      "team": "Boston College",
+      "player": "Money Williams",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 33.4,
+          "actual": 32.0,
+          "error": 1.4
+        },
+        "Points": {
+          "projection": 16.491,
+          "actual": 10.0,
+          "error": 6.491
+        },
+        "Rebounds": {
+          "projection": 5.203,
+          "actual": 3.0,
+          "error": 2.203
+        },
+        "Assists": {
+          "projection": 4.027,
+          "actual": 7.0,
+          "error": -2.973
+        },
+        "Threes": {
+          "projection": 1.552,
+          "actual": 0.0,
+          "error": 1.552
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909558",
+      "team": "Boston College",
+      "player": "Will Eggemeier",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 0.9,
+          "actual": 0.0,
+          "error": 0.9
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Rebounds": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": "espn_event_401909558",
+      "team": "Boston College",
+      "player": "Zak Smrekar",
+      "snapshot_utc": "2026-12-09T07:40:12.455989+00:00",
+      "tipoff_utc": "2026-12-10T02:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 28.2,
+          "actual": 30.0,
+          "error": -1.8
+        },
+        "Points": {
+          "projection": 10.872,
+          "actual": 10.0,
+          "error": 0.872
+        },
+        "Rebounds": {
+          "projection": 3.841,
+          "actual": 8.0,
+          "error": -4.159
+        },
+        "Assists": {
+          "projection": 2.847,
+          "actual": 2.0,
+          "error": 0.847
+        },
+        "Threes": {
+          "projection": 0.698,
+          "actual": 1.0,
+          "error": -0.302
         }
       }
     }
