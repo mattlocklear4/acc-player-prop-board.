@@ -1,16 +1,16 @@
 {
-  "checked_at_utc": "2026-12-10T01:34:21.289225+00:00",
+  "checked_at_utc": "2026-12-10T05:50:37.326616+00:00",
   "status": "OK",
   "data_updated": true,
   "datasets": {
     "players_2027": {
-      "last_successful_run_utc": "2026-12-10T01:34:04.251642+00:00",
+      "last_successful_run_utc": "2026-12-10T05:50:15.476880+00:00",
       "api_requests": 18,
-      "total_player_games": 2029,
+      "total_player_games": 2052,
       "team_counts": {
         "Boston College": {
-          "games": 10,
-          "players": 100
+          "games": 11,
+          "players": 112
         },
         "California": {
           "games": 10,
@@ -29,8 +29,8 @@
           "players": 106
         },
         "Georgia Tech": {
-          "games": 10,
-          "players": 125
+          "games": 11,
+          "players": 136
         },
         "Louisville": {
           "games": 10,
@@ -83,16 +83,16 @@
       }
     },
     "teams_2027": {
-      "last_successful_run_utc": "2026-12-10T01:34:08.186532+00:00",
+      "last_successful_run_utc": "2026-12-10T05:50:19.553454+00:00",
       "api_requests": 1,
       "team_count": 18,
       "national_team_count": 365
     },
     "substitutions_2027": {
       "season": 2027,
-      "last_successful_run_utc": "2026-12-10T01:34:19.657189+00:00",
+      "last_successful_run_utc": "2026-12-10T05:50:35.404340+00:00",
       "team_count": 18,
-      "stints": 7045,
+      "stints": 7132,
       "api_requests": 18
     }
   },
@@ -100,8 +100,8 @@
     "patronLevel": 3,
     "tierName": "Tier 3",
     "monthlyLimit": 75000,
-    "remainingCalls": 72220,
-    "usedCalls": 2780,
+    "remainingCalls": 72075,
+    "usedCalls": 2925,
     "resetAt": "2027-01-01T00:00:00.000Z",
     "sharedPool": true
   },
@@ -109,8 +109,8 @@
     "patronLevel": 3,
     "tierName": "Tier 3",
     "monthlyLimit": 75000,
-    "remainingCalls": 72183,
-    "usedCalls": 2817,
+    "remainingCalls": 72038,
+    "usedCalls": 2962,
     "resetAt": "2027-01-01T00:00:00.000Z",
     "sharedPool": true
   }
