@@ -1,0 +1,37 @@
+{
+  "date_eastern": "2026-12-10",
+  "observations": [
+    {
+      "event_id": "6538a93d10703a79b28ccf86563ba9e0",
+      "schedule_game_id": "espn_event_401920385",
+      "home_team": "Virginia Tech Hokies",
+      "away_team": "Maryland-Eastern Shore Hawks",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "schedule_home_team": "Virginia Tech Hokies",
+      "schedule_away_team": "Maryland Eastern Shore Hawks",
+      "identity_verified": true,
+      "phase": "opening",
+      "generated_at_utc": "2026-12-10T13:35:28.490705+00:00",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "props": [],
+      "quota": {
+        "charged": 0,
+        "remaining_before": 93,
+        "remaining_after": 93
+      },
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      }
+    }
+  ]
+}
