@@ -926,6 +926,22 @@
       "team": "Boston College Eagles"
     }
   ],
+  "espn_401909558": [
+    {
+      "athlete_id": "5311904",
+      "date": "2026-12-09",
+      "player": "Jovan Icitovic",
+      "status": "did_not_play",
+      "team": "Northeastern Huskies"
+    },
+    {
+      "athlete_id": "5144146",
+      "date": "2026-12-09",
+      "player": "Jack Bailey",
+      "status": "did_not_play",
+      "team": "Boston College Eagles"
+    }
+  ],
   "espn_401909569": [
     {
       "athlete_id": "5459514",
@@ -1315,6 +1331,43 @@
       "athlete_id": "5144501",
       "date": "2026-12-05",
       "player": "Jermal Jones",
+      "status": "did_not_play",
+      "team": "Pittsburgh Panthers"
+    }
+  ],
+  "espn_401909712": [
+    {
+      "athlete_id": "5293246",
+      "date": "2026-12-09",
+      "player": "Amir Jenkins",
+      "status": "did_not_play",
+      "team": "West Virginia Mountaineers"
+    },
+    {
+      "athlete_id": "5313085",
+      "date": "2026-12-09",
+      "player": "Timofei Rudovskii",
+      "status": "did_not_play",
+      "team": "Pittsburgh Panthers"
+    },
+    {
+      "athlete_id": "5174567",
+      "date": "2026-12-09",
+      "player": "Jajuan Nelson",
+      "status": "did_not_play",
+      "team": "Pittsburgh Panthers"
+    },
+    {
+      "athlete_id": "5174566",
+      "date": "2026-12-09",
+      "player": "Benjamin Mayhew",
+      "status": "did_not_play",
+      "team": "Pittsburgh Panthers"
+    },
+    {
+      "athlete_id": "5240419",
+      "date": "2026-12-09",
+      "player": "Colin Hawkins",
       "status": "did_not_play",
       "team": "Pittsburgh Panthers"
     }
@@ -2803,6 +2856,92 @@
       "player": "Mathis Courbon",
       "status": "did_not_play",
       "team": "Murray State Racers"
+    }
+  ],
+  "espn_401920312": [
+    {
+      "athlete_id": "5462488",
+      "date": "2026-12-09",
+      "player": "Jack Seiders",
+      "status": "did_not_play",
+      "team": "The Citadel Bulldogs"
+    },
+    {
+      "athlete_id": "5314557",
+      "date": "2026-12-09",
+      "player": "Logan Menefee",
+      "status": "did_not_play",
+      "team": "The Citadel Bulldogs"
+    },
+    {
+      "athlete_id": "5314556",
+      "date": "2026-12-09",
+      "player": "Cassius Bonjasky",
+      "status": "did_not_play",
+      "team": "The Citadel Bulldogs"
+    },
+    {
+      "athlete_id": "5243247",
+      "date": "2026-12-09",
+      "player": "Aidan Alexander",
+      "status": "did_not_play",
+      "team": "The Citadel Bulldogs"
+    },
+    {
+      "athlete_id": "5314549",
+      "date": "2026-12-09",
+      "player": "Jameson Heck",
+      "status": "did_not_play",
+      "team": "The Citadel Bulldogs"
+    },
+    {
+      "athlete_id": "5176173",
+      "date": "2026-12-09",
+      "player": "Keynan Davis",
+      "status": "did_not_play",
+      "team": "The Citadel Bulldogs"
+    },
+    {
+      "athlete_id": "5176133",
+      "date": "2026-12-09",
+      "player": "Eddrin Bronson",
+      "status": "did_not_play",
+      "team": "The Citadel Bulldogs"
+    },
+    {
+      "athlete_id": "5106054",
+      "date": "2026-12-09",
+      "player": "Colin McKenzie",
+      "status": "did_not_play",
+      "team": "The Citadel Bulldogs"
+    },
+    {
+      "athlete_id": "5106449",
+      "date": "2026-12-09",
+      "player": "Jackson Fields",
+      "status": "did_not_play",
+      "team": "Georgia Tech Yellow Jackets"
+    },
+    {
+      "athlete_id": "5454821",
+      "date": "2026-12-09",
+      "player": "Cody Cross",
+      "status": "did_not_play",
+      "team": "Georgia Tech Yellow Jackets"
+    },
+    {
+      "athlete_id": "5345510",
+      "date": "2026-12-09",
+      "player": "Haiden Harper",
+      "status": "did_not_play",
+      "team": "Georgia Tech Yellow Jackets"
+    },
+    {
+      "athlete_id": "5221320",
+      "date": "2026-12-09",
+      "player": "Courtland Muldrew",
+      "status": "did_not_play",
+      "team": "Georgia Tech Yellow Jackets"
     }
   ],
   "espn_401920383": [
