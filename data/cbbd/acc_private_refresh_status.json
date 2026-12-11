@@ -1,20 +1,20 @@
 {
-  "checked_at_utc": "2026-12-10T05:50:37.326616+00:00",
+  "checked_at_utc": "2026-12-11T06:37:36.497481+00:00",
   "status": "OK",
   "data_updated": true,
   "datasets": {
     "players_2027": {
-      "last_successful_run_utc": "2026-12-10T05:50:15.476880+00:00",
+      "last_successful_run_utc": "2026-12-11T06:37:17.901784+00:00",
       "api_requests": 18,
-      "total_player_games": 2052,
+      "total_player_games": 2078,
       "team_counts": {
         "Boston College": {
           "games": 11,
-          "players": 112
+          "players": 114
         },
         "California": {
-          "games": 10,
-          "players": 113
+          "games": 11,
+          "players": 122
         },
         "Clemson": {
           "games": 10,
@@ -73,8 +73,8 @@
           "players": 144
         },
         "Virginia Tech": {
-          "games": 10,
-          "players": 118
+          "games": 11,
+          "players": 133
         },
         "Wake Forest": {
           "games": 11,
@@ -83,16 +83,16 @@
       }
     },
     "teams_2027": {
-      "last_successful_run_utc": "2026-12-10T05:50:19.553454+00:00",
+      "last_successful_run_utc": "2026-12-11T06:37:22.296995+00:00",
       "api_requests": 1,
       "team_count": 18,
       "national_team_count": 365
     },
     "substitutions_2027": {
       "season": 2027,
-      "last_successful_run_utc": "2026-12-10T05:50:35.404340+00:00",
+      "last_successful_run_utc": "2026-12-11T06:37:34.603423+00:00",
       "team_count": 18,
-      "stints": 7132,
+      "stints": 7218,
       "api_requests": 18
     }
   },
@@ -100,8 +100,8 @@
     "patronLevel": 3,
     "tierName": "Tier 3",
     "monthlyLimit": 75000,
-    "remainingCalls": 72075,
-    "usedCalls": 2925,
+    "remainingCalls": 71761,
+    "usedCalls": 3239,
     "resetAt": "2027-01-01T00:00:00.000Z",
     "sharedPool": true
   },
@@ -109,8 +109,8 @@
     "patronLevel": 3,
     "tierName": "Tier 3",
     "monthlyLimit": 75000,
-    "remainingCalls": 72038,
-    "usedCalls": 2962,
+    "remainingCalls": 71722,
+    "usedCalls": 3278,
     "resetAt": "2027-01-01T00:00:00.000Z",
     "sharedPool": true
   }
