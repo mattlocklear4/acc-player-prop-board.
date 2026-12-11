@@ -1,6 +1,6 @@
 {
   "date_eastern": "2026-12-10",
-  "generated_at_utc": "2026-12-11T02:53:31.569158+00:00",
+  "generated_at_utc": "2026-12-11T03:23:12.753187+00:00",
   "schedule_status": "OK_ESPN_CANONICAL",
   "kenpom_source": {
     "source": "supabase_snapshot",
@@ -9,29 +9,8 @@
     "source_as_of": null,
     "team_count": 365
   },
-  "games": [
-    {
-      "game_id": "espn_event_401918060",
-      "tipoff_utc": "2026-12-11T03:00:00+00:00",
-      "home_team": "California Golden Bears",
-      "away_team": "SE Louisiana Lions",
-      "provider_game_id": null,
-      "schedule_source": "espn_public_scoreboard",
-      "teams": [
-        {
-          "team": "California",
-          "opponent": "SE Louisiana Lions",
-          "status": "excluded",
-          "reason": "projection_input_error:unresolved_opponent",
-          "kenpom_snapshot_id": null,
-          "player_count": 0,
-          "players": [],
-          "projected_team_minutes": null
-        }
-      ]
-    }
-  ],
-  "game_count": 1,
+  "games": [],
+  "game_count": 0,
   "projection_player_rows": 0,
   "caution": "Research projections; injury and minutes assumptions unverified. No post-tipoff backfill."
 }
