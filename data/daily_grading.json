@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-11T03:38:07.158709+00:00",
+  "generated_at_utc": "2026-12-11T09:13:28.076373+00:00",
   "status": "OK",
-  "players_graded": 763,
-  "projected_players": 1036,
+  "players_graded": 778,
+  "projected_players": 1051,
   "days": [
     {
       "date": "2026-11-21",
@@ -163,33 +163,43 @@
       "issues": 0,
       "participation_exclusions": 8,
       "snapshot_utc": "2026-12-09T07:40:12.455989+00:00"
+    },
+    {
+      "date": "2026-12-10",
+      "games": 2,
+      "games_with_final_logs": 2,
+      "players_graded": 15,
+      "projected_players": 15,
+      "issues": 0,
+      "participation_exclusions": 0,
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00"
     }
   ],
   "metrics": {
     "Minutes": {
-      "n": 763,
-      "mae": 5.192,
-      "bias": -1.483
+      "n": 778,
+      "mae": 5.152,
+      "bias": -1.455
     },
     "Points": {
-      "n": 762,
-      "mae": 3.988,
-      "bias": -0.033
+      "n": 777,
+      "mae": 3.974,
+      "bias": -0.04
     },
     "Rebounds": {
-      "n": 762,
-      "mae": 1.744,
+      "n": 777,
+      "mae": 1.733,
       "bias": 0.012
     },
     "Assists": {
-      "n": 762,
-      "mae": 1.004,
-      "bias": -0.058
+      "n": 777,
+      "mae": 1.008,
+      "bias": -0.073
     },
     "Threes": {
-      "n": 762,
-      "mae": 0.652,
-      "bias": -0.035
+      "n": 777,
+      "mae": 0.647,
+      "bias": -0.038
     }
   },
   "issues": [],
@@ -28789,6 +28799,531 @@
           "projection": 0.698,
           "actual": 1.0,
           "error": -0.302
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "team": "Virginia Tech",
+      "player": "Amani Hansberry",
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 28.1,
+          "actual": 27.0,
+          "error": 1.1
+        },
+        "Points": {
+          "projection": 11.405,
+          "actual": 10.0,
+          "error": 1.405
+        },
+        "Rebounds": {
+          "projection": 4.92,
+          "actual": 7.0,
+          "error": -2.08
+        },
+        "Assists": {
+          "projection": 3.207,
+          "actual": 2.0,
+          "error": 1.207
+        },
+        "Threes": {
+          "projection": 1.182,
+          "actual": 1.0,
+          "error": 0.182
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "team": "Virginia Tech",
+      "player": "Ben Hammond",
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 28.8,
+          "actual": 30.0,
+          "error": -1.2
+        },
+        "Points": {
+          "projection": 18.142,
+          "actual": 17.0,
+          "error": 1.142
+        },
+        "Rebounds": {
+          "projection": 3.029,
+          "actual": 2.0,
+          "error": 1.029
+        },
+        "Assists": {
+          "projection": 3.741,
+          "actual": 10.0,
+          "error": -6.259
+        },
+        "Threes": {
+          "projection": 2.539,
+          "actual": 4.0,
+          "error": -1.461
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "team": "Virginia Tech",
+      "player": "Butta Johnson",
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 17.8,
+          "actual": 24.0,
+          "error": -6.2
+        },
+        "Points": {
+          "projection": 8.42,
+          "actual": 11.0,
+          "error": -2.58
+        },
+        "Rebounds": {
+          "projection": 1.478,
+          "actual": 0.0,
+          "error": 1.478
+        },
+        "Assists": {
+          "projection": 0.633,
+          "actual": 3.0,
+          "error": -2.367
+        },
+        "Threes": {
+          "projection": 2.052,
+          "actual": 3.0,
+          "error": -0.948
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "team": "Virginia Tech",
+      "player": "Eltayeb Eltayeb",
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 1.2,
+          "actual": 1.0,
+          "error": 0.2
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Rebounds": {
+          "projection": 0.295,
+          "actual": 1.0,
+          "error": -0.705
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "team": "Virginia Tech",
+      "player": "Ethan Copeland",
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 1.8,
+          "actual": 3.0,
+          "error": -1.2
+        },
+        "Points": {
+          "projection": 0.367,
+          "actual": 0.0,
+          "error": 0.367
+        },
+        "Rebounds": {
+          "projection": 0.177,
+          "actual": 1.0,
+          "error": -0.823
+        },
+        "Assists": {
+          "projection": 0.181,
+          "actual": 0.0,
+          "error": 0.181
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "team": "Virginia Tech",
+      "player": "Isaiah Elohim",
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 22.5,
+          "actual": 29.0,
+          "error": -6.5
+        },
+        "Points": {
+          "projection": 8.04,
+          "actual": 17.0,
+          "error": -8.96
+        },
+        "Rebounds": {
+          "projection": 2.504,
+          "actual": 3.0,
+          "error": -0.496
+        },
+        "Assists": {
+          "projection": 0.379,
+          "actual": 3.0,
+          "error": -2.621
+        },
+        "Threes": {
+          "projection": 0.764,
+          "actual": 1.0,
+          "error": -0.236
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "team": "Virginia Tech",
+      "player": "James Caldarella",
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 1.2,
+          "actual": 1.0,
+          "error": 0.2
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 3.0,
+          "error": -3.0
+        },
+        "Rebounds": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "team": "Virginia Tech",
+      "player": "Jaylen Curry",
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 26.4,
+          "actual": 11.0,
+          "error": 15.4
+        },
+        "Points": {
+          "projection": 11.739,
+          "actual": 3.0,
+          "error": 8.739
+        },
+        "Rebounds": {
+          "projection": 1.76,
+          "actual": 0.0,
+          "error": 1.76
+        },
+        "Assists": {
+          "projection": 2.869,
+          "actual": 2.0,
+          "error": 0.869
+        },
+        "Threes": {
+          "projection": 0.995,
+          "actual": 1.0,
+          "error": -0.005
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "team": "Virginia Tech",
+      "player": "Kuol Atak",
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 7.3,
+          "actual": 4.0,
+          "error": 3.3
+        },
+        "Points": {
+          "projection": 2.949,
+          "actual": 0.0,
+          "error": 2.949
+        },
+        "Rebounds": {
+          "projection": 0.536,
+          "actual": 0.0,
+          "error": 0.536
+        },
+        "Assists": {
+          "projection": 0.236,
+          "actual": 0.0,
+          "error": 0.236
+        },
+        "Threes": {
+          "projection": 0.642,
+          "actual": 0.0,
+          "error": 0.642
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "team": "Virginia Tech",
+      "player": "Miles Heide",
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 17.6,
+          "actual": 19.0,
+          "error": -1.4
+        },
+        "Points": {
+          "projection": 5.547,
+          "actual": 0.0,
+          "error": 5.547
+        },
+        "Rebounds": {
+          "projection": 4.483,
+          "actual": 8.0,
+          "error": -3.517
+        },
+        "Assists": {
+          "projection": 0.684,
+          "actual": 2.0,
+          "error": -1.316
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "team": "Virginia Tech",
+      "player": "Musa Sagnia",
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 12.5,
+          "actual": 16.0,
+          "error": -3.5
+        },
+        "Points": {
+          "projection": 1.182,
+          "actual": 8.0,
+          "error": -6.818
+        },
+        "Rebounds": {
+          "projection": 2.759,
+          "actual": 3.0,
+          "error": -0.241
+        },
+        "Assists": {
+          "projection": 0.299,
+          "actual": 0.0,
+          "error": 0.299
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "team": "Virginia Tech",
+      "player": "Ned Hull",
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 1.4,
+          "actual": 1.0,
+          "error": 0.4
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 3.0,
+          "error": -3.0
+        },
+        "Rebounds": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "team": "Virginia Tech",
+      "player": "Sin'Cere Jones",
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 8.6,
+          "actual": 12.0,
+          "error": -3.4
+        },
+        "Points": {
+          "projection": 1.928,
+          "actual": 5.0,
+          "error": -3.072
+        },
+        "Rebounds": {
+          "projection": 1.627,
+          "actual": 0.0,
+          "error": 1.627
+        },
+        "Assists": {
+          "projection": 0.09,
+          "actual": 1.0,
+          "error": -0.91
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "team": "Virginia Tech",
+      "player": "Solomon Davis",
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 3.3,
+          "actual": 2.0,
+          "error": 1.3
+        },
+        "Points": {
+          "projection": 0.945,
+          "actual": 0.0,
+          "error": 0.945
+        },
+        "Rebounds": {
+          "projection": 0.812,
+          "actual": 0.0,
+          "error": 0.812
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "team": "Virginia Tech",
+      "player": "Tyler Johnson",
+      "snapshot_utc": "2026-12-10T05:27:47.395880+00:00",
+      "tipoff_utc": "2026-12-11T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 21.5,
+          "actual": 20.0,
+          "error": 1.5
+        },
+        "Points": {
+          "projection": 6.302,
+          "actual": 6.0,
+          "error": 0.302
+        },
+        "Rebounds": {
+          "projection": 5.955,
+          "actual": 4.0,
+          "error": 1.955
+        },
+        "Assists": {
+          "projection": 1.399,
+          "actual": 2.0,
+          "error": -0.601
+        },
+        "Threes": {
+          "projection": 0.368,
+          "actual": 0.0,
+          "error": 0.368
         }
       }
     }
