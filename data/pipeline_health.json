@@ -1,34 +1,34 @@
 {
-  "generated_at_utc": "2026-12-10T08:28:25.502000+00:00",
-  "date_eastern": "2026-12-10",
-  "status": "fail",
-  "failures": 1,
-  "warnings": 3,
+  "generated_at_utc": "2026-12-11T09:49:01.144382+00:00",
+  "date_eastern": "2026-12-11",
+  "status": "warn",
+  "failures": 0,
+  "warnings": 2,
   "checks": [
     {
       "code": "espn",
       "level": "pass",
-      "detail": "ESPN collector OK 7.6h ago; 12035 player rows."
+      "detail": "ESPN collector OK 0.6h ago; 12155 player rows."
     },
     {
       "code": "supplemental_team_stats",
       "level": "warn",
-      "detail": "Team Stats tab data age=24.8 days; CBBD quota status=CBBD_MONTHLY_QUOTA_EXHAUSTED. Existing saved data retained."
+      "detail": "Team Stats tab data age=25.9 days; CBBD quota status=CBBD_MONTHLY_QUOTA_EXHAUSTED. Existing saved data retained."
     },
     {
       "code": "archives",
       "level": "pass",
-      "detail": "17 pregame archive dates checked; no post-tipoff timestamps or revisions detected."
+      "detail": "18 pregame archive dates checked; no post-tipoff timestamps or revisions detected."
     },
     {
       "code": "grading",
-      "level": "fail",
-      "detail": "Archived 2026-12-09 has not appeared in grading coverage."
+      "level": "pass",
+      "detail": "778 players graded; 0 unresolved identity/coverage issues; 273 participation exclusions (not imputed as zero)."
     },
     {
       "code": "projections",
-      "level": "warn",
-      "detail": "1 listed ACC teams lack player projections: California."
+      "level": "pass",
+      "detail": "1 scheduled games; 13 player projections."
     },
     {
       "code": "consensus_models",
@@ -38,7 +38,7 @@
     {
       "code": "roi",
       "level": "pass",
-      "detail": "1486 actual saved quotes, 276 settled selections; ROI=1.04 (no inferred odds)."
+      "detail": "1486 actual saved quotes, 281 settled selections; ROI=1.94 (no inferred odds)."
     },
     {
       "code": "today_odds_snapshot",
@@ -48,37 +48,37 @@
     {
       "code": "api_credits",
       "level": "pass",
-      "detail": "15 stored snapshots checked for declared historical caps and 50-credit reserve; no paid calls made by health check."
+      "detail": "16 stored snapshots checked for declared historical caps and 50-credit reserve; no paid calls made by health check."
     },
     {
       "code": "workflow_espn",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48497140603"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48751942252"
     },
     {
       "code": "workflow_grading",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48444379050"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48752017796"
     },
     {
       "code": "workflow_projections",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48497084273"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48751889604"
     },
     {
       "code": "workflow_odds",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48502693262"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48751942365"
     },
     {
       "code": "workflow_pages",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48497195817"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48752311972"
     }
   ],
   "note": "Read-only diagnostic; workflow success alone does not prove ongoing unattended reliability."
