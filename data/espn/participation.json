@@ -2155,6 +2155,113 @@
       "team": "California Golden Bears"
     }
   ],
+  "espn_401918060": [
+    {
+      "athlete_id": "5313081",
+      "date": "2026-12-10",
+      "player": "Daniel Akoue",
+      "status": "did_not_play",
+      "team": "SE Louisiana Lions"
+    },
+    {
+      "athlete_id": "5462725",
+      "date": "2026-12-10",
+      "player": "Pablo Jimenez",
+      "status": "did_not_play",
+      "team": "SE Louisiana Lions"
+    },
+    {
+      "athlete_id": "5462724",
+      "date": "2026-12-10",
+      "player": "Terran Perry",
+      "status": "did_not_play",
+      "team": "SE Louisiana Lions"
+    },
+    {
+      "athlete_id": "5314565",
+      "date": "2026-12-10",
+      "player": "Cody Al-Naziat",
+      "status": "did_not_play",
+      "team": "SE Louisiana Lions"
+    },
+    {
+      "athlete_id": "5313077",
+      "date": "2026-12-10",
+      "player": "Jaheim Nyam",
+      "status": "did_not_play",
+      "team": "SE Louisiana Lions"
+    },
+    {
+      "athlete_id": "5176191",
+      "date": "2026-12-10",
+      "player": "Logan Suber",
+      "status": "did_not_play",
+      "team": "SE Louisiana Lions"
+    },
+    {
+      "athlete_id": "5176804",
+      "date": "2026-12-10",
+      "player": "Dhiaukuei Manyiel Dut",
+      "status": "did_not_play",
+      "team": "California Golden Bears"
+    },
+    {
+      "athlete_id": "4873130",
+      "date": "2026-12-10",
+      "player": "Amier Ali",
+      "status": "did_not_play",
+      "team": "California Golden Bears"
+    },
+    {
+      "athlete_id": "5308604",
+      "date": "2026-12-10",
+      "player": "Nicolas Mitrovic",
+      "status": "did_not_play",
+      "team": "California Golden Bears"
+    },
+    {
+      "athlete_id": "5239840",
+      "date": "2026-12-10",
+      "player": "Mantas Kocanas",
+      "status": "did_not_play",
+      "team": "California Golden Bears"
+    },
+    {
+      "athlete_id": "5325989",
+      "date": "2026-12-10",
+      "player": "Dionycius Bakare",
+      "status": "did_not_play",
+      "team": "California Golden Bears"
+    },
+    {
+      "athlete_id": "5311533",
+      "date": "2026-12-10",
+      "player": "Luke Butler",
+      "status": "did_not_play",
+      "team": "California Golden Bears"
+    },
+    {
+      "athlete_id": "5311532",
+      "date": "2026-12-10",
+      "player": "Jorell Clark",
+      "status": "did_not_play",
+      "team": "California Golden Bears"
+    },
+    {
+      "athlete_id": "5245385",
+      "date": "2026-12-10",
+      "player": "BJ Fisher",
+      "status": "did_not_play",
+      "team": "California Golden Bears"
+    },
+    {
+      "athlete_id": "5210828",
+      "date": "2026-12-10",
+      "player": "Gabriel Sularski",
+      "status": "did_not_play",
+      "team": "California Golden Bears"
+    }
+  ],
   "espn_401918077": [
     {
       "athlete_id": "5311504",
@@ -3100,6 +3207,22 @@
       "player": "Amir Jenkins",
       "status": "did_not_play",
       "team": "West Virginia Mountaineers"
+    }
+  ],
+  "espn_401920385": [
+    {
+      "athlete_id": "5459599",
+      "date": "2026-12-10",
+      "player": "Da'Shawn Hall-Johnson",
+      "status": "did_not_play",
+      "team": "Maryland Eastern Shore Hawks"
+    },
+    {
+      "athlete_id": "5241664",
+      "date": "2026-12-10",
+      "player": "Ebenezer Ogoh",
+      "status": "did_not_play",
+      "team": "Maryland Eastern Shore Hawks"
     }
   ],
   "espn_401920430": [
