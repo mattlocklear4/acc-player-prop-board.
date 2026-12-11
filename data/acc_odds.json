@@ -1,46 +1,46 @@
 {
-  "collected_at": "2026-12-10T05:39:11.276214+00:00",
+  "collected_at": "2026-12-11T07:35:06.313680+00:00",
   "source": "The Odds API",
   "sport": "basketball_ncaab",
   "games": [
     {
-      "id": "6538a93d10703a79b28ccf86563ba9e0",
-      "commence_time": "2026-12-11T00:00:00Z",
-      "home_team": "Virginia Tech Hokies",
-      "away_team": "Maryland-Eastern Shore Hawks",
-      "acc_team": "Virginia Tech",
+      "id": "d02196aaf65f15effe54aa59e1b9a38d",
+      "commence_time": "2026-12-12T00:00:00Z",
+      "home_team": "NC State Wolfpack",
+      "away_team": "UNC Greensboro Spartans",
+      "acc_team": "NC State",
       "bookmakers": [
         {
           "key": "betonlineag",
           "title": "BetOnline.ag",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-10T05:38:36Z",
+              "last_update": "2026-12-11T07:34:53Z",
               "outcomes": [
                 {
-                  "name": "Maryland-Eastern Shore Hawks",
-                  "point": 36.0,
-                  "price": -110
+                  "name": "NC State Wolfpack",
+                  "point": -24.0,
+                  "price": -115
                 },
                 {
-                  "name": "Virginia Tech Hokies",
-                  "point": -36.0,
-                  "price": -110
+                  "name": "UNC Greensboro Spartans",
+                  "point": 24.0,
+                  "price": -105
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-10T05:38:36Z",
+              "last_update": "2026-12-11T07:34:53Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 132.0,
-                  "price": -110
+                  "point": 150.0,
+                  "price": -115
                 },
                 {
                   "name": "Under",
-                  "point": 132.0,
-                  "price": -110
+                  "point": 150.0,
+                  "price": -105
                 }
               ]
             }
@@ -51,104 +51,32 @@
           "title": "LowVig.ag",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-10T05:38:56Z",
+              "last_update": "2026-12-11T07:34:55Z",
               "outcomes": [
                 {
-                  "name": "Maryland-Eastern Shore Hawks",
-                  "point": 36.0,
-                  "price": -106
-                },
-                {
-                  "name": "Virginia Tech Hokies",
-                  "point": -36.0,
-                  "price": -106
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-10T05:38:56Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 132.0,
-                  "price": -108
-                },
-                {
-                  "name": "Under",
-                  "point": 132.0,
-                  "price": -108
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "betmgm",
-          "title": "BetMGM",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-10T05:39:04Z",
-              "outcomes": [
-                {
-                  "name": "Maryland-Eastern Shore Hawks",
-                  "point": 36.5,
-                  "price": -115
-                },
-                {
-                  "name": "Virginia Tech Hokies",
-                  "point": -36.5,
-                  "price": -105
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-10T05:39:04Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 132.5,
-                  "price": -105
-                },
-                {
-                  "name": "Under",
-                  "point": 132.5,
-                  "price": -115
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "draftkings",
-          "title": "DraftKings",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-10T05:39:07Z",
-              "outcomes": [
-                {
-                  "name": "Maryland-Eastern Shore Hawks",
-                  "point": 36.5,
+                  "name": "NC State Wolfpack",
+                  "point": -24.0,
                   "price": -111
                 },
                 {
-                  "name": "Virginia Tech Hokies",
-                  "point": -36.5,
-                  "price": -108
+                  "name": "UNC Greensboro Spartans",
+                  "point": 24.0,
+                  "price": -101
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-10T05:39:07Z",
+              "last_update": "2026-12-11T07:34:55Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 132.5,
-                  "price": -108
+                  "point": 150.0,
+                  "price": -113
                 },
                 {
                   "name": "Under",
-                  "point": 132.5,
-                  "price": -112
+                  "point": 150.0,
+                  "price": -103
                 }
               ]
             }
@@ -159,32 +87,68 @@
           "title": "FanDuel",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-10T05:38:52Z",
+              "last_update": "2026-12-11T07:34:56Z",
               "outcomes": [
                 {
-                  "name": "Maryland-Eastern Shore Hawks",
-                  "point": 35.5,
-                  "price": -104
+                  "name": "NC State Wolfpack",
+                  "point": -24.5,
+                  "price": -110
                 },
                 {
-                  "name": "Virginia Tech Hokies",
-                  "point": -35.5,
-                  "price": -118
+                  "name": "UNC Greensboro Spartans",
+                  "point": 24.5,
+                  "price": -110
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-10T05:38:52Z",
+              "last_update": "2026-12-11T07:34:56Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 132.5,
+                  "point": 149.5,
                   "price": -110
                 },
                 {
                   "name": "Under",
-                  "point": 132.5,
+                  "point": 149.5,
                   "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-11T07:34:54Z",
+              "outcomes": [
+                {
+                  "name": "NC State Wolfpack",
+                  "point": -24.5,
+                  "price": -111
+                },
+                {
+                  "name": "UNC Greensboro Spartans",
+                  "point": 24.5,
+                  "price": -109
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-11T07:34:54Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 150.5,
+                  "price": -112
+                },
+                {
+                  "name": "Under",
+                  "point": 150.5,
+                  "price": -108
                 }
               ]
             }
@@ -195,31 +159,67 @@
           "title": "BetRivers",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-10T05:38:53Z",
+              "last_update": "2026-12-11T07:34:55Z",
               "outcomes": [
                 {
-                  "name": "Maryland-Eastern Shore Hawks",
-                  "point": 35.5,
-                  "price": -105
+                  "name": "NC State Wolfpack",
+                  "point": -24.5,
+                  "price": -109
                 },
                 {
-                  "name": "Virginia Tech Hokies",
-                  "point": -35.5,
-                  "price": -120
+                  "name": "UNC Greensboro Spartans",
+                  "point": 24.5,
+                  "price": -114
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-10T05:38:53Z",
+              "last_update": "2026-12-11T07:34:55Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 132.5,
+                  "point": 151.5,
                   "price": -113
                 },
                 {
                   "name": "Under",
-                  "point": 132.5,
+                  "point": 151.5,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-11T07:34:54Z",
+              "outcomes": [
+                {
+                  "name": "NC State Wolfpack",
+                  "point": -24.5,
+                  "price": -110
+                },
+                {
+                  "name": "UNC Greensboro Spartans",
+                  "point": 24.5,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-11T07:34:54Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 150.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 150.5,
                   "price": -110
                 }
               ]
@@ -231,32 +231,32 @@
           "title": "Bovada",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-10T05:38:55Z",
+              "last_update": "2026-12-11T07:33:14Z",
               "outcomes": [
                 {
-                  "name": "Maryland-Eastern Shore Hawks",
-                  "point": 36.5,
+                  "name": "NC State Wolfpack",
+                  "point": -24.5,
                   "price": -110
                 },
                 {
-                  "name": "Virginia Tech Hokies",
-                  "point": -36.5,
+                  "name": "UNC Greensboro Spartans",
+                  "point": 24.5,
                   "price": -110
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-10T05:38:55Z",
+              "last_update": "2026-12-11T07:33:14Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 132.5,
-                  "price": -110
+                  "point": 151.0,
+                  "price": -105
                 },
                 {
                   "name": "Under",
-                  "point": 132.5,
-                  "price": -110
+                  "point": 151.0,
+                  "price": -115
                 }
               ]
             }
@@ -265,151 +265,79 @@
       ]
     },
     {
-      "id": "39926cfa22ec023ed55e8b1f81db6b2b",
-      "commence_time": "2026-12-11T03:00:00Z",
-      "home_team": "California Golden Bears",
-      "away_team": "SE Louisiana Lions",
-      "acc_team": "California",
+      "id": "704d4751e89e84f54e32b0b6f22eb0c0",
+      "commence_time": "2026-12-12T21:00:00Z",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Louisville Cardinals",
+      "acc_team": "Louisville",
       "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-10T05:38:52Z",
-              "outcomes": [
-                {
-                  "name": "California Golden Bears",
-                  "point": -20.5,
-                  "price": -106
-                },
-                {
-                  "name": "SE Louisiana Lions",
-                  "point": 20.5,
-                  "price": -114
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-10T05:38:52Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 143.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 143.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
         {
           "key": "draftkings",
           "title": "DraftKings",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-10T05:39:07Z",
+              "last_update": "2026-12-11T07:34:54Z",
               "outcomes": [
                 {
-                  "name": "California Golden Bears",
-                  "point": -20.5,
-                  "price": -114
+                  "name": "Kentucky Wildcats",
+                  "point": 1.5,
+                  "price": -112
                 },
                 {
-                  "name": "SE Louisiana Lions",
-                  "point": 20.5,
-                  "price": -106
+                  "name": "Louisville Cardinals",
+                  "point": -1.5,
+                  "price": -108
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-10T05:39:07Z",
+              "last_update": "2026-12-11T07:34:54Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 143.5,
-                  "price": -110
+                  "point": 154.5,
+                  "price": -107
                 },
                 {
                   "name": "Under",
-                  "point": 143.5,
-                  "price": -110
+                  "point": 154.5,
+                  "price": -113
                 }
               ]
             }
           }
         },
         {
-          "key": "betonlineag",
-          "title": "BetOnline.ag",
+          "key": "fanduel",
+          "title": "FanDuel",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-10T05:38:36Z",
+              "last_update": "2026-12-11T07:34:56Z",
               "outcomes": [
                 {
-                  "name": "California Golden Bears",
-                  "point": -21.5,
-                  "price": -110
+                  "name": "Kentucky Wildcats",
+                  "point": 1.5,
+                  "price": -120
                 },
                 {
-                  "name": "SE Louisiana Lions",
-                  "point": 21.5,
-                  "price": -110
+                  "name": "Louisville Cardinals",
+                  "point": -1.5,
+                  "price": -102
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-10T05:38:36Z",
+              "last_update": "2026-12-11T07:34:56Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 143.5,
-                  "price": -110
+                  "point": 153.5,
+                  "price": -115
                 },
                 {
                   "name": "Under",
-                  "point": 143.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "lowvig",
-          "title": "LowVig.ag",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-10T05:38:56Z",
-              "outcomes": [
-                {
-                  "name": "California Golden Bears",
-                  "point": -21.5,
-                  "price": -106
-                },
-                {
-                  "name": "SE Louisiana Lions",
-                  "point": 21.5,
-                  "price": -106
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-10T05:38:56Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 143.5,
-                  "price": -108
-                },
-                {
-                  "name": "Under",
-                  "point": 143.5,
-                  "price": -108
+                  "point": 153.5,
+                  "price": -105
                 }
               ]
             }
@@ -420,104 +348,149 @@
           "title": "BetRivers",
           "markets": {
             "spreads": {
-              "last_update": "2026-12-10T05:38:53Z",
+              "last_update": "2026-12-11T07:34:55Z",
               "outcomes": [
                 {
-                  "name": "California Golden Bears",
-                  "point": -19.5,
+                  "name": "Kentucky Wildcats",
+                  "point": 1.5,
+                  "price": -117
+                },
+                {
+                  "name": "Louisville Cardinals",
+                  "point": -1.5,
+                  "price": -107
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-11T07:34:55Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 154.5,
+                  "price": -106
+                },
+                {
+                  "name": "Under",
+                  "point": 154.5,
+                  "price": -118
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "5003dfaaa4dec05db323d71ce53f2e69",
+      "commence_time": "2026-12-12T22:30:00Z",
+      "home_team": "Texas Longhorns",
+      "away_team": "Miami Hurricanes",
+      "acc_team": "Miami",
+      "bookmakers": [
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-11T07:34:54Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "point": 1.5,
                   "price": -110
                 },
                 {
-                  "name": "SE Louisiana Lions",
-                  "point": 19.5,
+                  "name": "Texas Longhorns",
+                  "point": -1.5,
+                  "price": -110
+                }
+              ]
+            },
+            "totals": {
+              "last_update": "2026-12-11T07:34:54Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "point": 153.5,
+                  "price": -108
+                },
+                {
+                  "name": "Under",
+                  "point": 153.5,
                   "price": -112
                 }
               ]
+            }
+          }
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-11T07:34:56Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "point": 1.5,
+                  "price": -102
+                },
+                {
+                  "name": "Texas Longhorns",
+                  "point": -1.5,
+                  "price": -120
+                }
+              ]
             },
             "totals": {
-              "last_update": "2026-12-10T05:38:53Z",
+              "last_update": "2026-12-11T07:34:56Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 143.5,
+                  "point": 153.5,
+                  "price": -110
+                },
+                {
+                  "name": "Under",
+                  "point": 153.5,
+                  "price": -110
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "betrivers",
+          "title": "BetRivers",
+          "markets": {
+            "spreads": {
+              "last_update": "2026-12-11T07:34:55Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "point": 1.5,
                   "price": -113
                 },
                 {
-                  "name": "Under",
-                  "point": 143.5,
+                  "name": "Texas Longhorns",
+                  "point": -1.5,
                   "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "betmgm",
-          "title": "BetMGM",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-10T05:39:04Z",
-              "outcomes": [
-                {
-                  "name": "California Golden Bears",
-                  "point": -20.5,
-                  "price": -115
-                },
-                {
-                  "name": "SE Louisiana Lions",
-                  "point": 20.5,
-                  "price": -105
                 }
               ]
             },
             "totals": {
-              "last_update": "2026-12-10T05:39:04Z",
+              "last_update": "2026-12-11T07:34:55Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "point": 143.5,
-                  "price": -110
+                  "point": 153.5,
+                  "price": -109
                 },
                 {
                   "name": "Under",
-                  "point": 143.5,
-                  "price": -110
-                }
-              ]
-            }
-          }
-        },
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "markets": {
-            "spreads": {
-              "last_update": "2026-12-10T05:38:55Z",
-              "outcomes": [
-                {
-                  "name": "California Golden Bears",
-                  "point": -20.5,
-                  "price": -115
-                },
-                {
-                  "name": "SE Louisiana Lions",
-                  "point": 20.5,
-                  "price": -105
-                }
-              ]
-            },
-            "totals": {
-              "last_update": "2026-12-10T05:38:55Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "point": 143.5,
-                  "price": -110
-                },
-                {
-                  "name": "Under",
-                  "point": 143.5,
-                  "price": -110
+                  "point": 153.5,
+                  "price": -114
                 }
               ]
             }
