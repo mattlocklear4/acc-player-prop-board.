@@ -1,0 +1,200 @@
+{
+  "mode": "READ_ONLY",
+  "generated_at_utc": "2026-12-11T13:05:13.325184+00:00",
+  "bookmakers": [
+    "draftkings",
+    "fanduel",
+    "williamhill_us",
+    "fanatics",
+    "betonlineag"
+  ],
+  "markets": [
+    "player_points",
+    "player_rebounds",
+    "player_assists",
+    "player_threes"
+  ],
+  "paid_requests_enabled": true,
+  "events": [
+    {
+      "event_id": "d02196aaf65f15effe54aa59e1b9a38d",
+      "schedule_game_id": "espn_event_401918963",
+      "home_team": "NC State Wolfpack",
+      "away_team": "UNC Greensboro Spartans",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      },
+      "props": []
+    }
+  ],
+  "warnings": [],
+  "quota": {
+    "estimated_max_credits": 4,
+    "requests_sent": 1,
+    "credits_spent_reported": 0,
+    "credits_spent_conservative": 0,
+    "remaining": 91
+  },
+  "discovered_ncaab_events": 19,
+  "discovery_diagnostic": {
+    "api_event_sample": [
+      {
+        "home_team": "UTSA Roadrunners",
+        "away_team": "Denver Pioneers",
+        "commence_time": "2026-12-11T17:00:00Z"
+      },
+      {
+        "home_team": "Columbia Lions",
+        "away_team": "Army Knights",
+        "commence_time": "2026-12-12T00:00:00Z"
+      },
+      {
+        "home_team": "NC State Wolfpack",
+        "away_team": "UNC Greensboro Spartans",
+        "commence_time": "2026-12-12T00:00:00Z"
+      },
+      {
+        "home_team": "Northern Kentucky Norse",
+        "away_team": "South Carolina St Bulldogs",
+        "commence_time": "2026-12-12T00:00:00Z"
+      },
+      {
+        "home_team": "Western Illinois Leathernecks",
+        "away_team": "Tennessee St Tigers",
+        "commence_time": "2026-12-12T00:00:00Z"
+      },
+      {
+        "home_team": "Drake Bulldogs",
+        "away_team": "North Carolina Central Eagles",
+        "commence_time": "2026-12-12T00:30:00Z"
+      },
+      {
+        "home_team": "Colorado St Rams",
+        "away_team": "Wyoming Cowboys",
+        "commence_time": "2026-12-12T01:00:00Z"
+      },
+      {
+        "home_team": "Memphis Tigers",
+        "away_team": "Grand Canyon Antelopes",
+        "commence_time": "2026-12-12T01:00:00Z"
+      },
+      {
+        "home_team": "Purdue Boilermakers",
+        "away_team": "Tennessee Volunteers",
+        "commence_time": "2026-12-12T01:00:00Z"
+      },
+      {
+        "home_team": "Kansas St Wildcats",
+        "away_team": "Wichita St Shockers",
+        "commence_time": "2026-12-12T01:30:00Z"
+      },
+      {
+        "home_team": "Oregon St Beavers",
+        "away_team": "Lamar Cardinals",
+        "commence_time": "2026-12-12T02:30:00Z"
+      },
+      {
+        "home_team": "San Diego Toreros",
+        "away_team": "Prairie View Panthers",
+        "commence_time": "2026-12-12T02:30:00Z"
+      },
+      {
+        "home_team": "San Diego St Aztecs",
+        "away_team": "Montana St Bobcats",
+        "commence_time": "2026-12-12T03:00:00Z"
+      },
+      {
+        "home_team": "UC Irvine Anteaters",
+        "away_team": "Northern Iowa Panthers",
+        "commence_time": "2026-12-12T03:00:00Z"
+      },
+      {
+        "home_team": "Alabama Crimson Tide",
+        "away_team": "St. John's Red Storm",
+        "commence_time": "2026-12-12T20:30:00Z"
+      },
+      {
+        "home_team": "Kentucky Wildcats",
+        "away_team": "Louisville Cardinals",
+        "commence_time": "2026-12-12T21:00:00Z"
+      },
+      {
+        "home_team": "Texas Longhorns",
+        "away_team": "Miami Hurricanes",
+        "commence_time": "2026-12-12T22:30:00Z"
+      },
+      {
+        "home_team": "UConn Huskies",
+        "away_team": "Kansas Jayhawks",
+        "commence_time": "2026-12-13T01:00:00Z"
+      },
+      {
+        "home_team": "Creighton Bluejays",
+        "away_team": "Gonzaga Bulldogs",
+        "commence_time": "2026-12-13T03:00:00Z"
+      }
+    ],
+    "schedule_comparisons": [
+      {
+        "schedule_home": "NC State Wolfpack",
+        "schedule_away": "UNC Greensboro Spartans",
+        "schedule_tipoff_utc": "2026-12-12T00:00:00+00:00",
+        "top_candidates": [
+          {
+            "home_team": "NC State Wolfpack",
+            "away_team": "UNC Greensboro Spartans",
+            "commence_time": "2026-12-12T00:00:00Z",
+            "name_similarity": 1.0,
+            "tipoff_difference_minutes": 0
+          },
+          {
+            "home_team": "Colorado St Rams",
+            "away_team": "Wyoming Cowboys",
+            "commence_time": "2026-12-12T01:00:00Z",
+            "name_similarity": 0.344,
+            "tipoff_difference_minutes": 60
+          },
+          {
+            "home_team": "Purdue Boilermakers",
+            "away_team": "Tennessee Volunteers",
+            "commence_time": "2026-12-12T01:00:00Z",
+            "name_similarity": 0.328,
+            "tipoff_difference_minutes": 60
+          },
+          {
+            "home_team": "Kansas St Wildcats",
+            "away_team": "Wichita St Shockers",
+            "commence_time": "2026-12-12T01:30:00Z",
+            "name_similarity": 0.32,
+            "tipoff_difference_minutes": 90
+          },
+          {
+            "home_team": "San Diego St Aztecs",
+            "away_team": "Montana St Bobcats",
+            "commence_time": "2026-12-12T03:00:00Z",
+            "name_similarity": 0.314,
+            "tipoff_difference_minutes": 180
+          }
+        ]
+      }
+    ]
+  },
+  "matched_events": 1,
+  "target_date_eastern": "2026-12-11",
+  "snapshot_date_eastern": "2026-12-11",
+  "daily_credit_cap": null,
+  "morning_credit_cap": null,
+  "monthly_reserve_credits": 50,
+  "note": "Initial immutable pregame snapshot; later intraday observations are archived separately."
+}
