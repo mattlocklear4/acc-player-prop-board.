@@ -1,34 +1,34 @@
 {
-  "generated_at_utc": "2026-12-11T03:51:44.420474+00:00",
+  "generated_at_utc": "2026-12-11T09:14:20.307553+00:00",
   "method": "Latest actually captured pre-tipoff projection per game; latest odds-backed capture per game. Each distinct sportsbook/market/player/line/side priced quote is graded independently; positive expected ROI only in summaries. Flat 1-unit hypothetical stake; correlated quotes are not independent bets. No backfill or post-tipoff repricing.",
   "status": "PARTIAL",
-  "games": 64,
-  "players_graded": 652,
+  "games": 65,
+  "players_graded": 667,
   "projection_metrics": {
     "Minutes": {
-      "n": 652,
-      "mae": 5.134,
-      "bias": -2.0
+      "n": 667,
+      "mae": 5.089,
+      "bias": -1.955
     },
     "Points": {
-      "n": 652,
-      "mae": 3.884,
-      "bias": -0.181
+      "n": 667,
+      "mae": 3.87,
+      "bias": -0.186
     },
     "Rebounds": {
-      "n": 652,
-      "mae": 1.706,
-      "bias": -0.06
+      "n": 667,
+      "mae": 1.695,
+      "bias": -0.058
     },
     "Assists": {
-      "n": 652,
-      "mae": 0.996,
-      "bias": -0.098
+      "n": 667,
+      "mae": 1.001,
+      "bias": -0.114
     },
     "Threes": {
-      "n": 652,
-      "mae": 0.663,
-      "bias": -0.047
+      "n": 667,
+      "mae": 0.657,
+      "bias": -0.051
     }
   },
   "quotes_priced": 1046,
@@ -24885,6 +24885,531 @@
           "projection": 1.4684628849503538,
           "actual": 1.0,
           "error": 0.4684628849503538
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "player": "Amani Hansberry",
+      "team": "Virginia Tech",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-12-10T16:00:31.213525+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 28.1,
+          "actual": 27.0,
+          "error": 1.1000000000000014
+        },
+        "Points": {
+          "projection": 11.409271986394916,
+          "actual": 10.0,
+          "error": 1.4092719863949164
+        },
+        "Rebounds": {
+          "projection": 4.919811719699805,
+          "actual": 7.0,
+          "error": -2.080188280300195
+        },
+        "Assists": {
+          "projection": 3.207843688772807,
+          "actual": 2.0,
+          "error": 1.2078436887728068
+        },
+        "Threes": {
+          "projection": 1.182109981413074,
+          "actual": 1.0,
+          "error": 0.182109981413074
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "player": "Ben Hammond",
+      "team": "Virginia Tech",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-12-10T16:00:31.213525+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 28.8,
+          "actual": 30.0,
+          "error": -1.1999999999999993
+        },
+        "Points": {
+          "projection": 18.147945604884438,
+          "actual": 17.0,
+          "error": 1.1479456048844376
+        },
+        "Rebounds": {
+          "projection": 3.0286936764317494,
+          "actual": 2.0,
+          "error": 1.0286936764317494
+        },
+        "Assists": {
+          "projection": 3.741945242901457,
+          "actual": 10.0,
+          "error": -6.258054757098543
+        },
+        "Threes": {
+          "projection": 2.5390078351967604,
+          "actual": 4.0,
+          "error": -1.4609921648032396
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "player": "Butta Johnson",
+      "team": "Virginia Tech",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-12-10T16:00:31.213525+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 17.8,
+          "actual": 24.0,
+          "error": -6.199999999999999
+        },
+        "Points": {
+          "projection": 8.423275971813725,
+          "actual": 11.0,
+          "error": -2.576724028186275
+        },
+        "Rebounds": {
+          "projection": 1.4775799632352944,
+          "actual": 0.0,
+          "error": 1.4775799632352944
+        },
+        "Assists": {
+          "projection": 0.632741261904762,
+          "actual": 3.0,
+          "error": -2.367258738095238
+        },
+        "Threes": {
+          "projection": 2.052194393382353,
+          "actual": 3.0,
+          "error": -0.947805606617647
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "player": "Eltayeb Eltayeb",
+      "team": "Virginia Tech",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-12-10T16:00:31.213525+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 1.2,
+          "actual": 1.0,
+          "error": 0.19999999999999996
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Rebounds": {
+          "projection": 0.29514705882352943,
+          "actual": 1.0,
+          "error": -0.7048529411764706
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "player": "Ethan Copeland",
+      "team": "Virginia Tech",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-12-10T16:00:31.213525+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 1.8,
+          "actual": 3.0,
+          "error": -1.2
+        },
+        "Points": {
+          "projection": 0.366690705882353,
+          "actual": 0.0,
+          "error": 0.366690705882353
+        },
+        "Rebounds": {
+          "projection": 0.17708823529411769,
+          "actual": 1.0,
+          "error": -0.8229117647058823
+        },
+        "Assists": {
+          "projection": 0.180663731092437,
+          "actual": 0.0,
+          "error": 0.180663731092437
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "player": "Isaiah Elohim",
+      "team": "Virginia Tech",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-12-10T16:00:31.213525+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 22.5,
+          "actual": 29.0,
+          "error": -6.5
+        },
+        "Points": {
+          "projection": 8.042783761665723,
+          "actual": 17.0,
+          "error": -8.957216238334277
+        },
+        "Rebounds": {
+          "projection": 2.5044930712669684,
+          "actual": 3.0,
+          "error": -0.4955069287330316
+        },
+        "Assists": {
+          "projection": 0.3787954831932774,
+          "actual": 3.0,
+          "error": -2.6212045168067224
+        },
+        "Threes": {
+          "projection": 0.7644734516402715,
+          "actual": 1.0,
+          "error": -0.23552654835972853
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "player": "James Caldarella",
+      "team": "Virginia Tech",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-12-10T16:00:31.213525+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 1.2,
+          "actual": 1.0,
+          "error": 0.19999999999999996
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 3.0,
+          "error": -3.0
+        },
+        "Rebounds": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "player": "Jaylen Curry",
+      "team": "Virginia Tech",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-12-10T16:00:31.213525+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 26.4,
+          "actual": 11.0,
+          "error": 15.399999999999999
+        },
+        "Points": {
+          "projection": 11.743229678491689,
+          "actual": 3.0,
+          "error": 8.743229678491689
+        },
+        "Rebounds": {
+          "projection": 1.759665153880952,
+          "actual": 0.0,
+          "error": 1.759665153880952
+        },
+        "Assists": {
+          "projection": 2.8696147189032892,
+          "actual": 2.0,
+          "error": 0.8696147189032892
+        },
+        "Threes": {
+          "projection": 0.994684394472252,
+          "actual": 1.0,
+          "error": -0.005315605527748013
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "player": "Kuol Atak",
+      "team": "Virginia Tech",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-12-10T16:00:31.213525+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 7.3,
+          "actual": 4.0,
+          "error": 3.3
+        },
+        "Points": {
+          "projection": 2.950344148426812,
+          "actual": 0.0,
+          "error": 2.950344148426812
+        },
+        "Rebounds": {
+          "projection": 0.5359550273597812,
+          "actual": 0.0,
+          "error": 0.5359550273597812
+        },
+        "Assists": {
+          "projection": 0.23574982997850302,
+          "actual": 0.0,
+          "error": 0.23574982997850302
+        },
+        "Threes": {
+          "projection": 0.6417732558139535,
+          "actual": 0.0,
+          "error": 0.6417732558139535
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "player": "Miles Heide",
+      "team": "Virginia Tech",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-12-10T16:00:31.213525+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 17.6,
+          "actual": 19.0,
+          "error": -1.3999999999999986
+        },
+        "Points": {
+          "projection": 5.549398194537814,
+          "actual": 0.0,
+          "error": 5.549398194537814
+        },
+        "Rebounds": {
+          "projection": 4.48265136554622,
+          "actual": 8.0,
+          "error": -3.5173486344537803
+        },
+        "Assists": {
+          "projection": 0.6842519328531413,
+          "actual": 2.0,
+          "error": -1.3157480671468587
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "player": "Musa Sagnia",
+      "team": "Virginia Tech",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-12-10T16:00:31.213525+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 12.5,
+          "actual": 16.0,
+          "error": -3.5
+        },
+        "Points": {
+          "projection": 1.1823257364043545,
+          "actual": 8.0,
+          "error": -6.817674263595645
+        },
+        "Rebounds": {
+          "projection": 2.7587803887732827,
+          "actual": 3.0,
+          "error": -0.2412196112267173
+        },
+        "Assists": {
+          "projection": 0.29903865709355354,
+          "actual": 0.0,
+          "error": 0.29903865709355354
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "player": "Ned Hull",
+      "team": "Virginia Tech",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-12-10T16:00:31.213525+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 1.4,
+          "actual": 1.0,
+          "error": 0.3999999999999999
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 3.0,
+          "error": -3.0
+        },
+        "Rebounds": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "player": "Sin'Cere Jones",
+      "team": "Virginia Tech",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-12-10T16:00:31.213525+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 8.6,
+          "actual": 12.0,
+          "error": -3.4000000000000004
+        },
+        "Points": {
+          "projection": 1.9289459007352938,
+          "actual": 5.0,
+          "error": -3.071054099264706
+        },
+        "Rebounds": {
+          "projection": 1.6274080882352944,
+          "actual": 0.0,
+          "error": 1.6274080882352944
+        },
+        "Assists": {
+          "projection": 0.08991366246498599,
+          "actual": 1.0,
+          "error": -0.910086337535014
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "player": "Solomon Davis",
+      "team": "Virginia Tech",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-12-10T16:00:31.213525+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 3.3,
+          "actual": 2.0,
+          "error": 1.2999999999999998
+        },
+        "Points": {
+          "projection": 0.9453744761029412,
+          "actual": 0.0,
+          "error": 0.9453744761029412
+        },
+        "Rebounds": {
+          "projection": 0.8116544117647059,
+          "actual": 0.0,
+          "error": 0.8116544117647059
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "espn_event_401920385",
+      "player": "Tyler Johnson",
+      "team": "Virginia Tech",
+      "model_version": "current-season-hybrid-v4-200min",
+      "projection_utc": "2026-12-10T16:00:31.213525+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 21.5,
+          "actual": 20.0,
+          "error": 1.5
+        },
+        "Points": {
+          "projection": 6.30441250614395,
+          "actual": 6.0,
+          "error": 0.30441250614395
+        },
+        "Rebounds": {
+          "projection": 5.954816712246439,
+          "actual": 4.0,
+          "error": 1.9548167122464388
+        },
+        "Assists": {
+          "projection": 1.3997647310405235,
+          "actual": 2.0,
+          "error": -0.6002352689594765
+        },
+        "Threes": {
+          "projection": 0.3677260566431547,
+          "actual": 0.0,
+          "error": 0.3677260566431547
         }
       }
     }
@@ -55145,76 +55670,76 @@
     "models": {
       "v5-rotation-participation": {
         "control_model": "v4 control",
-        "paired_players": 652,
+        "paired_players": 667,
         "projection_metrics": {
           "Minutes": {
             "control": {
-              "n": 652,
-              "mae": 5.134,
-              "rmse": 6.556,
-              "bias": -2.0
+              "n": 667,
+              "mae": 5.089,
+              "rmse": 6.524,
+              "bias": -1.955
             },
             "experimental": {
-              "n": 652,
-              "mae": 5.159,
-              "rmse": 6.697,
-              "bias": -1.298
+              "n": 667,
+              "mae": 5.121,
+              "rmse": 6.67,
+              "bias": -1.269
             }
           },
           "Points": {
             "control": {
-              "n": 652,
-              "mae": 3.884,
-              "rmse": 5.348,
-              "bias": -0.181
+              "n": 667,
+              "mae": 3.87,
+              "rmse": 5.328,
+              "bias": -0.186
             },
             "experimental": {
-              "n": 652,
-              "mae": 3.96,
-              "rmse": 5.483,
-              "bias": 0.132
+              "n": 667,
+              "mae": 3.947,
+              "rmse": 5.462,
+              "bias": 0.124
             }
           },
           "Rebounds": {
             "control": {
-              "n": 652,
-              "mae": 1.706,
-              "rmse": 2.217,
-              "bias": -0.06
+              "n": 667,
+              "mae": 1.695,
+              "rmse": 2.203,
+              "bias": -0.058
             },
             "experimental": {
-              "n": 652,
-              "mae": 1.747,
-              "rmse": 2.271,
-              "bias": 0.07
+              "n": 667,
+              "mae": 1.733,
+              "rmse": 2.256,
+              "bias": 0.069
             }
           },
           "Assists": {
             "control": {
-              "n": 652,
-              "mae": 0.996,
-              "rmse": 1.492,
-              "bias": -0.098
+              "n": 667,
+              "mae": 1.001,
+              "rmse": 1.504,
+              "bias": -0.114
             },
             "experimental": {
-              "n": 652,
-              "mae": 1.013,
-              "rmse": 1.516,
-              "bias": -0.038
+              "n": 667,
+              "mae": 1.017,
+              "rmse": 1.527,
+              "bias": -0.054
             }
           },
           "Threes": {
             "control": {
-              "n": 652,
-              "mae": 0.663,
-              "rmse": 1.021,
-              "bias": -0.047
+              "n": 667,
+              "mae": 0.657,
+              "rmse": 1.014,
+              "bias": -0.051
             },
             "experimental": {
-              "n": 652,
-              "mae": 0.665,
-              "rmse": 1.027,
-              "bias": -0.01
+              "n": 667,
+              "mae": 0.659,
+              "rmse": 1.019,
+              "bias": -0.014
             }
           }
         },
@@ -55302,76 +55827,76 @@
       },
       "v6-rotation-shot-volume": {
         "control_model": "v4 control",
-        "paired_players": 652,
+        "paired_players": 667,
         "projection_metrics": {
           "Minutes": {
             "control": {
-              "n": 652,
-              "mae": 5.134,
-              "rmse": 6.556,
-              "bias": -2.0
+              "n": 667,
+              "mae": 5.089,
+              "rmse": 6.524,
+              "bias": -1.955
             },
             "experimental": {
-              "n": 652,
-              "mae": 5.159,
-              "rmse": 6.697,
-              "bias": -1.298
+              "n": 667,
+              "mae": 5.121,
+              "rmse": 6.67,
+              "bias": -1.269
             }
           },
           "Points": {
             "control": {
-              "n": 652,
-              "mae": 3.884,
-              "rmse": 5.348,
-              "bias": -0.181
+              "n": 667,
+              "mae": 3.87,
+              "rmse": 5.328,
+              "bias": -0.186
             },
             "experimental": {
-              "n": 652,
-              "mae": 3.932,
-              "rmse": 5.444,
-              "bias": -0.043
+              "n": 667,
+              "mae": 3.922,
+              "rmse": 5.427,
+              "bias": -0.049
             }
           },
           "Rebounds": {
             "control": {
-              "n": 652,
-              "mae": 1.706,
-              "rmse": 2.217,
-              "bias": -0.06
+              "n": 667,
+              "mae": 1.695,
+              "rmse": 2.203,
+              "bias": -0.058
             },
             "experimental": {
-              "n": 652,
-              "mae": 1.747,
-              "rmse": 2.271,
-              "bias": 0.07
+              "n": 667,
+              "mae": 1.733,
+              "rmse": 2.256,
+              "bias": 0.069
             }
           },
           "Assists": {
             "control": {
-              "n": 652,
-              "mae": 0.996,
-              "rmse": 1.492,
-              "bias": -0.098
+              "n": 667,
+              "mae": 1.001,
+              "rmse": 1.504,
+              "bias": -0.114
             },
             "experimental": {
-              "n": 652,
-              "mae": 1.013,
-              "rmse": 1.516,
-              "bias": -0.038
+              "n": 667,
+              "mae": 1.017,
+              "rmse": 1.527,
+              "bias": -0.054
             }
           },
           "Threes": {
             "control": {
-              "n": 652,
-              "mae": 0.663,
-              "rmse": 1.021,
-              "bias": -0.047
+              "n": 667,
+              "mae": 0.657,
+              "rmse": 1.014,
+              "bias": -0.051
             },
             "experimental": {
-              "n": 652,
-              "mae": 0.661,
-              "rmse": 1.0,
-              "bias": -0.008
+              "n": 667,
+              "mae": 0.655,
+              "rmse": 0.993,
+              "bias": -0.013
             }
           }
         },
@@ -55604,76 +56129,76 @@
       },
       "v8-opponent-specific": {
         "control_model": "v6-rotation-shot-volume",
-        "paired_players": 532,
+        "paired_players": 547,
         "projection_metrics": {
           "Minutes": {
             "control": {
-              "n": 532,
-              "mae": 5.067,
-              "rmse": 6.568,
-              "bias": -1.327
+              "n": 547,
+              "mae": 5.024,
+              "rmse": 6.537,
+              "bias": -1.29
             },
             "experimental": {
-              "n": 532,
-              "mae": 5.067,
-              "rmse": 6.568,
-              "bias": -1.327
+              "n": 547,
+              "mae": 5.024,
+              "rmse": 6.537,
+              "bias": -1.29
             }
           },
           "Points": {
             "control": {
-              "n": 532,
-              "mae": 3.95,
-              "rmse": 5.435,
-              "bias": -0.076
+              "n": 547,
+              "mae": 3.937,
+              "rmse": 5.414,
+              "bias": -0.082
             },
             "experimental": {
-              "n": 532,
-              "mae": 3.945,
-              "rmse": 5.442,
-              "bias": -0.112
+              "n": 547,
+              "mae": 3.932,
+              "rmse": 5.421,
+              "bias": -0.118
             }
           },
           "Rebounds": {
             "control": {
-              "n": 532,
-              "mae": 1.739,
-              "rmse": 2.278,
-              "bias": 0.152
+              "n": 547,
+              "mae": 1.723,
+              "rmse": 2.259,
+              "bias": 0.149
             },
             "experimental": {
-              "n": 532,
-              "mae": 1.734,
-              "rmse": 2.272,
-              "bias": 0.138
+              "n": 547,
+              "mae": 1.718,
+              "rmse": 2.253,
+              "bias": 0.137
             }
           },
           "Assists": {
             "control": {
-              "n": 532,
-              "mae": 0.994,
-              "rmse": 1.487,
-              "bias": -0.08
+              "n": 547,
+              "mae": 0.999,
+              "rmse": 1.501,
+              "bias": -0.099
             },
             "experimental": {
-              "n": 532,
-              "mae": 0.987,
-              "rmse": 1.482,
-              "bias": -0.106
+              "n": 547,
+              "mae": 0.992,
+              "rmse": 1.496,
+              "bias": -0.124
             }
           },
           "Threes": {
             "control": {
-              "n": 532,
-              "mae": 0.664,
-              "rmse": 0.996,
-              "bias": -0.015
+              "n": 547,
+              "mae": 0.657,
+              "rmse": 0.988,
+              "bias": -0.021
             },
             "experimental": {
-              "n": 532,
-              "mae": 0.663,
-              "rmse": 0.997,
-              "bias": -0.027
+              "n": 547,
+              "mae": 0.656,
+              "rmse": 0.989,
+              "bias": -0.032
             }
           }
         },
@@ -55761,76 +56286,76 @@
       },
       "v9-intelligent-rotation": {
         "control_model": "v6-rotation-shot-volume",
-        "paired_players": 580,
+        "paired_players": 595,
         "projection_metrics": {
           "Minutes": {
             "control": {
-              "n": 580,
-              "mae": 5.052,
-              "rmse": 6.534,
-              "bias": -1.295
+              "n": 595,
+              "mae": 5.012,
+              "rmse": 6.507,
+              "bias": -1.263
             },
             "experimental": {
-              "n": 580,
-              "mae": 5.066,
-              "rmse": 6.552,
-              "bias": -1.293
+              "n": 595,
+              "mae": 5.026,
+              "rmse": 6.524,
+              "bias": -1.261
             }
           },
           "Points": {
             "control": {
-              "n": 580,
-              "mae": 3.925,
-              "rmse": 5.407,
-              "bias": -0.081
+              "n": 595,
+              "mae": 3.914,
+              "rmse": 5.388,
+              "bias": -0.087
             },
             "experimental": {
-              "n": 580,
-              "mae": 3.918,
-              "rmse": 5.412,
-              "bias": -0.08
+              "n": 595,
+              "mae": 3.907,
+              "rmse": 5.393,
+              "bias": -0.086
             }
           },
           "Rebounds": {
             "control": {
-              "n": 580,
-              "mae": 1.718,
-              "rmse": 2.247,
-              "bias": 0.112
+              "n": 595,
+              "mae": 1.703,
+              "rmse": 2.231,
+              "bias": 0.11
             },
             "experimental": {
-              "n": 580,
-              "mae": 1.718,
-              "rmse": 2.248,
-              "bias": 0.112
+              "n": 595,
+              "mae": 1.704,
+              "rmse": 2.231,
+              "bias": 0.11
             }
           },
           "Assists": {
             "control": {
-              "n": 580,
-              "mae": 0.99,
-              "rmse": 1.487,
-              "bias": -0.07
+              "n": 595,
+              "mae": 0.995,
+              "rmse": 1.5,
+              "bias": -0.087
             },
             "experimental": {
-              "n": 580,
-              "mae": 0.989,
-              "rmse": 1.487,
-              "bias": -0.07
+              "n": 595,
+              "mae": 0.994,
+              "rmse": 1.5,
+              "bias": -0.088
             }
           },
           "Threes": {
             "control": {
-              "n": 580,
-              "mae": 0.665,
-              "rmse": 1.0,
-              "bias": -0.013
+              "n": 595,
+              "mae": 0.659,
+              "rmse": 0.993,
+              "bias": -0.019
             },
             "experimental": {
-              "n": 580,
-              "mae": 0.664,
-              "rmse": 1.0,
-              "bias": -0.013
+              "n": 595,
+              "mae": 0.659,
+              "rmse": 0.993,
+              "bias": -0.019
             }
           }
         },
@@ -55918,76 +56443,76 @@
       },
       "v10-player-distributions": {
         "control_model": "v6-rotation-shot-volume",
-        "paired_players": 580,
+        "paired_players": 595,
         "projection_metrics": {
           "Minutes": {
             "control": {
-              "n": 580,
-              "mae": 5.052,
-              "rmse": 6.534,
-              "bias": -1.295
+              "n": 595,
+              "mae": 5.012,
+              "rmse": 6.507,
+              "bias": -1.263
             },
             "experimental": {
-              "n": 580,
-              "mae": 5.052,
-              "rmse": 6.534,
-              "bias": -1.295
+              "n": 595,
+              "mae": 5.012,
+              "rmse": 6.507,
+              "bias": -1.263
             }
           },
           "Points": {
             "control": {
-              "n": 580,
-              "mae": 3.925,
-              "rmse": 5.407,
-              "bias": -0.081
+              "n": 595,
+              "mae": 3.914,
+              "rmse": 5.388,
+              "bias": -0.087
             },
             "experimental": {
-              "n": 580,
-              "mae": 3.925,
-              "rmse": 5.407,
-              "bias": -0.081
+              "n": 595,
+              "mae": 3.914,
+              "rmse": 5.388,
+              "bias": -0.087
             }
           },
           "Rebounds": {
             "control": {
-              "n": 580,
-              "mae": 1.718,
-              "rmse": 2.247,
-              "bias": 0.112
+              "n": 595,
+              "mae": 1.703,
+              "rmse": 2.231,
+              "bias": 0.11
             },
             "experimental": {
-              "n": 580,
-              "mae": 1.718,
-              "rmse": 2.247,
-              "bias": 0.112
+              "n": 595,
+              "mae": 1.703,
+              "rmse": 2.231,
+              "bias": 0.11
             }
           },
           "Assists": {
             "control": {
-              "n": 580,
-              "mae": 0.99,
-              "rmse": 1.487,
-              "bias": -0.07
+              "n": 595,
+              "mae": 0.995,
+              "rmse": 1.5,
+              "bias": -0.087
             },
             "experimental": {
-              "n": 580,
-              "mae": 0.99,
-              "rmse": 1.487,
-              "bias": -0.07
+              "n": 595,
+              "mae": 0.995,
+              "rmse": 1.5,
+              "bias": -0.087
             }
           },
           "Threes": {
             "control": {
-              "n": 580,
-              "mae": 0.665,
-              "rmse": 1.0,
-              "bias": -0.013
+              "n": 595,
+              "mae": 0.659,
+              "rmse": 0.993,
+              "bias": -0.019
             },
             "experimental": {
-              "n": 580,
-              "mae": 0.665,
-              "rmse": 1.0,
-              "bias": -0.013
+              "n": 595,
+              "mae": 0.659,
+              "rmse": 0.993,
+              "bias": -0.019
             }
           }
         },
@@ -56075,76 +56600,76 @@
       },
       "v11-combined": {
         "control_model": "v4 control",
-        "paired_players": 532,
+        "paired_players": 547,
         "projection_metrics": {
           "Minutes": {
             "control": {
-              "n": 532,
-              "mae": 5.064,
-              "rmse": 6.502,
-              "bias": -2.094
+              "n": 547,
+              "mae": 5.011,
+              "rmse": 6.464,
+              "bias": -2.037
             },
             "experimental": {
-              "n": 532,
-              "mae": 5.082,
-              "rmse": 6.587,
-              "bias": -1.324
+              "n": 547,
+              "mae": 5.038,
+              "rmse": 6.556,
+              "bias": -1.288
             }
           },
           "Points": {
             "control": {
-              "n": 532,
-              "mae": 3.906,
-              "rmse": 5.378,
-              "bias": -0.232
+              "n": 547,
+              "mae": 3.888,
+              "rmse": 5.352,
+              "bias": -0.237
             },
             "experimental": {
-              "n": 532,
-              "mae": 3.937,
-              "rmse": 5.447,
-              "bias": -0.111
+              "n": 547,
+              "mae": 3.925,
+              "rmse": 5.427,
+              "bias": -0.116
             }
           },
           "Rebounds": {
             "control": {
-              "n": 532,
-              "mae": 1.696,
-              "rmse": 2.212,
+              "n": 547,
+              "mae": 1.683,
+              "rmse": 2.195,
               "bias": 0.011
             },
             "experimental": {
-              "n": 532,
-              "mae": 1.735,
-              "rmse": 2.273,
-              "bias": 0.138
+              "n": 547,
+              "mae": 1.719,
+              "rmse": 2.254,
+              "bias": 0.137
             }
           },
           "Assists": {
             "control": {
-              "n": 532,
-              "mae": 0.976,
-              "rmse": 1.462,
-              "bias": -0.145
+              "n": 547,
+              "mae": 0.981,
+              "rmse": 1.479,
+              "bias": -0.164
             },
             "experimental": {
-              "n": 532,
-              "mae": 0.985,
-              "rmse": 1.482,
-              "bias": -0.107
+              "n": 547,
+              "mae": 0.991,
+              "rmse": 1.496,
+              "bias": -0.125
             }
           },
           "Threes": {
             "control": {
-              "n": 532,
-              "mae": 0.661,
-              "rmse": 1.015,
-              "bias": -0.056
+              "n": 547,
+              "mae": 0.654,
+              "rmse": 1.007,
+              "bias": -0.061
             },
             "experimental": {
-              "n": 532,
-              "mae": 0.662,
-              "rmse": 0.997,
-              "bias": -0.027
+              "n": 547,
+              "mae": 0.656,
+              "rmse": 0.989,
+              "bias": -0.033
             }
           }
         },
@@ -56232,76 +56757,76 @@
       },
       "v12-active-minutes": {
         "control_model": "v11-combined",
-        "paired_players": 475,
+        "paired_players": 490,
         "projection_metrics": {
           "Minutes": {
             "control": {
-              "n": 475,
-              "mae": 4.973,
-              "rmse": 6.408,
-              "bias": -1.215
+              "n": 490,
+              "mae": 4.927,
+              "rmse": 6.378,
+              "bias": -1.178
             },
             "experimental": {
-              "n": 475,
-              "mae": 4.74,
-              "rmse": 6.077,
-              "bias": -0.463
+              "n": 490,
+              "mae": 4.69,
+              "rmse": 6.049,
+              "bias": -0.431
             }
           },
           "Points": {
             "control": {
-              "n": 475,
-              "mae": 3.889,
-              "rmse": 5.371,
-              "bias": 0.002
+              "n": 490,
+              "mae": 3.877,
+              "rmse": 5.351,
+              "bias": -0.008
             },
             "experimental": {
-              "n": 475,
-              "mae": 3.94,
-              "rmse": 5.394,
-              "bias": 0.306
+              "n": 490,
+              "mae": 3.927,
+              "rmse": 5.371,
+              "bias": 0.292
             }
           },
           "Rebounds": {
             "control": {
-              "n": 475,
-              "mae": 1.703,
-              "rmse": 2.243,
+              "n": 490,
+              "mae": 1.686,
+              "rmse": 2.223,
               "bias": 0.094
             },
             "experimental": {
-              "n": 475,
-              "mae": 1.725,
-              "rmse": 2.248,
+              "n": 490,
+              "mae": 1.709,
+              "rmse": 2.228,
               "bias": 0.216
             }
           },
           "Assists": {
             "control": {
-              "n": 475,
-              "mae": 0.959,
-              "rmse": 1.412,
-              "bias": -0.121
+              "n": 490,
+              "mae": 0.966,
+              "rmse": 1.431,
+              "bias": -0.141
             },
             "experimental": {
-              "n": 475,
-              "mae": 0.95,
-              "rmse": 1.392,
-              "bias": -0.07
+              "n": 490,
+              "mae": 0.958,
+              "rmse": 1.411,
+              "bias": -0.092
             }
           },
           "Threes": {
             "control": {
-              "n": 475,
-              "mae": 0.663,
-              "rmse": 1.004,
-              "bias": -0.015
+              "n": 490,
+              "mae": 0.656,
+              "rmse": 0.995,
+              "bias": -0.021
             },
             "experimental": {
-              "n": 475,
-              "mae": 0.678,
-              "rmse": 1.01,
-              "bias": 0.02
+              "n": 490,
+              "mae": 0.67,
+              "rmse": 1.001,
+              "bias": 0.013
             }
           }
         },
@@ -56398,8 +56923,8 @@
         "v10-player-distributions",
         "v11-combined"
       ],
-      "paired_players": 532,
-      "projection_games": 53,
+      "paired_players": 547,
+      "projection_games": 54,
       "paired_settled_quote_sides": 980,
       "unique_outcomes": 419,
       "quote_games": 36,
@@ -56407,34 +56932,34 @@
         "v4": {
           "projection_metrics": {
             "Minutes": {
-              "n": 532,
-              "mae": 5.064,
-              "rmse": 6.502,
-              "bias": -2.094
+              "n": 547,
+              "mae": 5.011,
+              "rmse": 6.464,
+              "bias": -2.037
             },
             "Points": {
-              "n": 532,
-              "mae": 3.906,
-              "rmse": 5.378,
-              "bias": -0.232
+              "n": 547,
+              "mae": 3.888,
+              "rmse": 5.352,
+              "bias": -0.237
             },
             "Rebounds": {
-              "n": 532,
-              "mae": 1.696,
-              "rmse": 2.212,
+              "n": 547,
+              "mae": 1.683,
+              "rmse": 2.195,
               "bias": 0.011
             },
             "Assists": {
-              "n": 532,
-              "mae": 0.976,
-              "rmse": 1.462,
-              "bias": -0.145
+              "n": 547,
+              "mae": 0.981,
+              "rmse": 1.479,
+              "bias": -0.164
             },
             "Threes": {
-              "n": 532,
-              "mae": 0.661,
-              "rmse": 1.015,
-              "bias": -0.056
+              "n": 547,
+              "mae": 0.654,
+              "rmse": 1.007,
+              "bias": -0.061
             }
           },
           "calibration": {
@@ -56564,34 +57089,34 @@
         "v5-rotation-participation": {
           "projection_metrics": {
             "Minutes": {
-              "n": 532,
-              "mae": 5.067,
-              "rmse": 6.568,
-              "bias": -1.327
+              "n": 547,
+              "mae": 5.024,
+              "rmse": 6.537,
+              "bias": -1.29
             },
             "Points": {
-              "n": 532,
-              "mae": 3.959,
-              "rmse": 5.457,
-              "bias": 0.113
+              "n": 547,
+              "mae": 3.943,
+              "rmse": 5.431,
+              "bias": 0.103
             },
             "Rebounds": {
-              "n": 532,
-              "mae": 1.739,
-              "rmse": 2.278,
-              "bias": 0.152
+              "n": 547,
+              "mae": 1.723,
+              "rmse": 2.259,
+              "bias": 0.149
             },
             "Assists": {
-              "n": 532,
-              "mae": 0.994,
-              "rmse": 1.487,
-              "bias": -0.08
+              "n": 547,
+              "mae": 0.999,
+              "rmse": 1.501,
+              "bias": -0.099
             },
             "Threes": {
-              "n": 532,
-              "mae": 0.662,
-              "rmse": 1.019,
-              "bias": -0.016
+              "n": 547,
+              "mae": 0.654,
+              "rmse": 1.01,
+              "bias": -0.021
             }
           },
           "calibration": {
@@ -56721,34 +57246,34 @@
         "v6-rotation-shot-volume": {
           "projection_metrics": {
             "Minutes": {
-              "n": 532,
-              "mae": 5.067,
-              "rmse": 6.568,
-              "bias": -1.327
+              "n": 547,
+              "mae": 5.024,
+              "rmse": 6.537,
+              "bias": -1.29
             },
             "Points": {
-              "n": 532,
-              "mae": 3.95,
-              "rmse": 5.435,
-              "bias": -0.076
+              "n": 547,
+              "mae": 3.937,
+              "rmse": 5.414,
+              "bias": -0.082
             },
             "Rebounds": {
-              "n": 532,
-              "mae": 1.739,
-              "rmse": 2.278,
-              "bias": 0.152
+              "n": 547,
+              "mae": 1.723,
+              "rmse": 2.259,
+              "bias": 0.149
             },
             "Assists": {
-              "n": 532,
-              "mae": 0.994,
-              "rmse": 1.487,
-              "bias": -0.08
+              "n": 547,
+              "mae": 0.999,
+              "rmse": 1.501,
+              "bias": -0.099
             },
             "Threes": {
-              "n": 532,
-              "mae": 0.664,
-              "rmse": 0.996,
-              "bias": -0.015
+              "n": 547,
+              "mae": 0.657,
+              "rmse": 0.988,
+              "bias": -0.021
             }
           },
           "calibration": {
@@ -56878,34 +57403,34 @@
         "v8-opponent-specific": {
           "projection_metrics": {
             "Minutes": {
-              "n": 532,
-              "mae": 5.067,
-              "rmse": 6.568,
-              "bias": -1.327
+              "n": 547,
+              "mae": 5.024,
+              "rmse": 6.537,
+              "bias": -1.29
             },
             "Points": {
-              "n": 532,
-              "mae": 3.945,
-              "rmse": 5.442,
-              "bias": -0.112
+              "n": 547,
+              "mae": 3.932,
+              "rmse": 5.421,
+              "bias": -0.118
             },
             "Rebounds": {
-              "n": 532,
-              "mae": 1.734,
-              "rmse": 2.272,
-              "bias": 0.138
+              "n": 547,
+              "mae": 1.718,
+              "rmse": 2.253,
+              "bias": 0.137
             },
             "Assists": {
-              "n": 532,
-              "mae": 0.987,
-              "rmse": 1.482,
-              "bias": -0.106
+              "n": 547,
+              "mae": 0.992,
+              "rmse": 1.496,
+              "bias": -0.124
             },
             "Threes": {
-              "n": 532,
-              "mae": 0.663,
-              "rmse": 0.997,
-              "bias": -0.027
+              "n": 547,
+              "mae": 0.656,
+              "rmse": 0.989,
+              "bias": -0.032
             }
           },
           "calibration": {
@@ -57035,34 +57560,34 @@
         "v9-intelligent-rotation": {
           "projection_metrics": {
             "Minutes": {
-              "n": 532,
-              "mae": 5.082,
-              "rmse": 6.587,
-              "bias": -1.324
+              "n": 547,
+              "mae": 5.038,
+              "rmse": 6.556,
+              "bias": -1.288
             },
             "Points": {
-              "n": 532,
-              "mae": 3.942,
-              "rmse": 5.44,
-              "bias": -0.074
-            },
-            "Rebounds": {
-              "n": 532,
-              "mae": 1.74,
-              "rmse": 2.278,
-              "bias": 0.152
-            },
-            "Assists": {
-              "n": 532,
-              "mae": 0.992,
-              "rmse": 1.487,
+              "n": 547,
+              "mae": 3.93,
+              "rmse": 5.42,
               "bias": -0.081
             },
+            "Rebounds": {
+              "n": 547,
+              "mae": 1.724,
+              "rmse": 2.259,
+              "bias": 0.149
+            },
+            "Assists": {
+              "n": 547,
+              "mae": 0.998,
+              "rmse": 1.501,
+              "bias": -0.1
+            },
             "Threes": {
-              "n": 532,
-              "mae": 0.663,
-              "rmse": 0.996,
-              "bias": -0.015
+              "n": 547,
+              "mae": 0.657,
+              "rmse": 0.988,
+              "bias": -0.021
             }
           },
           "calibration": {
@@ -57192,34 +57717,34 @@
         "v10-player-distributions": {
           "projection_metrics": {
             "Minutes": {
-              "n": 532,
-              "mae": 5.067,
-              "rmse": 6.568,
-              "bias": -1.327
+              "n": 547,
+              "mae": 5.024,
+              "rmse": 6.537,
+              "bias": -1.29
             },
             "Points": {
-              "n": 532,
-              "mae": 3.95,
-              "rmse": 5.435,
-              "bias": -0.076
+              "n": 547,
+              "mae": 3.937,
+              "rmse": 5.414,
+              "bias": -0.082
             },
             "Rebounds": {
-              "n": 532,
-              "mae": 1.739,
-              "rmse": 2.278,
-              "bias": 0.152
+              "n": 547,
+              "mae": 1.723,
+              "rmse": 2.259,
+              "bias": 0.149
             },
             "Assists": {
-              "n": 532,
-              "mae": 0.994,
-              "rmse": 1.487,
-              "bias": -0.08
+              "n": 547,
+              "mae": 0.999,
+              "rmse": 1.501,
+              "bias": -0.099
             },
             "Threes": {
-              "n": 532,
-              "mae": 0.664,
-              "rmse": 0.996,
-              "bias": -0.015
+              "n": 547,
+              "mae": 0.657,
+              "rmse": 0.988,
+              "bias": -0.021
             }
           },
           "calibration": {
@@ -57349,34 +57874,34 @@
         "v11-combined": {
           "projection_metrics": {
             "Minutes": {
-              "n": 532,
-              "mae": 5.082,
-              "rmse": 6.587,
-              "bias": -1.324
+              "n": 547,
+              "mae": 5.038,
+              "rmse": 6.556,
+              "bias": -1.288
             },
             "Points": {
-              "n": 532,
-              "mae": 3.937,
-              "rmse": 5.447,
-              "bias": -0.111
+              "n": 547,
+              "mae": 3.925,
+              "rmse": 5.427,
+              "bias": -0.116
             },
             "Rebounds": {
-              "n": 532,
-              "mae": 1.735,
-              "rmse": 2.273,
-              "bias": 0.138
+              "n": 547,
+              "mae": 1.719,
+              "rmse": 2.254,
+              "bias": 0.137
             },
             "Assists": {
-              "n": 532,
-              "mae": 0.985,
-              "rmse": 1.482,
-              "bias": -0.107
+              "n": 547,
+              "mae": 0.991,
+              "rmse": 1.496,
+              "bias": -0.125
             },
             "Threes": {
-              "n": 532,
-              "mae": 0.662,
-              "rmse": 0.997,
-              "bias": -0.027
+              "n": 547,
+              "mae": 0.656,
+              "rmse": 0.989,
+              "bias": -0.033
             }
           },
           "calibration": {
@@ -119155,7 +119680,7 @@
   "unique_opportunities": {
     "method": "One positive-ROI selection per model, Eastern game date, canonical game, team, player and stat market. From the latest valid odds-backed pregame snapshot choose the highest archived expected ROI across all books, lines and sides; ties use deterministic book/side/line/odds order. Select before considering settlement; ungraded picks stay ungraded. Flat one-unit hypothetical stake. Different players and stats can still be correlated. Model records must not be summed.",
     "active_model": "v12-active-minutes",
-    "through_date_exclusive": "2026-12-10",
+    "through_date_exclusive": "2026-12-11",
     "models": {
       "v4": {
         "positive_roi": {
