@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-10T11:16:48.784040+00:00",
+  "generated_at_utc": "2026-12-11T01:59:17.322850+00:00",
   "status": "PARTIAL",
   "method": "Flat $1 hypothetical stake per distinct sportsbook quote, direction from immutable archived projection vs line; ties skipped; pushes refunded. All qualifying quotes are included, not an executable betting strategy.",
-  "snapshots": 15,
+  "snapshots": 16,
   "quotes_offered": 1486,
   "selections": 281,
   "settled": 281,
@@ -149,6 +149,13 @@
         "unmatched_player_or_market": 4,
         "not_selected_by_projection": 5
       }
+    },
+    {
+      "date": "2026-12-10",
+      "events": 2,
+      "quotes_offered": 0,
+      "hypothetical_selections": 0,
+      "issues": {}
     }
   ],
   "issues": [
