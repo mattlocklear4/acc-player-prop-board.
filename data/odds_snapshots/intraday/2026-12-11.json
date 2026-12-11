@@ -2455,6 +2455,261 @@
           "williamhill_us"
         ]
       }
+    },
+    {
+      "event_id": "d02196aaf65f15effe54aa59e1b9a38d",
+      "schedule_game_id": "espn_event_401918963",
+      "home_team": "NC State Wolfpack",
+      "away_team": "UNC Greensboro Spartans",
+      "tipoff_utc": "2026-12-12T00:00:00+00:00",
+      "schedule_home_team": "NC State Wolfpack",
+      "schedule_away_team": "UNC Greensboro Spartans",
+      "identity_verified": true,
+      "phase": "refresh",
+      "generated_at_utc": "2026-12-11T20:35:19.044037+00:00",
+      "status": "ODDS_RETRIEVED",
+      "props": [
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Paul McNeil Jr.",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -179,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Paul McNeil Jr.",
+          "side": "Under",
+          "line": 1.5,
+          "odds": 137,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Preston Edmead",
+          "side": "Over",
+          "line": 5.5,
+          "odds": -112,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Preston Edmead",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -115,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Ven-Allen Lubin",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 110,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Ven-Allen Lubin",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -143,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Preston Edmead",
+          "side": "Over",
+          "line": 12.5,
+          "odds": -101,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Preston Edmead",
+          "side": "Under",
+          "line": 12.5,
+          "odds": -128,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Ven-Allen Lubin",
+          "side": "Over",
+          "line": 16.5,
+          "odds": 103,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Ven-Allen Lubin",
+          "side": "Under",
+          "line": 16.5,
+          "odds": -133,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Paul McNeil Jr.",
+          "side": "Over",
+          "line": 16.5,
+          "odds": -103,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Paul McNeil Jr.",
+          "side": "Under",
+          "line": 16.5,
+          "odds": -125,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Paul McNeil Jr.",
+          "side": "Over",
+          "line": 4.5,
+          "odds": 128,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Paul McNeil Jr.",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -167,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Preston Edmead",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -123,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Preston Edmead",
+          "side": "Under",
+          "line": 2.5,
+          "odds": -105,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Ven-Allen Lubin",
+          "side": "Over",
+          "line": 7.5,
+          "odds": -139,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Ven-Allen Lubin",
+          "side": "Under",
+          "line": 7.5,
+          "odds": 107,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Preston Edmead",
+          "side": "Over",
+          "line": 2.5,
+          "odds": 139,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Preston Edmead",
+          "side": "Under",
+          "line": 2.5,
+          "odds": -182,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Ven-Allen Lubin",
+          "side": "Over",
+          "line": 0.5,
+          "odds": 190,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Ven-Allen Lubin",
+          "side": "Under",
+          "line": 0.5,
+          "odds": -256,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Paul McNeil Jr.",
+          "side": "Over",
+          "line": 3.5,
+          "odds": 118,
+          "last_update": "2026-12-11T20:33:49Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Paul McNeil Jr.",
+          "side": "Under",
+          "line": 3.5,
+          "odds": -154,
+          "last_update": "2026-12-11T20:33:49Z"
+        }
+      ],
+      "quota": {
+        "charged": 4,
+        "remaining_before": 55,
+        "remaining_after": 51
+      },
+      "coverage": {
+        "quotes": 24,
+        "unique_players": 3,
+        "quotes_by_bookmaker": {
+          "betonlineag": 24
+        },
+        "quotes_by_market": {
+          "player_assists": 6,
+          "player_points": 6,
+          "player_rebounds": 6,
+          "player_threes": 6
+        },
+        "requested_books_with_no_returned_quotes": [
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      }
     }
   ]
 }
