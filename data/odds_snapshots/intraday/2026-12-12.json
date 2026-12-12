@@ -20559,6 +20559,3700 @@
           "fanatics"
         ]
       }
+    },
+    {
+      "event_id": "27ea03044ec759fc4e3e4c6530fac4a6",
+      "schedule_game_id": "espn_event_401918061",
+      "home_team": "California Golden Bears",
+      "away_team": "UC Riverside Highlanders",
+      "tipoff_utc": "2026-12-12T20:00:00+00:00",
+      "provider_tipoff_utc": "2026-12-12T20:00:00+00:00",
+      "schedule_home_team": "California Golden Bears",
+      "schedule_away_team": "UC Riverside Highlanders",
+      "identity_verified": true,
+      "phase": "opening",
+      "generated_at_utc": "2026-12-12T18:35:33.453168+00:00",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "props": [],
+      "quota": {
+        "charged": 0,
+        "remaining_before": 19887,
+        "remaining_after": 19887
+      },
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      }
+    },
+    {
+      "event_id": "2d013aae23b97708092a95a21796071b",
+      "schedule_game_id": "espn_event_401909722",
+      "home_team": "Syracuse Orange",
+      "away_team": "Mercyhurst Lakers",
+      "tipoff_utc": "2026-12-12T22:00:00+00:00",
+      "provider_tipoff_utc": "2026-12-12T22:00:00+00:00",
+      "schedule_home_team": "Syracuse Orange",
+      "schedule_away_team": "Mercyhurst Lakers",
+      "identity_verified": true,
+      "phase": "opening",
+      "generated_at_utc": "2026-12-12T18:35:36.600931+00:00",
+      "status": "NO_REQUESTED_BOOK_PROPS_RETURNED",
+      "props": [],
+      "quota": {
+        "charged": 0,
+        "remaining_before": 19887,
+        "remaining_after": 19887
+      },
+      "coverage": {
+        "quotes": 0,
+        "unique_players": 0,
+        "quotes_by_bookmaker": {},
+        "quotes_by_market": {},
+        "requested_books_with_no_returned_quotes": [
+          "betonlineag",
+          "draftkings",
+          "fanatics",
+          "fanduel",
+          "williamhill_us"
+        ]
+      }
+    },
+    {
+      "event_id": "e2ed5d31b9bcf343b6b51523e7d74e3c",
+      "schedule_game_id": "espn_event_401916321",
+      "home_team": "Notre Dame Fighting Irish",
+      "away_team": "Ohio State Buckeyes",
+      "tipoff_utc": "2026-12-12T19:30:00+00:00",
+      "provider_tipoff_utc": "2026-12-12T19:30:00+00:00",
+      "schedule_home_team": "Notre Dame Fighting Irish",
+      "schedule_away_team": "Ohio State Buckeyes",
+      "identity_verified": true,
+      "phase": "close",
+      "generated_at_utc": "2026-12-12T18:35:39.881994+00:00",
+      "status": "ODDS_RETRIEVED",
+      "props": [
+        {
+          "bookmaker": "fanduel",
+          "market": "player_assists",
+          "player": "Braeden Smith",
+          "side": "Over",
+          "line": 4.5,
+          "odds": 104,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_assists",
+          "player": "Braeden Smith",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -135,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Amare Bynum",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -113,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Amare Bynum",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -113,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Braeden Smith",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -111,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Braeden Smith",
+          "side": "Under",
+          "line": 11.5,
+          "odds": -115,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "John Mobley Jr.",
+          "side": "Over",
+          "line": 19.5,
+          "odds": -113,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "John Mobley Jr.",
+          "side": "Under",
+          "line": 19.5,
+          "odds": -113,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Justin Pippen",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -128,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Justin Pippen",
+          "side": "Under",
+          "line": 10.5,
+          "odds": 100,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Brady Koehler",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -128,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Brady Koehler",
+          "side": "Under",
+          "line": 13.5,
+          "odds": 100,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Braeden Shrewsberry",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -102,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Braeden Shrewsberry",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Logan Duncomb",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -113,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Logan Duncomb",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -115,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Logan Duncomb",
+          "side": "Over",
+          "line": 5.5,
+          "odds": 106,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Logan Duncomb",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -138,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Brady Koehler",
+          "side": "Over",
+          "line": 6.5,
+          "odds": 100,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Brady Koehler",
+          "side": "Under",
+          "line": 6.5,
+          "odds": -130,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Amare Bynum",
+          "side": "Over",
+          "line": 5.5,
+          "odds": -140,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Amare Bynum",
+          "side": "Under",
+          "line": 5.5,
+          "odds": 108,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Brady Koehler",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -139,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Brady Koehler",
+          "side": "Under",
+          "line": 1.5,
+          "odds": 107,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Braeden Smith",
+          "side": "Over",
+          "line": 4.5,
+          "odds": 102,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Braeden Smith",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -132,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Braeden Shrewsberry",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -101,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Braeden Shrewsberry",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -128,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "John Mobley Jr.",
+          "side": "Over",
+          "line": 19.5,
+          "odds": -110,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "John Mobley Jr.",
+          "side": "Under",
+          "line": 19.5,
+          "odds": -118,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Justin Pippen",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -122,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Justin Pippen",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -106,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Braeden Smith",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -110,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Braeden Smith",
+          "side": "Under",
+          "line": 11.5,
+          "odds": -118,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Brady Koehler",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Brady Koehler",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -103,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Amare Bynum",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -112,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Amare Bynum",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -115,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Logan Duncomb",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Logan Duncomb",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Andrija Jelavic",
+          "side": "Over",
+          "line": 9.5,
+          "odds": -149,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Andrija Jelavic",
+          "side": "Under",
+          "line": 9.5,
+          "odds": 115,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Brady Koehler",
+          "side": "Over",
+          "line": 6.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Brady Koehler",
+          "side": "Under",
+          "line": 6.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Amare Bynum",
+          "side": "Over",
+          "line": 5.5,
+          "odds": -128,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Amare Bynum",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -101,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "John Mobley Jr.",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -127,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "John Mobley Jr.",
+          "side": "Under",
+          "line": 2.5,
+          "odds": -102,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Logan Duncomb",
+          "side": "Over",
+          "line": 5.5,
+          "odds": 104,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Logan Duncomb",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -135,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Braeden Smith",
+          "side": "Over",
+          "line": 3.5,
+          "odds": 118,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Braeden Smith",
+          "side": "Under",
+          "line": 3.5,
+          "odds": -154,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Ethan Roberts",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -149,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Ethan Roberts",
+          "side": "Under",
+          "line": 2.5,
+          "odds": 115,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Andrija Jelavic",
+          "side": "Over",
+          "line": 6.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Andrija Jelavic",
+          "side": "Under",
+          "line": 6.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Amare Bynum",
+          "side": "Over",
+          "line": 0.5,
+          "odds": -208,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Amare Bynum",
+          "side": "Under",
+          "line": 0.5,
+          "odds": 157,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "John Mobley Jr.",
+          "side": "Over",
+          "line": 3.5,
+          "odds": -135,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "John Mobley Jr.",
+          "side": "Under",
+          "line": 3.5,
+          "odds": 104,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Brady Koehler",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Brady Koehler",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Ethan Roberts",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 110,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Ethan Roberts",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -143,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Andrija Jelavic",
+          "side": "Over",
+          "line": 0.5,
+          "odds": 106,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Andrija Jelavic",
+          "side": "Under",
+          "line": 0.5,
+          "odds": -137,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Justin Pippen",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -141,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Justin Pippen",
+          "side": "Under",
+          "line": 1.5,
+          "odds": 108,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_assists",
+          "player": "John Mobley Jr.",
+          "side": "Over",
+          "line": 5.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_assists",
+          "player": "Brady Koehler",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -148,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_assists",
+          "player": "Braeden Smith",
+          "side": "Over",
+          "line": 4.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_assists",
+          "player": "Braeden Smith",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -124,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "John Mobley Jr.",
+          "side": "Over",
+          "line": 19.5,
+          "odds": -118,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "John Mobley Jr.",
+          "side": "Under",
+          "line": 19.5,
+          "odds": -113,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Brady Koehler",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -103,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Brady Koehler",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -130,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Amare Bynum",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -113,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Amare Bynum",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -115,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Braeden Shrewsberry",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -107,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Braeden Shrewsberry",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Andrija Jelavic",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -130,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Braeden Smith",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -113,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Braeden Smith",
+          "side": "Under",
+          "line": 11.5,
+          "odds": -118,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Justin Pippen",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Justin Pippen",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -106,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Logan Duncomb",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -105,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Logan Duncomb",
+          "side": "Under",
+          "line": 11.5,
+          "odds": -127,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Ethan Roberts",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -157,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Braeden Smith",
+          "side": "Over",
+          "line": 3.5,
+          "odds": 109,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "John Mobley Jr.",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -134,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Andrija Jelavic",
+          "side": "Over",
+          "line": 6.5,
+          "odds": -137,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Brady Koehler",
+          "side": "Over",
+          "line": 6.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Brady Koehler",
+          "side": "Under",
+          "line": 6.5,
+          "odds": -117,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Amare Bynum",
+          "side": "Over",
+          "line": 5.5,
+          "odds": -139,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Amare Bynum",
+          "side": "Under",
+          "line": 5.5,
+          "odds": 105,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Logan Duncomb",
+          "side": "Over",
+          "line": 5.5,
+          "odds": -103,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Logan Duncomb",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -130,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Amare Bynum",
+          "side": "Over",
+          "line": 0.5,
+          "odds": -209,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Ethan Roberts",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -103,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Justin Pippen",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -170,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "John Mobley Jr.",
+          "side": "Over",
+          "line": 3.5,
+          "odds": -148,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Andrija Jelavic",
+          "side": "Over",
+          "line": 0.5,
+          "odds": 100,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Brady Koehler",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -118,
+          "last_update": "2026-12-12T18:34:55Z"
+        }
+      ],
+      "quota": {
+        "charged": 4,
+        "remaining_before": 19887,
+        "remaining_after": 19883
+      },
+      "coverage": {
+        "quotes": 103,
+        "unique_players": 9,
+        "quotes_by_bookmaker": {
+          "betonlineag": 46,
+          "fanduel": 22,
+          "williamhill_us": 35
+        },
+        "quotes_by_market": {
+          "player_assists": 10,
+          "player_points": 45,
+          "player_rebounds": 30,
+          "player_threes": 18
+        },
+        "requested_books_with_no_returned_quotes": [
+          "draftkings",
+          "fanatics"
+        ]
+      }
+    },
+    {
+      "event_id": "886882c65e4c3ecf9202d42b90e11095",
+      "schedule_game_id": "espn_event_401909701",
+      "home_team": "Texas A&M Aggies",
+      "away_team": "Florida St Seminoles",
+      "tipoff_utc": "2026-12-12T20:00:00+00:00",
+      "provider_tipoff_utc": "2026-12-12T20:00:00+00:00",
+      "schedule_home_team": "Texas A&M Aggies",
+      "schedule_away_team": "Florida State Seminoles",
+      "identity_verified": true,
+      "phase": "refresh",
+      "generated_at_utc": "2026-12-12T18:35:43.034848+00:00",
+      "status": "ODDS_RETRIEVED",
+      "props": [
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Kam Taylor",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -112,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Kam Taylor",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -115,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Sebastian Rancik",
+          "side": "Over",
+          "line": 19.5,
+          "odds": -112,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Sebastian Rancik",
+          "side": "Under",
+          "line": 19.5,
+          "odds": -115,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Jordan Pope",
+          "side": "Over",
+          "line": 9.5,
+          "odds": -200,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Jordan Pope",
+          "side": "Under",
+          "line": 9.5,
+          "odds": 151,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Mackenzie Mgbako",
+          "side": "Over",
+          "line": 14.5,
+          "odds": 102,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Mackenzie Mgbako",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -132,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Sebastian Rancik",
+          "side": "Over",
+          "line": 6.5,
+          "odds": -106,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Sebastian Rancik",
+          "side": "Under",
+          "line": 6.5,
+          "odds": -122,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Mackenzie Mgbako",
+          "side": "Over",
+          "line": 5.5,
+          "odds": -103,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Mackenzie Mgbako",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Sebastian Rancik",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -141,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Sebastian Rancik",
+          "side": "Under",
+          "line": 1.5,
+          "odds": 108,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Mackenzie Mgbako",
+          "side": "Over",
+          "line": 2.5,
+          "odds": 158,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Mackenzie Mgbako",
+          "side": "Under",
+          "line": 2.5,
+          "odds": -208,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Jordan Pope",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -141,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Jordan Pope",
+          "side": "Under",
+          "line": 1.5,
+          "odds": 108,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Sebastian Rancik",
+          "side": "Over",
+          "line": 19.5,
+          "odds": -128,
+          "last_update": "2026-12-12T18:34:57Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Sebastian Rancik",
+          "side": "Under",
+          "line": 19.5,
+          "odds": -102,
+          "last_update": "2026-12-12T18:34:57Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Jordan Pope",
+          "side": "Over",
+          "line": 12.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:57Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Jordan Pope",
+          "side": "Under",
+          "line": 12.5,
+          "odds": -104,
+          "last_update": "2026-12-12T18:34:57Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Mackenzie Mgbako",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:57Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Mackenzie Mgbako",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:57Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "PJ Haggerty",
+          "side": "Over",
+          "line": 21.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:57Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "PJ Haggerty",
+          "side": "Under",
+          "line": 21.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:57Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Sebastian Rancik",
+          "side": "Over",
+          "line": 6.5,
+          "odds": 100,
+          "last_update": "2026-12-12T18:34:57Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Sebastian Rancik",
+          "side": "Under",
+          "line": 6.5,
+          "odds": -130,
+          "last_update": "2026-12-12T18:34:57Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Mackenzie Mgbako",
+          "side": "Over",
+          "line": 5.5,
+          "odds": -105,
+          "last_update": "2026-12-12T18:34:57Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Mackenzie Mgbako",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:57Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Kam Taylor",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Kam Taylor",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -112,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Jordan Pope",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -124,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Mackenzie Mgbako",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -104,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Mackenzie Mgbako",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -129,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "PJ Haggerty",
+          "side": "Over",
+          "line": 20.5,
+          "odds": -122,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "PJ Haggerty",
+          "side": "Under",
+          "line": 20.5,
+          "odds": -109,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Sebastian Rancik",
+          "side": "Over",
+          "line": 19.5,
+          "odds": -124,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Sebastian Rancik",
+          "side": "Under",
+          "line": 19.5,
+          "odds": -107,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Sebastian Rancik",
+          "side": "Over",
+          "line": 6.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Sebastian Rancik",
+          "side": "Under",
+          "line": 6.5,
+          "odds": -117,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "PJ Haggerty",
+          "side": "Over",
+          "line": 4.5,
+          "odds": 102,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Mackenzie Mgbako",
+          "side": "Over",
+          "line": 5.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Mackenzie Mgbako",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -112,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Jordan Pope",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -150,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "PJ Haggerty",
+          "side": "Over",
+          "line": 0.5,
+          "odds": -154,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Sebastian Rancik",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -150,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Mackenzie Mgbako",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -182,
+          "last_update": "2026-12-12T18:34:51Z"
+        }
+      ],
+      "quota": {
+        "charged": 3,
+        "remaining_before": 19883,
+        "remaining_after": 19880
+      },
+      "coverage": {
+        "quotes": 48,
+        "unique_players": 5,
+        "quotes_by_bookmaker": {
+          "betonlineag": 18,
+          "fanduel": 12,
+          "williamhill_us": 18
+        },
+        "quotes_by_market": {
+          "player_points": 25,
+          "player_rebounds": 13,
+          "player_threes": 10
+        },
+        "requested_books_with_no_returned_quotes": [
+          "draftkings",
+          "fanatics"
+        ]
+      }
+    },
+    {
+      "event_id": "704d4751e89e84f54e32b0b6f22eb0c0",
+      "schedule_game_id": "espn_event_401918952",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Louisville Cardinals",
+      "tipoff_utc": "2026-12-12T21:00:00+00:00",
+      "provider_tipoff_utc": "2026-12-12T21:00:00+00:00",
+      "schedule_home_team": "Kentucky Wildcats",
+      "schedule_away_team": "Louisville Cardinals",
+      "identity_verified": true,
+      "phase": "refresh",
+      "generated_at_utc": "2026-12-12T18:35:46.173652+00:00",
+      "status": "ODDS_RETRIEVED",
+      "props": [
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Jackson Shelstad",
+          "side": "Over",
+          "line": 12.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Jackson Shelstad",
+          "side": "Under",
+          "line": 12.5,
+          "odds": -104,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Adrian Wooley",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -104,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Adrian Wooley",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Karter Knox",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -104,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Karter Knox",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Zoom Diallo",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -104,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Zoom Diallo",
+          "side": "Under",
+          "line": 11.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Milan Momcilovic",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Milan Momcilovic",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -104,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Flory Bidunga",
+          "side": "Over",
+          "line": 12.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Flory Bidunga",
+          "side": "Under",
+          "line": 12.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Malachi Moreno",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Malachi Moreno",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Malachi Moreno",
+          "side": "Over",
+          "line": 8.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Malachi Moreno",
+          "side": "Under",
+          "line": 8.5,
+          "odds": -110,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Flory Bidunga",
+          "side": "Over",
+          "line": 7.5,
+          "odds": -130,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Flory Bidunga",
+          "side": "Under",
+          "line": 7.5,
+          "odds": 100,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_assists",
+          "player": "Flory Bidunga",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -117,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_assists",
+          "player": "Karter Knox",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -103,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_assists",
+          "player": "Adrian Wooley",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_assists",
+          "player": "Jackson Shelstad",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -159,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Milan Momcilovic",
+          "side": "Over",
+          "line": 15.5,
+          "odds": -103,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Milan Momcilovic",
+          "side": "Under",
+          "line": 15.5,
+          "odds": -130,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Karter Knox",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -112,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Karter Knox",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Zoom Diallo",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -113,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Zoom Diallo",
+          "side": "Under",
+          "line": 11.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Adrian Wooley",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -104,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Adrian Wooley",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -129,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Flory Bidunga",
+          "side": "Over",
+          "line": 12.5,
+          "odds": -124,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Flory Bidunga",
+          "side": "Under",
+          "line": 12.5,
+          "odds": -107,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Jackson Shelstad",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Adrian Wooley",
+          "side": "Over",
+          "line": 4.5,
+          "odds": 116,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Jackson Shelstad",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -159,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Flory Bidunga",
+          "side": "Over",
+          "line": 7.5,
+          "odds": -136,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Flory Bidunga",
+          "side": "Under",
+          "line": 7.5,
+          "odds": 102,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Karter Knox",
+          "side": "Over",
+          "line": 5.5,
+          "odds": -102,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Malachi Moreno",
+          "side": "Over",
+          "line": 8.5,
+          "odds": -127,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Malachi Moreno",
+          "side": "Under",
+          "line": 8.5,
+          "odds": -106,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Milan Momcilovic",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -162,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Karter Knox",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -104,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Adrian Wooley",
+          "side": "Over",
+          "line": 2.5,
+          "odds": 141,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Jackson Shelstad",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -130,
+          "last_update": "2026-12-12T18:34:52Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Adrian Wooley",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Adrian Wooley",
+          "side": "Under",
+          "line": 2.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Flory Bidunga",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Flory Bidunga",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Jackson Shelstad",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -149,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Jackson Shelstad",
+          "side": "Under",
+          "line": 2.5,
+          "odds": 115,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Karter Knox",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 107,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Karter Knox",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -139,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Jackson Shelstad",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -116,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Jackson Shelstad",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -111,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Malachi Moreno",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -102,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Malachi Moreno",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -127,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Karter Knox",
+          "side": "Over",
+          "line": 14.5,
+          "odds": 100,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Karter Knox",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -130,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Flory Bidunga",
+          "side": "Over",
+          "line": 12.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Flory Bidunga",
+          "side": "Under",
+          "line": 12.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Milan Momcilovic",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -115,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Milan Momcilovic",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -112,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Zoom Diallo",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -109,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Zoom Diallo",
+          "side": "Under",
+          "line": 11.5,
+          "odds": -119,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Adrian Wooley",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -103,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Adrian Wooley",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Malachi Moreno",
+          "side": "Over",
+          "line": 8.5,
+          "odds": -118,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Malachi Moreno",
+          "side": "Under",
+          "line": 8.5,
+          "odds": -110,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Jackson Shelstad",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -169,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Jackson Shelstad",
+          "side": "Under",
+          "line": 2.5,
+          "odds": 129,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Karter Knox",
+          "side": "Over",
+          "line": 5.5,
+          "odds": 115,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Karter Knox",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -149,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Flory Bidunga",
+          "side": "Over",
+          "line": 7.5,
+          "odds": -135,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Flory Bidunga",
+          "side": "Under",
+          "line": 7.5,
+          "odds": 105,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Adrian Wooley",
+          "side": "Over",
+          "line": 4.5,
+          "odds": 136,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Adrian Wooley",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -179,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Adrian Wooley",
+          "side": "Over",
+          "line": 2.5,
+          "odds": 146,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Adrian Wooley",
+          "side": "Under",
+          "line": 2.5,
+          "odds": -192,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Karter Knox",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 106,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Karter Knox",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -137,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Jackson Shelstad",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -115,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Jackson Shelstad",
+          "side": "Under",
+          "line": 2.5,
+          "odds": -112,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Milan Momcilovic",
+          "side": "Over",
+          "line": 3.5,
+          "odds": 136,
+          "last_update": "2026-12-12T18:35:10Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Milan Momcilovic",
+          "side": "Under",
+          "line": 3.5,
+          "odds": -179,
+          "last_update": "2026-12-12T18:35:10Z"
+        }
+      ],
+      "quota": {
+        "charged": 4,
+        "remaining_before": 19880,
+        "remaining_after": 19876
+      },
+      "coverage": {
+        "quotes": 84,
+        "unique_players": 7,
+        "quotes_by_bookmaker": {
+          "betonlineag": 40,
+          "fanduel": 18,
+          "williamhill_us": 26
+        },
+        "quotes_by_market": {
+          "player_assists": 12,
+          "player_points": 39,
+          "player_rebounds": 21,
+          "player_threes": 12
+        },
+        "requested_books_with_no_returned_quotes": [
+          "draftkings",
+          "fanatics"
+        ]
+      }
+    },
+    {
+      "event_id": "fa48694bf980f1088573a4cd5120d8f9",
+      "schedule_game_id": "espn_event_401918079",
+      "home_team": "TCU Horned Frogs",
+      "away_team": "Clemson Tigers",
+      "tipoff_utc": "2026-12-12T21:30:00+00:00",
+      "provider_tipoff_utc": "2026-12-12T21:30:00+00:00",
+      "schedule_home_team": "TCU Horned Frogs",
+      "schedule_away_team": "Clemson Tigers",
+      "identity_verified": true,
+      "phase": "refresh",
+      "generated_at_utc": "2026-12-12T18:35:49.448705+00:00",
+      "status": "ODDS_RETRIEVED",
+      "props": [
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Brock Harding",
+          "side": "Over",
+          "line": 7.5,
+          "odds": -103,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Brock Harding",
+          "side": "Under",
+          "line": 7.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Micah Robinson",
+          "side": "Over",
+          "line": 2.5,
+          "odds": 118,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Micah Robinson",
+          "side": "Under",
+          "line": 2.5,
+          "odds": -154,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Cole Certa",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -101,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Cole Certa",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -128,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Xavier Edmonds",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Xavier Edmonds",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Dylan Faulkner",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -149,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Dylan Faulkner",
+          "side": "Under",
+          "line": 1.5,
+          "odds": 115,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Tanner Toolson",
+          "side": "Over",
+          "line": 8.5,
+          "odds": -103,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Tanner Toolson",
+          "side": "Under",
+          "line": 8.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Micah Robinson",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -118,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Micah Robinson",
+          "side": "Under",
+          "line": 11.5,
+          "odds": -110,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Dylan Faulkner",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -103,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Dylan Faulkner",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Brock Harding",
+          "side": "Over",
+          "line": 9.5,
+          "odds": -105,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Brock Harding",
+          "side": "Under",
+          "line": 9.5,
+          "odds": -123,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Xavier Edmonds",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -154,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Xavier Edmonds",
+          "side": "Under",
+          "line": 14.5,
+          "odds": 118,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Robbie Avila",
+          "side": "Over",
+          "line": 9.5,
+          "odds": -145,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Robbie Avila",
+          "side": "Under",
+          "line": 9.5,
+          "odds": 111,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Ace Buckner",
+          "side": "Over",
+          "line": 14.5,
+          "odds": -115,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Ace Buckner",
+          "side": "Under",
+          "line": 14.5,
+          "odds": -112,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Cole Certa",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Cole Certa",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Tanner Toolson",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -182,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Tanner Toolson",
+          "side": "Under",
+          "line": 2.5,
+          "odds": 138,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Micah Robinson",
+          "side": "Over",
+          "line": 4.5,
+          "odds": -116,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Micah Robinson",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -111,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Brock Harding",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -139,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Brock Harding",
+          "side": "Under",
+          "line": 2.5,
+          "odds": 107,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Dylan Faulkner",
+          "side": "Over",
+          "line": 6.5,
+          "odds": 106,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Dylan Faulkner",
+          "side": "Under",
+          "line": 6.5,
+          "odds": -137,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Xavier Edmonds",
+          "side": "Over",
+          "line": 7.5,
+          "odds": -110,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Xavier Edmonds",
+          "side": "Under",
+          "line": 7.5,
+          "odds": -118,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Robbie Avila",
+          "side": "Over",
+          "line": 4.5,
+          "odds": 120,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Robbie Avila",
+          "side": "Under",
+          "line": 4.5,
+          "odds": -156,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Ace Buckner",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -222,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Ace Buckner",
+          "side": "Under",
+          "line": 2.5,
+          "odds": 166,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Micah Robinson",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 128,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Micah Robinson",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -167,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Tanner Toolson",
+          "side": "Over",
+          "line": 0.5,
+          "odds": -208,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Tanner Toolson",
+          "side": "Under",
+          "line": 0.5,
+          "odds": 157,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Ace Buckner",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Ace Buckner",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Brock Harding",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 122,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Brock Harding",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -159,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Cole Certa",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -152,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Cole Certa",
+          "side": "Under",
+          "line": 1.5,
+          "odds": 116,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Robbie Avila",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 120,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Robbie Avila",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -156,
+          "last_update": "2026-12-12T18:34:58Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_assists",
+          "player": "Cole Certa",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -112,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_assists",
+          "player": "Brock Harding",
+          "side": "Over",
+          "line": 7.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_assists",
+          "player": "Micah Robinson",
+          "side": "Over",
+          "line": 2.5,
+          "odds": 113,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Tanner Toolson",
+          "side": "Over",
+          "line": 8.5,
+          "odds": -112,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Xavier Edmonds",
+          "side": "Over",
+          "line": 15.5,
+          "odds": -124,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Brock Harding",
+          "side": "Over",
+          "line": 9.5,
+          "odds": -132,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Micah Robinson",
+          "side": "Over",
+          "line": 12.5,
+          "odds": -103,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Ace Buckner",
+          "side": "Over",
+          "line": 15.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Xavier Edmonds",
+          "side": "Over",
+          "line": 7.5,
+          "odds": -121,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Brock Harding",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -134,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Robbie Avila",
+          "side": "Over",
+          "line": 3.5,
+          "odds": -148,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Tanner Toolson",
+          "side": "Over",
+          "line": 3.5,
+          "odds": 124,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Ace Buckner",
+          "side": "Over",
+          "line": 3.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Micah Robinson",
+          "side": "Over",
+          "line": 4.5,
+          "odds": -129,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Ace Buckner",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Tanner Toolson",
+          "side": "Over",
+          "line": 0.5,
+          "odds": -218,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Cole Certa",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -157,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Robbie Avila",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 126,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Micah Robinson",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 110,
+          "last_update": "2026-12-12T18:34:51Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Brock Harding",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 110,
+          "last_update": "2026-12-12T18:34:51Z"
+        }
+      ],
+      "quota": {
+        "charged": 4,
+        "remaining_before": 19876,
+        "remaining_after": 19872
+      },
+      "coverage": {
+        "quotes": 72,
+        "unique_players": 8,
+        "quotes_by_bookmaker": {
+          "betonlineag": 52,
+          "williamhill_us": 20
+        },
+        "quotes_by_market": {
+          "player_assists": 13,
+          "player_points": 21,
+          "player_rebounds": 20,
+          "player_threes": 18
+        },
+        "requested_books_with_no_returned_quotes": [
+          "draftkings",
+          "fanatics",
+          "fanduel"
+        ]
+      }
+    },
+    {
+      "event_id": "5003dfaaa4dec05db323d71ce53f2e69",
+      "schedule_game_id": "espn_event_401906872",
+      "home_team": "Texas Longhorns",
+      "away_team": "Miami Hurricanes",
+      "tipoff_utc": "2026-12-12T22:30:00+00:00",
+      "provider_tipoff_utc": "2026-12-12T22:30:00+00:00",
+      "schedule_home_team": "Texas Longhorns",
+      "schedule_away_team": "Miami Hurricanes",
+      "identity_verified": true,
+      "phase": "refresh",
+      "generated_at_utc": "2026-12-12T18:35:52.586360+00:00",
+      "status": "ODDS_RETRIEVED",
+      "props": [
+        {
+          "bookmaker": "fanduel",
+          "market": "player_assists",
+          "player": "Acaden Lewis",
+          "side": "Over",
+          "line": 5.5,
+          "odds": 105,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_assists",
+          "player": "Acaden Lewis",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -140,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Malik Reneau",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -104,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Malik Reneau",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Marcus Spears Jr.",
+          "side": "Over",
+          "line": 10.5,
+          "odds": 102,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Marcus Spears Jr.",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -132,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Dante Allen",
+          "side": "Over",
+          "line": 13.5,
+          "odds": 100,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Dante Allen",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -130,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Acaden Lewis",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -110,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Acaden Lewis",
+          "side": "Under",
+          "line": 11.5,
+          "odds": -118,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Isaiah Johnson",
+          "side": "Over",
+          "line": 16.5,
+          "odds": 100,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Isaiah Johnson",
+          "side": "Under",
+          "line": 16.5,
+          "odds": -130,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Shelton Henderson",
+          "side": "Over",
+          "line": 15.5,
+          "odds": 102,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Shelton Henderson",
+          "side": "Under",
+          "line": 15.5,
+          "odds": -132,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Matas Vokietaitis",
+          "side": "Over",
+          "line": 16.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "Matas Vokietaitis",
+          "side": "Under",
+          "line": 16.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "David Punch",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_points",
+          "player": "David Punch",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Shelton Henderson",
+          "side": "Over",
+          "line": 6.5,
+          "odds": -135,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Shelton Henderson",
+          "side": "Under",
+          "line": 6.5,
+          "odds": 100,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Malik Reneau",
+          "side": "Over",
+          "line": 5.5,
+          "odds": -115,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Malik Reneau",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -115,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Matas Vokietaitis",
+          "side": "Over",
+          "line": 9.5,
+          "odds": -135,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "market": "player_rebounds",
+          "player": "Matas Vokietaitis",
+          "side": "Under",
+          "line": 9.5,
+          "odds": 100,
+          "last_update": "2026-12-12T18:34:56Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_assists",
+          "player": "Acaden Lewis",
+          "side": "Over",
+          "line": 5.5,
+          "odds": 110,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_assists",
+          "player": "Acaden Lewis",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -155,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_assists",
+          "player": "Shelton Henderson",
+          "side": "Over",
+          "line": 3.5,
+          "odds": -118,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "David Punch",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "David Punch",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -113,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Shelton Henderson",
+          "side": "Over",
+          "line": 15.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Shelton Henderson",
+          "side": "Under",
+          "line": 15.5,
+          "odds": -124,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Acaden Lewis",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Acaden Lewis",
+          "side": "Under",
+          "line": 11.5,
+          "odds": -117,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Dante Allen",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -102,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Dante Allen",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -130,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_points",
+          "player": "Somto Cyril",
+          "side": "Over",
+          "line": 4.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Shelton Henderson",
+          "side": "Over",
+          "line": 6.5,
+          "odds": -135,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Shelton Henderson",
+          "side": "Under",
+          "line": 6.5,
+          "odds": 100,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Matas Vokietaitis",
+          "side": "Over",
+          "line": 9.5,
+          "odds": -130,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Matas Vokietaitis",
+          "side": "Under",
+          "line": 9.5,
+          "odds": -103,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Acaden Lewis",
+          "side": "Over",
+          "line": 3.5,
+          "odds": 108,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "David Punch",
+          "side": "Over",
+          "line": 6.5,
+          "odds": -103,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Malik Reneau",
+          "side": "Over",
+          "line": 5.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Malik Reneau",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_rebounds",
+          "player": "Dante Allen",
+          "side": "Over",
+          "line": 3.5,
+          "odds": 113,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "williamhill_us",
+          "market": "player_threes",
+          "player": "Dante Allen",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 140,
+          "last_update": "2026-12-12T18:34:55Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Acaden Lewis",
+          "side": "Over",
+          "line": 5.5,
+          "odds": 100,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Acaden Lewis",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -130,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Isaiah Johnson",
+          "side": "Over",
+          "line": 3.5,
+          "odds": -149,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_assists",
+          "player": "Isaiah Johnson",
+          "side": "Under",
+          "line": 3.5,
+          "odds": 115,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Marcus Spears Jr.",
+          "side": "Over",
+          "line": 10.5,
+          "odds": 100,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Marcus Spears Jr.",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -130,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Matas Vokietaitis",
+          "side": "Over",
+          "line": 16.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Matas Vokietaitis",
+          "side": "Under",
+          "line": 16.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "David Punch",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -111,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "David Punch",
+          "side": "Under",
+          "line": 10.5,
+          "odds": -116,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Malik Reneau",
+          "side": "Over",
+          "line": 13.5,
+          "odds": -120,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Malik Reneau",
+          "side": "Under",
+          "line": 13.5,
+          "odds": -108,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Shelton Henderson",
+          "side": "Over",
+          "line": 15.5,
+          "odds": -102,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Shelton Henderson",
+          "side": "Under",
+          "line": 15.5,
+          "odds": -127,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Isaiah Johnson",
+          "side": "Over",
+          "line": 16.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Isaiah Johnson",
+          "side": "Under",
+          "line": 16.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Acaden Lewis",
+          "side": "Over",
+          "line": 11.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_points",
+          "player": "Acaden Lewis",
+          "side": "Under",
+          "line": 11.5,
+          "odds": -114,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Malik Reneau",
+          "side": "Over",
+          "line": 5.5,
+          "odds": -112,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Malik Reneau",
+          "side": "Under",
+          "line": 5.5,
+          "odds": -115,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Shelton Henderson",
+          "side": "Over",
+          "line": 6.5,
+          "odds": -118,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Shelton Henderson",
+          "side": "Under",
+          "line": 6.5,
+          "odds": -110,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Matas Vokietaitis",
+          "side": "Over",
+          "line": 9.5,
+          "odds": -125,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_rebounds",
+          "player": "Matas Vokietaitis",
+          "side": "Under",
+          "line": 9.5,
+          "odds": -103,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Dante Allen",
+          "side": "Over",
+          "line": 1.5,
+          "odds": 139,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Dante Allen",
+          "side": "Under",
+          "line": 1.5,
+          "odds": -182,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Isaiah Johnson",
+          "side": "Over",
+          "line": 1.5,
+          "odds": -145,
+          "last_update": "2026-12-12T18:35:04Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "market": "player_threes",
+          "player": "Isaiah Johnson",
+          "side": "Under",
+          "line": 1.5,
+          "odds": 112,
+          "last_update": "2026-12-12T18:35:04Z"
+        }
+      ],
+      "quota": {
+        "charged": 4,
+        "remaining_before": 19872,
+        "remaining_after": 19868
+      },
+      "coverage": {
+        "quotes": 74,
+        "unique_players": 9,
+        "quotes_by_bookmaker": {
+          "betonlineag": 28,
+          "fanduel": 24,
+          "williamhill_us": 22
+        },
+        "quotes_by_market": {
+          "player_assists": 9,
+          "player_points": 39,
+          "player_rebounds": 21,
+          "player_threes": 5
+        },
+        "requested_books_with_no_returned_quotes": [
+          "draftkings",
+          "fanatics"
+        ]
+      }
     }
   ]
 }
