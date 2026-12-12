@@ -1,8 +1,8 @@
 {
   "date_eastern": "2026-12-12",
-  "generated_at_utc": "2026-12-12T15:43:47.495718+00:00",
+  "generated_at_utc": "2026-12-12T16:01:51.254979+00:00",
   "status": "OK",
-  "latest_capture_utc": "2026-12-12T15:43:21.877000+00:00",
+  "latest_capture_utc": "2026-12-12T16:01:48.086000+00:00",
   "games": 11,
   "games_with_priced_quotes": 6,
   "player_projections": 158,
@@ -54,7 +54,7 @@
       "quotes_priced": 149,
       "positive_selections": 58,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 15.13
+      "mean_expected_roi_percent": 15.12
     },
     "v9-intelligent-rotation": {
       "player_projections": 158,
@@ -68,7 +68,7 @@
       "quotes_priced": 199,
       "positive_selections": 60,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 17.35
+      "mean_expected_roi_percent": 17.34
     },
     "v11-combined": {
       "player_projections": 142,
