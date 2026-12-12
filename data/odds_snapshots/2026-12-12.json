@@ -1,0 +1,34 @@
+{
+  "mode": "READ_ONLY",
+  "generated_at_utc": "2026-12-12T13:05:15.724357+00:00",
+  "bookmakers": [
+    "draftkings",
+    "fanduel",
+    "williamhill_us",
+    "fanatics",
+    "betonlineag"
+  ],
+  "markets": [
+    "player_points",
+    "player_rebounds",
+    "player_assists",
+    "player_threes"
+  ],
+  "paid_requests_enabled": true,
+  "events": [],
+  "warnings": [
+    "Monthly credit reserve reached; no paid calls."
+  ],
+  "quota": {
+    "estimated_max_credits": 400,
+    "requests_sent": 0,
+    "credits_spent_reported": 0,
+    "credits_spent_conservative": 0,
+    "remaining": 49
+  },
+  "snapshot_date_eastern": "2026-12-12",
+  "daily_credit_cap": null,
+  "morning_credit_cap": null,
+  "monthly_reserve_credits": 50,
+  "note": "Initial immutable pregame snapshot; later intraday observations are archived separately."
+}
