@@ -1,96 +1,96 @@
 {
   "date_eastern": "2026-12-12",
-  "generated_at_utc": "2026-12-12T16:30:57.587369+00:00",
+  "generated_at_utc": "2026-12-12T17:06:06.257143+00:00",
   "status": "OK",
-  "latest_capture_utc": "2026-12-12T16:30:29.295000+00:00",
+  "latest_capture_utc": "2026-12-12T17:05:40.072000+00:00",
   "games": 11,
   "games_with_priced_quotes": 8,
   "player_projections": 158,
-  "quotes_priced": 245,
-  "positive_selections": 94,
-  "mean_expected_roi_percent": 15.95,
+  "quotes_priced": 256,
+  "positive_selections": 95,
+  "mean_expected_roi_percent": 15.9,
   "by_tier": {
     "0\u20135%": {
       "selections": 20,
-      "mean_expected_roi_percent": 2.11
+      "mean_expected_roi_percent": 2.24
     },
     "10\u201320%": {
-      "selections": 26,
-      "mean_expected_roi_percent": 12.76
+      "selections": 27,
+      "mean_expected_roi_percent": 12.97
     },
     "20%+": {
       "selections": 31,
-      "mean_expected_roi_percent": 32.07
+      "mean_expected_roi_percent": 31.96
     },
     "5\u201310%": {
       "selections": 17,
-      "mean_expected_roi_percent": 7.72
+      "mean_expected_roi_percent": 7.33
     }
   },
   "by_model_version": {
     "current-season-hybrid-v4-200min": {
-      "selections": 94,
-      "mean_expected_roi_percent": 15.95
+      "selections": 95,
+      "mean_expected_roi_percent": 15.9
     }
   },
   "issues": [],
   "experimental_models": {
     "v5-rotation-participation": {
       "player_projections": 158,
-      "quotes_priced": 245,
-      "positive_selections": 91,
+      "quotes_priced": 256,
+      "positive_selections": 99,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 13.91
+      "mean_expected_roi_percent": 13.46
     },
     "v6-rotation-shot-volume": {
       "player_projections": 158,
-      "quotes_priced": 245,
-      "positive_selections": 81,
+      "quotes_priced": 256,
+      "positive_selections": 92,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 14.29
+      "mean_expected_roi_percent": 13.27
     },
     "v8-opponent-specific": {
       "player_projections": 142,
-      "quotes_priced": 193,
-      "positive_selections": 60,
+      "quotes_priced": 199,
+      "positive_selections": 66,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 15.37
+      "mean_expected_roi_percent": 14.71
     },
     "v9-intelligent-rotation": {
       "player_projections": 158,
-      "quotes_priced": 245,
-      "positive_selections": 81,
+      "quotes_priced": 256,
+      "positive_selections": 92,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 14.29
+      "mean_expected_roi_percent": 13.27
     },
     "v10-player-distributions": {
       "player_projections": 158,
-      "quotes_priced": 245,
-      "positive_selections": 81,
+      "quotes_priced": 256,
+      "positive_selections": 85,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 14.77
+      "mean_expected_roi_percent": 14.53
     },
     "v11-combined": {
       "player_projections": 142,
-      "quotes_priced": 193,
-      "positive_selections": 69,
+      "quotes_priced": 199,
+      "positive_selections": 71,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 13.73
+      "mean_expected_roi_percent": 13.67
     },
     "v12-active-minutes": {
       "player_projections": 142,
-      "quotes_priced": 193,
-      "positive_selections": 69,
+      "quotes_priced": 199,
+      "positive_selections": 71,
       "shot_fallbacks": 0,
-      "mean_expected_roi_percent": 12.63
+      "mean_expected_roi_percent": 12.55
     }
   },
   "method": "Latest valid archived pregame projection and latest odds-backed capture per game, same selection and validation as grading. Today is pending until the next-day grading run. Individual sportsbook quote sides are hypothetical opportunities, not placed bets.",
   "line_drop_research": {
     "method": "ET. First returned game/book props from successful raw snapshots (including empty observations); not verified sportsbook release. Unbounded drops may have existed earlier. Strict opening = first raw player/market capture across books with V12 pricing archived within 30 minutes of the raw observation; later positive edges are separate. One selection per player/game/market, flat 1u, DNP/missing results excluded. CLV uses exact matching first-positive entry and fresh same-book observation; price CLV is raw implied pp at unchanged line. Lifespan is time to first observed nonpositive reprice, not exact disappearance; unobserved/stale outcomes are not imputed.",
     "forward_start": "2026-12-02",
-    "raw_markets_seen": 1233,
-    "opening_markets_priced": 409,
+    "raw_markets_seen": 1238,
+    "opening_markets_priced": 410,
     "book_drops": {
       "betonlineag": {
         "drops": 58,
@@ -107,11 +107,11 @@
         "mean_window_minutes": 187.07
       },
       "williamhill_us": {
-        "drops": 7,
-        "bounded": 0,
+        "drops": 8,
+        "bounded": 1,
         "median_hour_et": 10.72,
-        "mean_minutes_before_tip": 204.91,
-        "mean_window_minutes": null
+        "mean_minutes_before_tip": 212.35,
+        "mean_window_minutes": 35.2
       }
     },
     "drop_hours": {
@@ -144,11 +144,11 @@
         "mean_window_minutes": 96.4
       },
       "12:00": {
-        "drops": 11,
-        "bounded": 11,
+        "drops": 12,
+        "bounded": 12,
         "median_hour_et": 12.08,
-        "mean_minutes_before_tip": 363.79,
-        "mean_window_minutes": 161.31
+        "mean_minutes_before_tip": 355.51,
+        "mean_window_minutes": 150.8
       },
       "13:00": {
         "drops": 18,
@@ -173,6 +173,17 @@
       }
     },
     "recent_drops": [
+      {
+        "date": "2026-12-12",
+        "game_id": "espn_event_401918079",
+        "game": "Clemson Tigers @ TCU Horned Frogs",
+        "book": "williamhill_us",
+        "first_utc": "2026-12-12T17:05:35.973096+00:00",
+        "hour": "12:00",
+        "previous_empty_for_book_utc": "2026-12-12T16:30:24.988092+00:00",
+        "window_minutes": 35.2,
+        "minutes_before_tip": 264.4
+      },
       {
         "date": "2026-12-12",
         "game_id": "espn_event_401909520",
