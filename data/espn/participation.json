@@ -2615,6 +2615,57 @@
       "team": "NC State Wolfpack"
     }
   ],
+  "espn_401918963": [
+    {
+      "athlete_id": "5462493",
+      "date": "2026-12-11",
+      "player": "Cael LaFrentz",
+      "status": "did_not_play",
+      "team": "UNC Greensboro Spartans"
+    },
+    {
+      "athlete_id": "5314571",
+      "date": "2026-12-11",
+      "player": "Chane Bynum",
+      "status": "did_not_play",
+      "team": "UNC Greensboro Spartans"
+    },
+    {
+      "athlete_id": "5462491",
+      "date": "2026-12-11",
+      "player": "Brock Mishak",
+      "status": "did_not_play",
+      "team": "UNC Greensboro Spartans"
+    },
+    {
+      "athlete_id": "5311850",
+      "date": "2026-12-11",
+      "player": "RJ Greer",
+      "status": "did_not_play",
+      "team": "UNC Greensboro Spartans"
+    },
+    {
+      "athlete_id": "5107567",
+      "date": "2026-12-11",
+      "player": "Kyle Evans",
+      "status": "did_not_play",
+      "team": "NC State Wolfpack"
+    },
+    {
+      "athlete_id": "5103832",
+      "date": "2026-12-11",
+      "player": "Comeh Emuobor",
+      "status": "did_not_play",
+      "team": "NC State Wolfpack"
+    },
+    {
+      "athlete_id": "5312352",
+      "date": "2026-12-11",
+      "player": "Jacari Brim",
+      "status": "did_not_play",
+      "team": "NC State Wolfpack"
+    }
+  ],
   "espn_401918973": [
     {
       "athlete_id": "5462743",
