@@ -1,39 +1,39 @@
 {
-  "generated_at_utc": "2026-12-11T09:49:01.144382+00:00",
-  "date_eastern": "2026-12-11",
-  "status": "warn",
-  "failures": 0,
+  "generated_at_utc": "2026-12-12T10:13:34.693300+00:00",
+  "date_eastern": "2026-12-12",
+  "status": "fail",
+  "failures": 1,
   "warnings": 2,
   "checks": [
     {
       "code": "espn",
       "level": "pass",
-      "detail": "ESPN collector OK 0.6h ago; 12155 player rows."
+      "detail": "ESPN collector OK 0.7h ago; 12176 player rows."
     },
     {
       "code": "supplemental_team_stats",
       "level": "warn",
-      "detail": "Team Stats tab data age=25.9 days; CBBD quota status=CBBD_MONTHLY_QUOTA_EXHAUSTED. Existing saved data retained."
+      "detail": "Team Stats tab data age=26.9 days; CBBD quota status=CBBD_MONTHLY_QUOTA_EXHAUSTED. Existing saved data retained."
     },
     {
       "code": "archives",
       "level": "pass",
-      "detail": "18 pregame archive dates checked; no post-tipoff timestamps or revisions detected."
+      "detail": "19 pregame archive dates checked; no post-tipoff timestamps or revisions detected."
     },
     {
       "code": "grading",
       "level": "pass",
-      "detail": "778 players graded; 0 unresolved identity/coverage issues; 273 participation exclusions (not imputed as zero)."
+      "detail": "789 players graded; 0 unresolved identity/coverage issues; 275 participation exclusions (not imputed as zero)."
     },
     {
       "code": "projections",
       "level": "pass",
-      "detail": "1 scheduled games; 13 player projections."
+      "detail": "11 scheduled games; 158 player projections."
     },
     {
       "code": "consensus_models",
-      "level": "pass",
-      "detail": "All published player projections include V11 and V12 (or no projected players)."
+      "level": "fail",
+      "detail": "16 players lack V11 or V12 projections; consensus is unavailable for them. Check private CBBD team and substitution freshness."
     },
     {
       "code": "roi",
@@ -48,37 +48,37 @@
     {
       "code": "api_credits",
       "level": "pass",
-      "detail": "16 stored snapshots checked for declared historical caps and 50-credit reserve; no paid calls made by health check."
+      "detail": "17 stored snapshots checked for declared historical caps and 50-credit reserve; no paid calls made by health check."
     },
     {
       "code": "workflow_espn",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48751942252"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48957975511"
     },
     {
       "code": "workflow_grading",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48752017796"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48958027829"
     },
     {
       "code": "workflow_projections",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48751889604"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48957941759"
     },
     {
       "code": "workflow_odds",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48751942365"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48957975490"
     },
     {
       "code": "workflow_pages",
       "level": "pass",
       "detail": "Last completed run succeeded.",
-      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48752311972"
+      "url": "https://github.com/mattlocklear4/acc-player-prop-board./actions/runs/48958211462"
     }
   ],
   "note": "Read-only diagnostic; workflow success alone does not prove ongoing unattended reliability."
