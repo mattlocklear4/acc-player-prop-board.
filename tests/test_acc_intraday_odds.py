@@ -45,6 +45,31 @@ class IntradayTests(unittest.TestCase):
         self.assertEqual(candidates(base,board,api+[dict(c[1],id='ambiguous')],[],now,'2'),[])
         self.assertEqual(candidates(base,board,[dict(c[1],commence_time=b[1]['commence_time'])],[],now,'2'),[])
 
+    def test_bounded_tip_tolerance_and_earliest_cutoff(self):
+        now=dt.datetime(2026,12,12,16,0,tzinfo=dt.timezone.utc)
+        tip=now+dt.timedelta(hours=1)
+        game={'game_id':'unc','home_team':'Georgetown Hoyas','away_team':'North Carolina Tar Heels','tipoff_utc':tip.isoformat(),'teams':[{'players':[{}]}]}
+        event={'id':'unc-api','home_team':'North Carolina Tar Heels','away_team':'Georgetown Hoyas','commence_time':(tip-dt.timedelta(minutes=15)).isoformat()}
+        board={'games':[game]}
+        logs=[]
+        due=candidates({},board,[event],[],now,diagnostics=logs)
+        self.assertEqual(len(due),1)
+        self.assertEqual(due[0]['tip'],tip)
+        self.assertEqual(due[0]['cutoff'],tip-dt.timedelta(minutes=15))
+        self.assertEqual(logs[0]['reason'],'SELECTABLE')
+        self.assertEqual(candidates({},board,[event,dict(event,id='duplicate')],[],now),[])
+        logs=[]
+        self.assertEqual(candidates({},board,[dict(event,commence_time=(tip+dt.timedelta(minutes=31)).isoformat())],[],now,diagnostics=logs),[])
+        self.assertEqual(logs[0]['reason'],'PROVIDER_TIME_MISMATCH')
+        self.assertEqual(candidates({},board,[event],[],tip-dt.timedelta(minutes=20)),[])
+        self.assertEqual(candidates({},board,[event],[],tip-dt.timedelta(minutes=10)),[])
+        known={'event_id':'unc-api','schedule_game_id':'unc','home_team':event['home_team'],'away_team':event['away_team'],'props':[{}]}
+        base={'events':[known],'generated_at_utc':(now-dt.timedelta(minutes=60)).isoformat()}
+        self.assertEqual(candidates(base,board,[event],[],now)[0]['phase'],'close')
+        logs=[]
+        self.assertEqual(candidates({},board,[],[],now,diagnostics=logs),[])
+        self.assertEqual(logs[0]['reason'],'PROVIDER_MATCHUP_NOT_FOUND')
+
     def test_existing_markets_are_resampled_on_half_hour_schedule(self):
         now=dt.datetime(2026,12,2,15,tzinfo=dt.timezone.utc)
         tip=(now+dt.timedelta(hours=8)).isoformat()
