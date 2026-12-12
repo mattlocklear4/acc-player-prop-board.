@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-12T03:29:22.471813+00:00",
+  "generated_at_utc": "2026-12-12T09:30:45.468947+00:00",
   "status": "OK",
-  "players_graded": 778,
-  "projected_players": 1051,
+  "players_graded": 789,
+  "projected_players": 1064,
   "days": [
     {
       "date": "2026-11-21",
@@ -173,33 +173,43 @@
       "issues": 0,
       "participation_exclusions": 0,
       "snapshot_utc": "2026-12-10T05:27:47.395880+00:00"
+    },
+    {
+      "date": "2026-12-11",
+      "games": 1,
+      "games_with_final_logs": 1,
+      "players_graded": 11,
+      "projected_players": 13,
+      "issues": 0,
+      "participation_exclusions": 2,
+      "snapshot_utc": "2026-12-11T05:47:28.087323+00:00"
     }
   ],
   "metrics": {
     "Minutes": {
-      "n": 778,
-      "mae": 5.152,
-      "bias": -1.455
+      "n": 789,
+      "mae": 5.144,
+      "bias": -1.452
     },
     "Points": {
-      "n": 777,
-      "mae": 3.974,
-      "bias": -0.04
+      "n": 788,
+      "mae": 3.958,
+      "bias": -0.042
     },
     "Rebounds": {
-      "n": 777,
-      "mae": 1.733,
-      "bias": 0.012
+      "n": 788,
+      "mae": 1.736,
+      "bias": -0.004
     },
     "Assists": {
-      "n": 777,
-      "mae": 1.008,
-      "bias": -0.073
+      "n": 788,
+      "mae": 1.01,
+      "bias": -0.072
     },
     "Threes": {
-      "n": 777,
+      "n": 788,
       "mae": 0.647,
-      "bias": -0.038
+      "bias": -0.037
     }
   },
   "issues": [],
@@ -2113,6 +2123,20 @@
       "game_id": "espn_event_401909558",
       "team": "Boston College",
       "player": "Jack Bailey",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-11",
+      "game_id": "espn_event_401918963",
+      "team": "NC State",
+      "player": "Comeh Emuobor",
+      "reason": "confirmed_did_not_play"
+    },
+    {
+      "date": "2026-12-11",
+      "game_id": "espn_event_401918963",
+      "team": "NC State",
+      "player": "Kyle Evans",
       "reason": "confirmed_did_not_play"
     }
   ],
@@ -29324,6 +29348,391 @@
           "projection": 0.368,
           "actual": 0.0,
           "error": 0.368
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "game_id": "espn_event_401918963",
+      "team": "NC State",
+      "player": "Christian Hammond",
+      "snapshot_utc": "2026-12-11T05:47:28.087323+00:00",
+      "tipoff_utc": "2026-12-12T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 21.1,
+          "actual": 23.0,
+          "error": -1.9
+        },
+        "Points": {
+          "projection": 9.355,
+          "actual": 7.0,
+          "error": 2.355
+        },
+        "Rebounds": {
+          "projection": 2.372,
+          "actual": 4.0,
+          "error": -1.628
+        },
+        "Assists": {
+          "projection": 1.535,
+          "actual": 3.0,
+          "error": -1.465
+        },
+        "Threes": {
+          "projection": 1.359,
+          "actual": 0.0,
+          "error": 1.359
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "game_id": "espn_event_401918963",
+      "team": "NC State",
+      "player": "Darius Adams",
+      "snapshot_utc": "2026-12-11T05:47:28.087323+00:00",
+      "tipoff_utc": "2026-12-12T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 14.2,
+          "actual": 12.0,
+          "error": 2.2
+        },
+        "Points": {
+          "projection": 5.051,
+          "actual": 8.0,
+          "error": -2.949
+        },
+        "Rebounds": {
+          "projection": 2.083,
+          "actual": 0.0,
+          "error": 2.083
+        },
+        "Assists": {
+          "projection": 2.072,
+          "actual": 0.0,
+          "error": 2.072
+        },
+        "Threes": {
+          "projection": 0.355,
+          "actual": 1.0,
+          "error": -0.645
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "game_id": "espn_event_401918963",
+      "team": "NC State",
+      "player": "Eemeli Yalaho",
+      "snapshot_utc": "2026-12-11T05:47:28.087323+00:00",
+      "tipoff_utc": "2026-12-12T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 15.4,
+          "actual": 10.0,
+          "error": 5.4
+        },
+        "Points": {
+          "projection": 3.178,
+          "actual": 0.0,
+          "error": 3.178
+        },
+        "Rebounds": {
+          "projection": 1.586,
+          "actual": 1.0,
+          "error": 0.586
+        },
+        "Assists": {
+          "projection": 0.852,
+          "actual": 0.0,
+          "error": 0.852
+        },
+        "Threes": {
+          "projection": 0.568,
+          "actual": 0.0,
+          "error": 0.568
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "game_id": "espn_event_401918963",
+      "team": "NC State",
+      "player": "Kingston Whitty",
+      "snapshot_utc": "2026-12-11T05:47:28.087323+00:00",
+      "tipoff_utc": "2026-12-12T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 6.6,
+          "actual": 1.0,
+          "error": 5.6
+        },
+        "Points": {
+          "projection": 2.622,
+          "actual": 0.0,
+          "error": 2.622
+        },
+        "Rebounds": {
+          "projection": 0.309,
+          "actual": 0.0,
+          "error": 0.309
+        },
+        "Assists": {
+          "projection": 0.684,
+          "actual": 0.0,
+          "error": 0.684
+        },
+        "Threes": {
+          "projection": 0.362,
+          "actual": 0.0,
+          "error": 0.362
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "game_id": "espn_event_401918963",
+      "team": "NC State",
+      "player": "Paul McNeil Jr.",
+      "snapshot_utc": "2026-12-11T05:47:28.087323+00:00",
+      "tipoff_utc": "2026-12-12T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 31.9,
+          "actual": 32.0,
+          "error": -0.1
+        },
+        "Points": {
+          "projection": 18.762,
+          "actual": 22.0,
+          "error": -3.238
+        },
+        "Rebounds": {
+          "projection": 4.422,
+          "actual": 4.0,
+          "error": 0.422
+        },
+        "Assists": {
+          "projection": 2.326,
+          "actual": 4.0,
+          "error": -1.674
+        },
+        "Threes": {
+          "projection": 3.713,
+          "actual": 5.0,
+          "error": -1.287
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "game_id": "espn_event_401918963",
+      "team": "NC State",
+      "player": "Preston Edmead",
+      "snapshot_utc": "2026-12-11T05:47:28.087323+00:00",
+      "tipoff_utc": "2026-12-12T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 29.7,
+          "actual": 31.0,
+          "error": -1.3
+        },
+        "Points": {
+          "projection": 12.756,
+          "actual": 10.0,
+          "error": 2.756
+        },
+        "Rebounds": {
+          "projection": 2.091,
+          "actual": 4.0,
+          "error": -1.909
+        },
+        "Assists": {
+          "projection": 4.959,
+          "actual": 4.0,
+          "error": 0.959
+        },
+        "Threes": {
+          "projection": 1.715,
+          "actual": 1.0,
+          "error": 0.715
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "game_id": "espn_event_401918963",
+      "team": "NC State",
+      "player": "R.J. Keene II",
+      "snapshot_utc": "2026-12-11T05:47:28.087323+00:00",
+      "tipoff_utc": "2026-12-12T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 12.7,
+          "actual": 26.0,
+          "error": -13.3
+        },
+        "Points": {
+          "projection": 0.769,
+          "actual": 0.0,
+          "error": 0.769
+        },
+        "Rebounds": {
+          "projection": 2.72,
+          "actual": 11.0,
+          "error": -8.28
+        },
+        "Assists": {
+          "projection": 0.837,
+          "actual": 4.0,
+          "error": -3.163
+        },
+        "Threes": {
+          "projection": 0.218,
+          "actual": 0.0,
+          "error": 0.218
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "game_id": "espn_event_401918963",
+      "team": "NC State",
+      "player": "Robert Jurkovic",
+      "snapshot_utc": "2026-12-11T05:47:28.087323+00:00",
+      "tipoff_utc": "2026-12-12T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 4.4,
+          "actual": 20.0,
+          "error": -15.6
+        },
+        "Points": {
+          "projection": 0.871,
+          "actual": 10.0,
+          "error": -9.129
+        },
+        "Rebounds": {
+          "projection": 1.053,
+          "actual": 3.0,
+          "error": -1.947
+        },
+        "Assists": {
+          "projection": 0.215,
+          "actual": 0.0,
+          "error": 0.215
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 1.0,
+          "error": -1.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "game_id": "espn_event_401918963",
+      "team": "NC State",
+      "player": "Shah Hall",
+      "snapshot_utc": "2026-12-11T05:47:28.087323+00:00",
+      "tipoff_utc": "2026-12-12T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 3.7,
+          "actual": 1.0,
+          "error": 2.7
+        },
+        "Points": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Rebounds": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Assists": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "game_id": "espn_event_401918963",
+      "team": "NC State",
+      "player": "Ven-Allen Lubin",
+      "snapshot_utc": "2026-12-11T05:47:28.087323+00:00",
+      "tipoff_utc": "2026-12-12T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 29.2,
+          "actual": 27.0,
+          "error": 2.2
+        },
+        "Points": {
+          "projection": 15.731,
+          "actual": 13.0,
+          "error": 2.731
+        },
+        "Rebounds": {
+          "projection": 7.979,
+          "actual": 7.0,
+          "error": 0.979
+        },
+        "Assists": {
+          "projection": 1.503,
+          "actual": 0.0,
+          "error": 1.503
+        },
+        "Threes": {
+          "projection": 0.649,
+          "actual": 0.0,
+          "error": 0.649
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "game_id": "espn_event_401918963",
+      "team": "NC State",
+      "player": "Zymicah Wilkins",
+      "snapshot_utc": "2026-12-11T05:47:28.087323+00:00",
+      "tipoff_utc": "2026-12-12T00:00:00+00:00",
+      "stats": {
+        "Minutes": {
+          "projection": 16.7,
+          "actual": 17.0,
+          "error": -0.3
+        },
+        "Points": {
+          "projection": 8.742,
+          "actual": 10.0,
+          "error": -1.258
+        },
+        "Rebounds": {
+          "projection": 4.588,
+          "actual": 8.0,
+          "error": -3.412
+        },
+        "Assists": {
+          "projection": 1.027,
+          "actual": 1.0,
+          "error": 0.027
+        },
+        "Threes": {
+          "projection": 0.0,
+          "actual": 0.0,
+          "error": 0.0
         }
       }
     }
