@@ -1,5 +1,5 @@
 {
   "date_eastern": "2026-12-12",
-  "request_id": "2026-12-12-quota-upgrade-refresh",
-  "reason": "User upgraded subscription and requested collection of all eligible upcoming ACC games with existing quota and pre-tip guards."
+  "request_id": "2026-12-12-updated-secret-refresh",
+  "reason": "User updated ODDS_API_KEY and requested full eligible slate refresh, retaining existing quota, identity, age and pre-tip guards."
 }
